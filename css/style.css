@@ -283,6 +283,35 @@ button, input, select, textarea { font: inherit; color: inherit; }
   color: inherit;
   min-height: 100%;
 }
+.bay { padding: 0; overflow: hidden; }
+.bay-body, .card-body { display: block; padding: 14px 16px 16px; }
+.bay-media img, .media-card > img, .card.media-card > img {
+  width: 100%;
+  height: 168px;
+  object-fit: cover;
+}
+.card.media-card { padding: 0; overflow: hidden; }
+.group.media-card { padding: 0; overflow: hidden; }
+.group.media-card > img { height: 180px; }
+.thumb-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.thumb-link {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 10px;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 650;
+}
+.thumb-link img { width: 56px; height: 56px; object-fit: cover; }
+.hero-photo { margin: 0; background: var(--white); border: 1px solid var(--line-strong); }
+.hero-photo img { width: 100%; height: auto; }
+.hero-photo figcaption, .page-photo figcaption { color: var(--muted); font-size: 0.86rem; padding: 8px 12px 10px; }
+.page-photo { margin: 4px auto 0; }
+.page-photo img { width: 100%; height: auto; border: 1px solid var(--line); background: #f7f4ee; }
+.product-hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(220px, 0.85fr); gap: 28px; align-items: center; }
+.sheet-main > .page-photo { margin-top: 0; }
+.sheet-main > .page-photo img { max-height: 420px; object-fit: contain; }
 .bay:hover, .card:hover, .group:hover { border-color: var(--blue); }
 .bay-no, .kicker {
   display: block;
@@ -442,8 +471,11 @@ textarea { min-height: 140px; resize: vertical; }
   color: #b7c5d2;
 }
 
+@media (max-width: 800px) {
+  .product-hero { grid-template-columns: 1fr; }
+}
 @media (max-width: 980px) {
-  .hero-grid, .sheet, .form-layout, .group-grid, .footer-grid { grid-template-columns: 1fr; }
+  .hero-grid, .sheet, .form-layout, .group-grid, .footer-grid, .product-hero { grid-template-columns: 1fr; }
   .bay-grid { grid-template-columns: 1fr 1fr; }
   .card-grid { grid-template-columns: 1fr 1fr; }
   .promises { grid-template-columns: 1fr; }
