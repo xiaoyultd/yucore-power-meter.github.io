@@ -103,6 +103,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   background: #fff;
   border-bottom: 1px solid var(--line);
 }
+.site-header::after { content: ""; position: absolute; inset: auto 0 -1px; height: 1px; background: linear-gradient(90deg, transparent, rgba(196,180,150,.7), transparent); pointer-events: none; }
 .header-inner {
   display: flex;
   align-items: center;
@@ -202,6 +203,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .btn-quote { margin-left: 8px; }
 .btn-quote:hover, .btn-primary:hover { background: var(--blue-deep); }
+.btn, .bay, .card, .thumb-link { transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease, color 160ms ease; }
 .btn-secondary {
   background: transparent;
   color: var(--blue-deep) !important;
@@ -584,6 +586,8 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
   color: #fff;
   overflow: hidden;
 }
+.bay:hover, .bay:focus-visible { transform: translateY(-2px); z-index: 2; box-shadow: 0 12px 28px rgba(18,20,18,.22); }
+.card:hover, .card:focus-visible { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(18,20,18,.10); }
 .bay-media { position: absolute; inset: 0; }
 .bay-media img {
   width: 100%;
@@ -852,4 +856,5 @@ details.faq summary::after { color: #1c1e1a; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
