@@ -1,0 +1,12 @@
+fonts/yucore-han.woff2
+Copyright 2006–2010 Google Corp.
+
+This file is a subset of Droid Sans Fallback, kept only so the company legal
+name and the Chinese address render the characters 彧 (U+5F67) and 进 (U+8FDB).
+Droid is a trademark of Google Corp. This subset is not a Google product.
+
+Licensed under the Apache License, Version 2.0. See Apache-2.0.txt in this
+directory.
+
+fonts/inter-latin.woff2 and fonts/inter-latin-ext.woff2
+Inter is licensed under the SIL Open Font License. See OFL.txt in this directory.

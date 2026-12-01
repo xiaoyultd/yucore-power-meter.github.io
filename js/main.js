@@ -1,135 +1,109 @@
-function toggleNav() {
-  const nav = document.getElementById('main-nav');
-  nav.classList.toggle('open');
-}
-
-// Mark active nav link based on current page
 (function () {
-  const page = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('nav a').forEach(function (a) {
-    const href = (a.getAttribute('href') || '').split('?')[0].split('#')[0];
-    if (!href || href === 'contact.html') return;
-    if (page === 'index.html') {
-      if (href === 'index.html') a.classList.add('active');
-      return;
-    }
-    if (href === page) a.classList.add('active');
-  });
-})();
-
-// Products page: filter buttons
-document.addEventListener('DOMContentLoaded', function () {
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const cards = document.querySelectorAll('.product-card');
-  if (!filterBtns.length) return;
-
-  // Apply URL param filter on load
-  const params = new URLSearchParams(location.search);
-  const initialCat = params.get('cat') || 'all';
-  activateFilter(initialCat);
-
-  filterBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      activateFilter(btn.dataset.cat);
+  var nav = document.getElementById("site-nav");
+  var toggle = document.querySelector(".nav-toggle");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
-  });
-
-  function activateFilter(cat) {
-    filterBtns.forEach(function (b) {
-      b.classList.toggle('active', b.dataset.cat === cat);
-    });
-    cards.forEach(function (card) {
-      const cardCat = card.dataset.cat;
-      card.style.display = (cat === 'all' || cardCat === cat) ? '' : 'none';
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && nav.classList.contains("is-open")) {
+        nav.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.focus();
+      }
     });
   }
-});
 
-// FAQ accordion
-document.querySelectorAll('.faq-q').forEach(function(btn) {
-  btn.addEventListener('click', function() {
-    var expanded = btn.getAttribute('aria-expanded') === 'true';
-    btn.setAttribute('aria-expanded', String(!expanded));
-    var answer = btn.nextElementSibling;
-    answer.classList.toggle('open', !expanded);
-  });
-});
-
-// Persistent conversion paths and CTA measurement on every page.
-document.addEventListener('DOMContentLoaded', function () {
-  if (!document.querySelector('.conversion-dock')) {
-    const dock = document.createElement('div');
-    dock.className = 'conversion-dock';
-    dock.setAttribute('aria-label', 'Quick contact');
-    dock.innerHTML =
-      '<a class="dock-whatsapp" data-cta="floating-whatsapp" target="_blank" rel="noopener" href="https://wa.me/8615018485957?text=Hi%20Summer%2C%20I%27d%20like%20a%20quote%20for%20industrial%20parts.">WhatsApp</a>' +
-      '<a class="dock-quote" data-cta="floating-quote" href="contact.html#quote-form">Get 24h Quote</a>';
-    document.body.appendChild(dock);
-  }
-
-  document.addEventListener('click', function (event) {
-    const cta = event.target.closest('[data-cta]');
-    if (!cta) return;
-    const detail = {
-      event: 'cta_click',
-      cta: cta.dataset.cta,
-      page: location.pathname,
-      destination: cta.getAttribute('href')
-    };
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push(detail);
-    try {
-      const counts = JSON.parse(localStorage.getItem('cta_clicks') || '{}');
-      counts[detail.cta] = (counts[detail.cta] || 0) + 1;
-      localStorage.setItem('cta_clicks', JSON.stringify(counts));
-    } catch (error) {
-      // Tracking must never block a buyer from contacting sales.
+  var path = location.pathname;
+  var marks = [
+    ["/products/", "/products/"],
+    ["/applications/", "/applications/"],
+    ["/industries/", "/industries/"],
+    ["/about/", "/about/"],
+    ["/faq/", "/faq/"]
+  ];
+  marks.forEach(function (pair) {
+    if (path.indexOf(pair[0]) === 0) {
+      var link = document.querySelector('#site-nav a[href="' + pair[1] + '"]');
+      if (link) link.setAttribute("aria-current", "page");
     }
   });
-});
+  if (path === "/quote/" || path === "/quote/index.html") {
+    document.querySelectorAll('a.btn-quote').forEach(function (link) {
+      link.setAttribute("aria-current", "page");
+    });
+  }
 
-// Contact form: validate, then open a pre-filled email.
-const form = document.getElementById('quote-form');
-if (form) {
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
+  var form = document.getElementById("quote-form");
+  if (!form) return;
+
+  var params = new URLSearchParams(location.search);
+  var need = params.get("need");
+  if (need && /^[a-z0-9-]+$/.test(need)) {
+    var option = form.querySelector('option[data-slug="' + need + '"]');
+    if (option) option.selected = true;
+  }
+
+  var errorBox = document.getElementById("form-error");
+  function showError(message) {
+    if (!errorBox) return;
+    errorBox.textContent = message;
+    errorBox.classList.add("is-on");
+  }
+
+  form.addEventListener("submit", function (event) {
+    if (form.dataset.fallback === "1") return;
     if (!form.checkValidity()) {
       form.reportValidity();
       return;
     }
-    function fieldValue(fieldName) {
-      const el = form.querySelector('[name="' + fieldName + '"]');
-      return el ? el.value.trim() : '';
+    event.preventDefault();
+    var contact = form.querySelector('[name="email_or_whatsapp"]');
+    var reply = form.querySelector('[name="_replyto"]');
+    if (reply && contact && contact.value.indexOf("@") !== -1) {
+      reply.value = contact.value.trim();
     }
-    const name = fieldValue('name');
-    const company = fieldValue('company');
-    const email = fieldValue('email');
-    const phone = fieldValue('phone');
-    const country = fieldValue('country');
-    const category = fieldValue('category');
-    const products = fieldValue('products');
-    const qty = fieldValue('qty');
-    const delivery = fieldValue('delivery') || fieldValue('urgency');
-
-    const lines = [
-      'Name: ' + name,
-      'Company: ' + company,
-      'Email: ' + email
-    ];
-    if (phone) lines.push('Phone: ' + phone);
-    lines.push('Destination Country: ' + country);
-    if (category) lines.push('Category: ' + category);
-    lines.push('Products / Part Numbers:');
-    lines.push(products);
-    if (qty) lines.push('Estimated Quantity: ' + qty);
-    if (delivery) lines.push('Required delivery date: ' + delivery);
-    const body = lines.join('\n');
-
-    const subject = 'Quotation Request from ' + name + ' (' + company + ')';
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event: 'quote_form_submit', page: location.pathname });
-    const success = document.getElementById('form-success');
-    if (success) success.style.display = 'block';
-    window.location.href = 'mailto:summer@yucore.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    var subject = form.querySelector('[name="_subject"]');
+    var needField = form.querySelector('[name="need"]');
+    if (subject && needField && needField.value) {
+      subject.value = "Yucore quote inquiry: " + needField.value;
+    }
+    var source = form.querySelector('[name="source_page"]');
+    if (source) source.value = document.referrer || location.href;
+    var button = form.querySelector('[type="submit"]');
+    var label = button ? button.textContent : "";
+    if (button) {
+      button.disabled = true;
+      button.textContent = "Sending…";
+    }
+    var action = form.getAttribute("action") || "";
+    var ajax = action.replace("://formsubmit.co/", "://formsubmit.co/ajax/");
+    fetch(ajax, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { Accept: "application/json" }
+    }).then(function (response) {
+      return response.json().catch(function () { return {}; }).then(function (data) {
+        var ok = response.ok && (data.success === true || data.success === "true");
+        if (ok) {
+          location.href = "/quote/thanks/";
+          return;
+        }
+        var raw = (data && data.message) ? String(data.message) : "";
+        if (raw.toLowerCase().indexOf("activat") !== -1) {
+          showError("The on-site form is not delivering to the company mailbox yet. Send this inquiry on WhatsApp or by email so it still reaches Ms. Summer.");
+        } else {
+          showError("The form service did not accept the inquiry. Send it on WhatsApp or by email and it will still reach Ms. Summer.");
+        }
+        if (button) {
+          button.disabled = false;
+          button.textContent = label;
+        }
+      });
+    }).catch(function () {
+      form.dataset.fallback = "1";
+      form.submit();
+    });
   });
-}
+})();
