@@ -4,7 +4,7 @@
 
 Yucore supplies power measuring instruments and switchgear electrical equipment and exports the order from Nansha, Guangzhou. The manufacturer and the model are named on the written quotation. This site publishes no model catalog, no certificate list, and no project record.
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 ## Identity
 
@@ -38,29 +38,33 @@ The email domain is yucore.ltd. That domain is the mailbox only. It is not the w
 
 Do not add certificates, patents, headcount, capacity, awards, customer counts, or case studies. None are published.
 
+## How to enquire
+
+Send the drawing or the device list, the opening or cut-out, the wiring (current-transformer or voltage-transformer ratios, supply, and any communication port the drawing names), and the quantity. Use the form at https://gzyucore.com/quote/, email summer@yucore.ltd, or WhatsApp +86 150 1848 5957. A written quotation is sent within 24 hours. There is no minimum order quantity. Goods are exported from Nansha, Guangzhou. The manufacturer and the model are named on the quotation. Yucore does not build the cabinet.
+
 ## Product groups
 
 Power measuring instruments, cabinet environment and control, protection and power quality, transmitters and isolators and DIN-rail metering, and motor protection with electrical-fire monitoring.
 
-- Multifunction power meters: https://gzyucore.com/products/multifunction-meters/
-- Ammeters: https://gzyucore.com/products/ammeters/
-- Voltmeters: https://gzyucore.com/products/voltmeters/
-- Combined voltage-current meters: https://gzyucore.com/products/combination-meters/
-- Thin power meters: https://gzyucore.com/products/thin-power-meters/
-- Temperature and humidity controllers: https://gzyucore.com/products/temp-humidity-controllers/
-- Switchgear intelligent control units: https://gzyucore.com/products/switchgear-controllers/
-- Wireless temperature monitoring: https://gzyucore.com/products/wireless-temperature/
-- Intelligent dehumidifiers: https://gzyucore.com/products/dehumidifiers/
-- Microcomputer protection and control: https://gzyucore.com/products/protection-relays/
-- Harmonic elimination: https://gzyucore.com/products/harmonic-elimination/
-- Partial discharge, fiber temperature, and power quality instruments: https://gzyucore.com/products/power-quality/
-- CT secondary overvoltage protectors: https://gzyucore.com/products/ct-protectors/
-- Residual current and ground-fault line selection: https://gzyucore.com/products/ground-fault-location/
-- Power transmitters: https://gzyucore.com/products/transmitters/
-- Isolators and distributors: https://gzyucore.com/products/isolators/
-- DIN-rail energy meters: https://gzyucore.com/products/din-rail-energy-meters/
-- Motor protectors: https://gzyucore.com/products/motor-protectors/
-- Electrical fire and fire power-supply monitoring: https://gzyucore.com/products/electrical-fire-monitoring/
+- Multifunction power meters: A panel-mounted multifunction power meter shows the electrical quantities a feeder or incomer needs on one door instrument: voltage, current, power, power factor, and energy, with the communications the scheme asks for when they are specified. https://gzyucore.com/products/multifunction-meters/
+- Ammeters: A panel ammeter displays load current on a feeder or incomer, typically as a single-phase or three-phase door instrument fed from current transformers. https://gzyucore.com/products/ammeters/
+- Voltmeters: A panel voltmeter displays supply or bus voltage, either connected directly at low voltage or through a voltage transformer at medium voltage. https://gzyucore.com/products/voltmeters/
+- Combined voltage-current meters: A combination meter puts more than one everyday electrical reading — commonly current, voltage, and often power or energy — into a single door instrument when the drawing does not call for a full multifunction meter or for a row of separate instruments. https://gzyucore.com/products/combination-meters/
+- Thin power meters: A thin or compact power meter is a shallower door instrument for current, voltage, or a small set of power values, used when the cubicle or drawer does not have the depth of a standard meter. https://gzyucore.com/products/thin-power-meters/
+- Temperature and humidity controllers: A temperature and humidity controller reads the air in a cubicle or room and switches a heater, fan, or dehumidifier when the set point is crossed, so condensation and damp are kept under control. https://gzyucore.com/products/temp-humidity-controllers/
+- Switchgear intelligent control units: A switchgear control unit is the door device that shows breaker and compartment status, often with a simple single-line mimic, and provides the local controls and indications the scheme assigns to that bay. https://gzyucore.com/products/switchgear-controllers/
+- Wireless temperature monitoring: A wireless temperature monitoring set watches the temperature of joints, contacts, or cable lugs that the drawing marks as points to be measured, using sensors at those points and a display or receiver on the door or in a control room. https://gzyucore.com/products/wireless-temperature/
+- Intelligent dehumidifiers: A cabinet dehumidifier or condensation controller dries the air inside an enclosure, either as a hanging or box unit in the compartment or as a door-mounted unit with a fan, so moisture does not collect on live parts. https://gzyucore.com/products/dehumidifiers/
+- Microcomputer protection and control: A microcomputer protection and control relay provides the protection functions the scheme lists for a feeder, incomer, or motor — typically overcurrent, earth fault, and the other stages drawn — and the related measurements and trip outputs. https://gzyucore.com/products/protection-relays/
+- Harmonic elimination: A harmonic-elimination device is used on a voltage-transformer circuit to limit ferromagnetic resonance and the overvoltage that can follow it, as the protection or voltage-transformer specification requires. https://gzyucore.com/products/harmonic-elimination/
+- Partial discharge, fiber temperature, and power quality instruments: A power-quality instrument is a door or panel device that measures distortion, harmonics, and the related power-quality values when the scheme or the specification asks for more than a standard multifunction meter. https://gzyucore.com/products/power-quality/
+- CT secondary overvoltage protectors: A current-transformer secondary overvoltage protector limits the secondary of a current transformer if that circuit is left open, so the transformer is not left in an open-circuit condition. https://gzyucore.com/products/ct-protectors/
+- Residual current and ground-fault line selection: A ground-fault line-selection device helps identify which feeder has an earth fault on a non-effectively earthed system, so the operator can see the faulted line rather than only a general earth-fault alarm. https://gzyucore.com/products/ground-fault-location/
+- Power transmitters: A transmitter converts a current, voltage, temperature, or other electrical quantity into a standard analogue or communication output for a meter, controller, or remote terminal. https://gzyucore.com/products/transmitters/
+- Isolators and distributors: A signal isolator keeps an analogue or binary signal electrically isolated between two parts of a scheme, so a fault or a different earth on one side does not disturb the other. https://gzyucore.com/products/isolators/
+- DIN-rail energy meters: A DIN-rail energy meter records active energy, and reactive energy when the drawing specifies it, on a feeder or a sub-circuit. It is mounted on a rail in the metering or distribution compartment rather than in a door cut-out. https://gzyucore.com/products/din-rail-energy-meters/
+- Motor protectors: A motor-protection controller watches a motor feeder for the conditions the scheme names — typically overload, stall, phase failure or unbalance, and earth fault — and trips or alarms according to the drawing. https://gzyucore.com/products/motor-protectors/
+- Electrical fire and fire power-supply monitoring: An electrical-fire monitoring set watches residual current, temperature, or the other electrical-fire signals the specification names, at a wall-mounted host or a floor-standing operator unit, with detectors or residual-current devices out on the circuits. https://gzyucore.com/products/electrical-fire-monitoring/
 
 Index: https://gzyucore.com/products/
 
