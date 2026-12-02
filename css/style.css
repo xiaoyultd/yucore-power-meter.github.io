@@ -802,6 +802,37 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
 .delivery-link { color: #f4f3ef; text-underline-offset: 4px; }
 .delivery-note { color: #aaa79f; border-top-color: rgba(255,255,255,.16); margin-top: 28px; }
 .delivery-note a { color: #f4f3ef; }
+.catalog-product { background: linear-gradient(145deg, #f8f9fa, #e2e8ee) !important; padding: 28px !important; }
+.catalog-product img { filter: drop-shadow(0 20px 18px rgba(15,40,60,.15)); }
+.catalog-product figcaption { margin-top: 10px; color: #5c6770; font-size: .75rem; line-height: 1.45; }
+.manual-intro { padding: 0 0 36px; border-bottom: 3px solid #1b6dad; }
+.manual-label { color: #1b6dad; font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.manual-intro h2 { margin-top: 8px; font-size: clamp(1.8rem, 3vw, 2.55rem); }
+.manual-intro > p:not(.manual-label) { max-width: 68ch; margin-top: 14px; color: #4d5963; }
+.manual-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin-top: 28px; background: #b8c5d0; border: 1px solid #b8c5d0; }
+.manual-facts article { background: #eef4f8; padding: 18px; }
+.manual-facts span, .manual-facts strong { display: block; }
+.manual-facts span { color: #1b6dad; font-size: .67rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.manual-facts strong { color: #17222c; font-size: .9rem; line-height: 1.5; margin-top: 7px; }
+.manual-section { padding: 48px 0 8px; }
+.manual-heading { display: grid; grid-template-columns: 48px 1fr; gap: 14px; align-items: start; margin-bottom: 18px; }
+.manual-heading > span { color: #1b6dad; font-size: .72rem; font-weight: 800; letter-spacing: .12em; padding-top: 7px; }
+.manual-heading p { color: #1b6dad; font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.manual-heading h2 { margin: 3px 0 0; }
+.table-scroll { overflow-x: auto; border-top: 2px solid #1b6dad; }
+.selection-table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: .82rem; }
+.selection-table th { background: #1b6dad; color: #fff; text-align: left; font-size: .72rem; letter-spacing: .04em; padding: 12px 14px; }
+.selection-table td { padding: 12px 14px; border-bottom: 1px solid #cbd6de; vertical-align: top; line-height: 1.45; }
+.selection-table tbody tr:nth-child(even) { background: #eaf3f8; }
+.selection-table tbody tr:nth-child(odd) { background: #f8fafb; }
+.manual-note { margin-top: 10px; color: #65727c; font-size: .74rem; }
+.technical-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 2px solid #1b6dad; border-left: 1px solid #cbd6de; }
+.technical-grid > div { display: grid; grid-template-columns: 130px 1fr; border-right: 1px solid #cbd6de; border-bottom: 1px solid #cbd6de; min-height: 104px; }
+.technical-grid dt { background: #eaf3f8; color: #1b6dad; font-size: .75rem; font-weight: 700; padding: 14px; }
+.technical-grid dd { margin: 0; color: #4d5963; font-size: .78rem; line-height: 1.5; padding: 14px; }
+.manual-checklist { list-style: none; counter-reset: manual; display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; margin: 0 0 24px; border-top: 1px solid #1b6dad; }
+.manual-checklist li { counter-increment: manual; padding: 13px 14px 13px 44px; border-bottom: 1px solid #cbd6de; position: relative; font-size: .84rem; }
+.manual-checklist li::before { content: counter(manual, decimal-leading-zero); position: absolute; left: 10px; color: #1b6dad; font-size: .68rem; font-weight: 800; }
 .product-hero { align-items: start; gap: 48px; }
 .product-hero .page-photo {
   position: static;
@@ -911,6 +942,7 @@ details.faq summary::after { color: #1c1e1a; }
   .instrument-feature { border-right: 0; border-bottom: 1px solid #1c1e1a; }
   .instrument-index { grid-template-rows: none; grid-template-columns: 1fr 1fr; }
   .instrument-index a { min-height: 110px; border-right: 1px solid #c9c4ba; }
+  .manual-facts, .technical-grid { grid-template-columns: 1fr; }
 }
 
 .site-footer {
@@ -1005,6 +1037,10 @@ details.faq summary::after { color: #1c1e1a; }
   .instrument-index { grid-template-columns: 1fr; }
   .instrument-index a { min-height: 92px; border-right: 0; padding: 15px 4px; }
   .instrument-index a:hover, .instrument-index a:focus-visible { padding-left: 8px; }
+  .manual-facts, .manual-checklist { grid-template-columns: 1fr; }
+  .manual-section { padding-top: 38px; }
+  .manual-heading { grid-template-columns: 36px 1fr; }
+  .technical-grid > div { grid-template-columns: 110px 1fr; }
 }
 @media (max-width: 420px) {
   .quote-long { display: none; }
