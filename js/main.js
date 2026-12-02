@@ -13,16 +13,6 @@
         toggle.focus();
       }
     });
-    nav.addEventListener("click", function (event) {
-      if (!event.target.closest("a") || !nav.classList.contains("is-open")) return;
-      nav.classList.remove("is-open");
-      toggle.setAttribute("aria-expanded", "false");
-    });
-    document.addEventListener("click", function (event) {
-      if (!nav.classList.contains("is-open") || nav.contains(event.target) || toggle.contains(event.target)) return;
-      nav.classList.remove("is-open");
-      toggle.setAttribute("aria-expanded", "false");
-    });
   }
 
   var path = location.pathname;
