@@ -592,6 +592,21 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
   object-position: center 42%;
   background: #2c2e2c;
 }
+.bay-grid.usage .bay-media img { object-position: center 56%; }
+.bay-grid.usage .bay-media img.establish { object-position: center center; }
+.page-photo.usage-lead img.establish { object-position: center center; }
+.scope-note { padding-top: 12px; max-width: var(--max); }
+.closer-note { margin: 28px auto 4px; }
+.closer-note h2 { font-size: 1.2rem; margin: 0 0 4px; }
+.closer-note p { margin: 0; color: #5e5a52; font-size: 0.92rem; }
+.bay-media.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: #1c1e1a; }
+.bay-grid.usage .bay-media.pair img.place-yard { object-position: 58% 46%; }
+.bay-grid.usage .bay-media.pair img.place-plant { object-position: 34% 46%; }
+.card.media-card .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; height: 210px; background: #1c1e1a; }
+.card.media-card .pair img { width: 100%; height: 210px; object-fit: cover; border: 0; }
+.card.media-card .pair img.place-yard { object-position: 58% 46%; }
+.card.media-card .pair img.place-plant { object-position: 34% 46%; }
+
 .bay-body {
   position: absolute;
   left: 0;
@@ -620,6 +635,9 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
   border: 0;
   background: #2c2e2c;
 }
+.page-photo.usage-lead img { object-position: center 58%; }
+.bay-grid.usage .bay-media img.night,
+.page-photo.usage-lead img.night { object-position: center 62%; }
 .bleed figcaption {
   width: min(var(--max), calc(100% - 32px));
   margin: 8px auto 0;
@@ -738,6 +756,16 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
   display: block;
 }
 .door-sit img { border: 0; max-height: 460px; object-fit: cover; object-position: center; }
+.usage-sit { margin: 8px 0 18px; }
+.usage-sit img {
+  width: 100%;
+  border: 0;
+  max-height: 520px;
+  object-fit: cover;
+  object-position: center center;
+  background: #2c2e2c;
+}
+.where-used { padding-top: 22px; }
 .spec-list { border-top: 1px solid #1c1e1a; }
 .spec-list li { background: transparent; border: 0; border-bottom: 1px solid #d9d4cb; margin: 0; padding: 9px 0; }
 .spec-list li::before { border-color: #1c1e1a; border-radius: 0; width: 13px; height: 13px; }
