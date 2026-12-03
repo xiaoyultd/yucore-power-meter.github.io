@@ -95,8 +95,10 @@ Industry pages describe equipment types commonly specified. They are not project
 - Machinery: https://gzyucore.com/industries/machinery/
 - Water conservancy: https://gzyucore.com/industries/water-conservancy/
 - Environmental protection: https://gzyucore.com/industries/environmental/
-- Railroad: https://gzyucore.com/industries/railroad/
+- Transportation: https://gzyucore.com/industries/railroad/
 - Buildings and property: https://gzyucore.com/industries/buildings-property/
+- City: https://gzyucore.com/industries/city/
+- Suburbs: https://gzyucore.com/industries/suburbs/
 
 Index: https://gzyucore.com/industries/
 

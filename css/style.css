@@ -635,6 +635,8 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
   background: #2c2e2c;
 }
 .page-photo.usage-lead img { object-position: center 58%; }
+.page-photo.usage-world { margin: 4px 0 18px; background: #07080a; }
+.page-photo.usage-world img { object-position: center center; background: #07080a; }
 .bleed figcaption {
   width: min(var(--max), calc(100% - 32px));
   margin: 8px auto 0;
