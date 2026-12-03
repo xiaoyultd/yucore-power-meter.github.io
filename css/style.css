@@ -883,7 +883,7 @@ details.faq summary::after { color: #1c1e1a; }
   .card-grid { grid-template-columns: 1fr 1fr; }
   .promises, .steps { grid-template-columns: 1fr 1fr; }
   .quote-card { position: static; }
-  .nav-toggle { display: inline-flex; align-items: center; margin-left: auto; }
+  .nav-toggle { display: inline-flex; align-items: center; margin-left: auto; color: #f4f3f0; border-color: #8a8680; }
   #site-nav {
     display: none;
     position: absolute;
