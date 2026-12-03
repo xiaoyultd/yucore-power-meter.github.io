@@ -595,6 +595,7 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
 .bay-grid.usage .bay-media img { object-position: center 56%; }
 .bay-grid.usage .bay-media img.establish { object-position: center center; }
 .page-photo.usage-lead img.establish { object-position: center center; }
+.scope-note { padding-top: 12px; max-width: var(--max); }
 .closer-note { margin: 28px auto 4px; }
 .closer-note h2 { font-size: 1.2rem; margin: 0 0 4px; }
 .closer-note p { margin: 0; color: #5e5a52; font-size: 0.92rem; }
@@ -635,8 +636,8 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
   background: #2c2e2c;
 }
 .page-photo.usage-lead img { object-position: center 58%; }
-.page-photo.usage-world { margin: 4px 0 18px; background: #07080a; }
-.page-photo.usage-world img { object-position: center center; background: #07080a; }
+.bay-grid.usage .bay-media img.night,
+.page-photo.usage-lead img.night { object-position: center 62%; }
 .bleed figcaption {
   width: min(var(--max), calc(100% - 32px));
   margin: 8px auto 0;
