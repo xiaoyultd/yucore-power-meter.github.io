@@ -593,6 +593,11 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
   background: #2c2e2c;
 }
 .bay-grid.usage .bay-media img { object-position: center 56%; }
+.bay-grid.usage .bay-media img.establish { object-position: center center; }
+.page-photo.usage-lead img.establish { object-position: center center; }
+.closer-note { margin: 28px auto 4px; }
+.closer-note h2 { font-size: 1.2rem; margin: 0 0 4px; }
+.closer-note p { margin: 0; color: #5e5a52; font-size: 0.92rem; }
 .bay-media.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: #1c1e1a; }
 .bay-grid.usage .bay-media.pair img.place-yard { object-position: 58% 46%; }
 .bay-grid.usage .bay-media.pair img.place-plant { object-position: 34% 46%; }
