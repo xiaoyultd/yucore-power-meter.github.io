@@ -786,6 +786,31 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
   object-fit: contain;
   filter: none;
 }
+.group.media-card > img.studio {
+  height: 340px;
+  padding: 8px 12px 20px;
+  background: transparent;
+  box-shadow: none;
+  object-fit: contain;
+  mix-blend-mode: normal;
+}
+.product-hero .device-set.studio-set {
+  background: transparent;
+  box-shadow: none;
+  border-bottom: 0;
+  padding: 0;
+  width: min(100%, 680px);
+  gap: 8px;
+}
+.product-hero .device-set.studio-set img {
+  max-height: 280px;
+  max-width: 48%;
+  mix-blend-mode: normal;
+}
+.product-hero .device-set.studio-set.is-single img {
+  max-height: 360px;
+  max-width: 100%;
+}
 .door-diagram { margin: 8px 0 18px; }
 .door-diagram svg {
   width: 100%;
