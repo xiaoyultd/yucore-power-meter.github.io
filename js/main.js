@@ -227,3 +227,55 @@
   show(0);
   start();
 })();
+
+(function () {
+  var frame = document.querySelector(".home-bridge-frame");
+  if (!frame) return;
+  var video = frame.querySelector(".home-bridge-video");
+  var button = frame.querySelector(".home-bridge-toggle");
+  if (!video || !button) return;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  function paint() {
+    var paused = video.paused;
+    button.textContent = paused ? "Play" : "Pause";
+    button.setAttribute("aria-pressed", paused ? "false" : "true");
+  }
+  function setPaused(paused) {
+    if (paused) video.pause();
+    else {
+      var pending = video.play();
+      if (pending && typeof pending.catch === "function") pending.catch(function () {});
+    }
+  }
+  function applyMotion() {
+    if (reduce.matches) {
+      video.removeAttribute("autoplay");
+      video.pause();
+      try { video.currentTime = 0; } catch (e) {}
+      paint();
+      return;
+    }
+    video.setAttribute("autoplay", "");
+    setPaused(false);
+  }
+
+  button.addEventListener("click", function () {
+    setPaused(!video.paused);
+  });
+  video.addEventListener("click", function () {
+    setPaused(!video.paused);
+  });
+  video.addEventListener("play", paint);
+  video.addEventListener("pause", paint);
+  frame.addEventListener("keydown", function (event) {
+    if (event.key !== " " && event.key !== "Enter") return;
+    if (event.target === button) return;
+    event.preventDefault();
+    setPaused(!video.paused);
+  });
+  if (typeof reduce.addEventListener === "function") {
+    reduce.addEventListener("change", applyMotion);
+  }
+  applyMotion();
+})();
