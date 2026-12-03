@@ -593,6 +593,14 @@ h2 { font-weight: 650; letter-spacing: -0.02em; }
   background: #2c2e2c;
 }
 .bay-grid.usage .bay-media img { object-position: center 56%; }
+.bay-media.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: #1c1e1a; }
+.bay-grid.usage .bay-media.pair img.place-yard { object-position: 58% 46%; }
+.bay-grid.usage .bay-media.pair img.place-plant { object-position: 34% 46%; }
+.card.media-card .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; height: 210px; background: #1c1e1a; }
+.card.media-card .pair img { width: 100%; height: 210px; object-fit: cover; border: 0; }
+.card.media-card .pair img.place-yard { object-position: 58% 46%; }
+.card.media-card .pair img.place-plant { object-position: 34% 46%; }
+
 .bay-body {
   position: absolute;
   left: 0;
