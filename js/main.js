@@ -107,3 +107,87 @@
     });
   });
 })();
+
+(function () {
+  var root = document.querySelector("[data-showcase]");
+  if (!root) return;
+  var slides = Array.prototype.slice.call(root.querySelectorAll(".showcase-slide"));
+  var dots = Array.prototype.slice.call(root.querySelectorAll("[data-dot]"));
+  var nameLink = root.querySelector("[data-showcase-name]");
+  var prev = root.querySelector("[data-showcase-prev]");
+  var next = root.querySelector("[data-showcase-next]");
+  var index = 0;
+  var timer = 0;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  function show(n) {
+    index = (n + slides.length) % slides.length;
+    slides.forEach(function (slide, i) {
+      var on = i === index;
+      slide.classList.toggle("is-current", on);
+      if (on) {
+        slide.removeAttribute("aria-hidden");
+        slide.removeAttribute("inert");
+      } else {
+        slide.setAttribute("aria-hidden", "true");
+        slide.setAttribute("inert", "");
+      }
+    });
+    dots.forEach(function (dot, i) {
+      if (i === index) dot.setAttribute("aria-current", "true");
+      else dot.removeAttribute("aria-current");
+    });
+    var current = slides[index];
+    if (nameLink && current) {
+      nameLink.textContent = current.getAttribute("data-place") || "";
+      nameLink.setAttribute("href", current.getAttribute("href") || "#");
+    }
+  }
+
+  function stop() {
+    if (timer) {
+      window.clearInterval(timer);
+      timer = 0;
+    }
+  }
+
+  function start() {
+    stop();
+    if (reduce.matches) return;
+    timer = window.setInterval(function () {
+      show(index + 1);
+    }, 7000);
+  }
+
+  dots.forEach(function (dot, i) {
+    dot.addEventListener("click", function () {
+      show(i);
+      start();
+    });
+  });
+  if (prev) prev.addEventListener("click", function () { show(index - 1); start(); });
+  if (next) next.addEventListener("click", function () { show(index + 1); start(); });
+
+  root.addEventListener("mouseenter", stop);
+  root.addEventListener("mouseleave", start);
+  root.addEventListener("focusin", stop);
+  root.addEventListener("focusout", function (event) {
+    if (!root.contains(event.relatedTarget)) start();
+  });
+  root.addEventListener("keydown", function (event) {
+    if (event.target.closest && event.target.closest(".hero-stage-copy")) return;
+    if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+    event.preventDefault();
+    show(index + (event.key === "ArrowRight" ? 1 : -1));
+    start();
+  });
+  if (typeof reduce.addEventListener === "function") {
+    reduce.addEventListener("change", function () {
+      if (reduce.matches) stop();
+      else start();
+    });
+  }
+
+  show(0);
+  start();
+})();

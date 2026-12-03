@@ -29,7 +29,7 @@
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="/images/hero/hero-switchgear.jpg">
+  <link rel="preload" as="image" href="/images/hero/hero-city-night.jpg">
   <link rel="preload" as="image" href="/images/cabinets/inlet-cabinets.jpg">
   <link rel="preload" as="image" href="/images/cabinets/ggd-cabinets.jpg">
   <link rel="preload" as="image" href="/images/cabinets/gck-mns-drawers.jpg">
@@ -171,7 +171,7 @@
 }
   </script>
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#content">Skip to content</a>
   <div class="utility">
     <div class="wrap utility-inner">
@@ -241,8 +241,44 @@
   
   <main id="content">
     
-    <section class="hero-stage">
-      <img class="hero-stage-img" src="/images/hero/hero-switchgear.jpg" width="1280" height="720" alt="Low-voltage switchgear in an electrical room, with digital meters on the doors." fetchpriority="high" decoding="sync">
+    <div class="home-showcase" data-showcase>
+    <section class="hero-stage" aria-roledescription="carousel" aria-label="Typical places">
+      <a class="showcase-slide is-current" href="/industries/city/" data-place="City">
+        <img class="hero-stage-img is-night" src="/images/hero/hero-city-night.jpg" width="2400" height="1350" alt="A typical city at night, with a lit skyline. Not a Yucore project, office, or customer site." fetchpriority="high" decoding="sync">
+      </a>
+      <a class="showcase-slide" href="/industries/electric-power/" data-place="Electric power" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-electric-power.jpg" width="1600" height="900" alt="Generating station and its outdoor substation, seen across open ground. Typical setting, not a Yucore project." decoding="async">
+      </a>
+      <a class="showcase-slide" href="/industries/metallurgy/" data-place="Metallurgy" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-metallurgy.jpg" width="1600" height="900" alt="Steel-mill hall, seen across the furnace floor. Typical setting, not a Yucore project." decoding="async">
+      </a>
+      <a class="showcase-slide" href="/industries/oil-gas-chemical/" data-place="Oil, gas and chemical" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-oil-gas-chemical.jpg" width="1600" height="900" alt="Process plant with distillation columns, seen from the road. Typical setting, not a Yucore project." decoding="async">
+      </a>
+      <a class="showcase-slide" href="/industries/textile/" data-place="Textile" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-textile.jpg" width="1600" height="900" alt="Weaving mill, seen down the length of the hall. Typical setting, not a Yucore project." decoding="async">
+      </a>
+      <a class="showcase-slide" href="/industries/machinery/" data-place="Machinery" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-machinery.jpg" width="1600" height="900" alt="Machine shop, seen down the aisle of machining centers. Typical setting, not a Yucore project." decoding="async">
+      </a>
+      <a class="showcase-slide" href="/industries/water-conservancy/" data-place="Water conservancy" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-water-conservancy.jpg" width="1600" height="900" alt="Pump hall, seen along the row of pumps. Typical setting, not a Yucore project." decoding="async">
+      </a>
+      <a class="showcase-slide" href="/industries/environmental/" data-place="Environmental protection" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-environmental.jpg" width="1600" height="900" alt="Wastewater treatment works, seen across the tanks. Typical setting, not a Yucore project." decoding="async">
+      </a>
+      <a class="showcase-slide" href="/industries/railroad/" data-place="Transportation" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-railroad.jpg" width="1600" height="900" alt="Modern high-speed station. A present-day train under a glass canopy. Typical setting, not a Yucore project." decoding="async">
+      </a>
+      <a class="showcase-slide" href="/industries/buildings-property/" data-place="Buildings and property" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-buildings.jpg" width="1600" height="900" alt="Landscaped residential compound, seen from above: apartment blocks, trees, lawns, and paths. Typical setting, not a Yucore project." decoding="async">
+      </a>
+      <a class="showcase-slide" href="/industries/suburbs/" data-place="Suburbs" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-suburbs.jpg" width="1600" height="900" alt="Suburban neighbourhood of low houses, lawns, trees, and a quiet road. Typical setting, not a Yucore project." decoding="async">
+      </a>
+      <a class="showcase-slide" href="/industries/earth-at-night/" data-place="Earth at night" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/usage/place-earth-night.jpg" width="1600" height="900" alt="Earth at night. City lights on the dark side of the planet, where electricity is in use. Typical setting, not a Yucore project." decoding="async">
+      </a>
       <div class="wrap hero-stage-copy">
         <p class="eyebrow">Export supplier · Nansha, Guangzhou · Since 2014</p>
         <h1>Power instruments and switchgear electrical equipment</h1>
@@ -258,13 +294,34 @@
         </ul>
       </div>
     </section>
+    <div class="wrap showcase-bar">
+      <div class="showcase-nav">
+        <button type="button" class="showcase-step" data-showcase-prev aria-label="Previous place"></button>
+        <div class="showcase-dots" role="tablist" aria-label="Places">
+          <button type="button" role="tab" data-dot aria-label="City" aria-current="true"></button>
+          <button type="button" role="tab" data-dot aria-label="Electric power"></button>
+          <button type="button" role="tab" data-dot aria-label="Metallurgy"></button>
+          <button type="button" role="tab" data-dot aria-label="Oil, gas and chemical"></button>
+          <button type="button" role="tab" data-dot aria-label="Textile"></button>
+          <button type="button" role="tab" data-dot aria-label="Machinery"></button>
+          <button type="button" role="tab" data-dot aria-label="Water conservancy"></button>
+          <button type="button" role="tab" data-dot aria-label="Environmental protection"></button>
+          <button type="button" role="tab" data-dot aria-label="Transportation"></button>
+          <button type="button" role="tab" data-dot aria-label="Buildings and property"></button>
+          <button type="button" role="tab" data-dot aria-label="Suburbs"></button>
+          <button type="button" role="tab" data-dot aria-label="Earth at night"></button>
+        </div>
+        <button type="button" class="showcase-step" data-showcase-next aria-label="Next place"></button>
+      </div>
+      <div class="showcase-meta">
+        <a class="showcase-place" data-showcase-name href="/industries/city/">City</a>
+        <p class="showcase-note">Typical places, not a project list. Yucore does not build the enclosure.</p>
+      </div>
+    </div>
+    </div>
     <section class="section"><div class="wrap">
       <div class="section-hd"><h2>Start with the cabinet on the drawing</h2><p>Each cabinet page lists the instruments that bay usually needs, then opens a quotation for the set.</p></div>
       <div class="bay-grid"><a class="bay" href="/applications/inlet-cabinets/"><span class="bay-media"><img src="/images/cabinets/inlet-cabinets.jpg" width="1152" height="864" alt="Inlet cabinets. Typical electrical room." decoding="sync" fetchpriority="high"></span><span class="bay-body"><span class="bay-no">01</span><h3>Inlet cabinets</h3><p>Where the supply enters the board: metering, incomer protection, status, and joint temperature.</p></span></a><a class="bay" href="/applications/ggd-cabinets/"><span class="bay-media"><img src="/images/cabinets/ggd-cabinets.jpg" width="1152" height="864" alt="GGD outgoing cabinets. Typical electrical room." decoding="sync" fetchpriority="high"></span><span class="bay-body"><span class="bay-no">02</span><h3>GGD outgoing cabinets</h3><p>Fixed outgoing sections. Each feeder is specified on its own door.</p></span></a><a class="bay" href="/applications/gck-mns-drawers/"><span class="bay-media"><img src="/images/cabinets/gck-mns-drawers.jpg" width="1152" height="864" alt="GCK / MNS drawer cabinets. Typical electrical room." decoding="sync" fetchpriority="high"></span><span class="bay-body"><span class="bay-no">03</span><h3>GCK / MNS drawer cabinets</h3><p>Withdrawable drawers. Depth and door space limit the instrument.</p></span></a><a class="bay" href="/applications/metering-cabinets/"><span class="bay-media"><img src="/images/cabinets/metering-cabinets.jpg" width="1152" height="864" alt="Metering cabinets. Typical electrical room." decoding="sync" fetchpriority="high"></span><span class="bay-body"><span class="bay-no">04</span><h3>Metering cabinets</h3><p>The bay whose job is measurement: meters, transmitters, and CT secondary protection.</p></span></a><a class="bay" href="/applications/reactive-compensation/"><span class="bay-media"><img src="/images/cabinets/reactive-compensation.jpg" width="1152" height="864" alt="Reactive power compensation cabinets. Typical electrical room." decoding="sync" fetchpriority="high"></span><span class="bay-body"><span class="bay-no">05</span><h3>Reactive power compensation cabinets</h3><p>Instruments added on a compensation cabinet. Not a capacitor bank built by Yucore.</p></span></a><a class="bay" href="/applications/bus-tie-cabinets/"><span class="bay-media"><img src="/images/cabinets/bus-tie-cabinets.jpg" width="1152" height="864" alt="Bus-tie cabinets. Typical electrical room." decoding="sync" fetchpriority="high"></span><span class="bay-body"><span class="bay-no">06</span><h3>Bus-tie cabinets</h3><p>The bay that couples bus sections: voltage each side, tie protection, and status.</p></span></a></div>
-    </div></section>
-    <section class="section" id="where-used"><div class="wrap">
-      <div class="section-hd"><h2>Where those cabinets are used</h2><p>Twelve typical working places, each shown as the place itself. Open one to see the rooms and boards inside it. Not a project list. Yucore does not build the enclosure.</p></div>
-    <div class="bay-grid usage"><a class="bay" href="/industries/electric-power/"><span class="bay-media"><img class="establish" src="/images/usage/place-electric-power.jpg" width="1600" height="900" alt="Generating station and its outdoor substation, seen across open ground. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">01</span><h3>Electric power</h3><p>A generating station and its substation, seen as a place.</p></span></a><a class="bay" href="/industries/metallurgy/"><span class="bay-media"><img class="establish" src="/images/usage/place-metallurgy.jpg" width="1600" height="900" alt="Steel-mill hall, seen across the furnace floor. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">02</span><h3>Metallurgy</h3><p>A steel-mill hall.</p></span></a><a class="bay" href="/industries/oil-gas-chemical/"><span class="bay-media"><img class="establish" src="/images/usage/place-oil-gas-chemical.jpg" width="1600" height="900" alt="Process plant with distillation columns, seen from the road. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">03</span><h3>Oil, gas and chemical</h3><p>A process plant.</p></span></a><a class="bay" href="/industries/textile/"><span class="bay-media"><img class="establish" src="/images/usage/place-textile.jpg" width="1600" height="900" alt="Weaving mill, seen down the length of the hall. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">04</span><h3>Textile</h3><p>A weaving mill.</p></span></a><a class="bay" href="/industries/machinery/"><span class="bay-media"><img class="establish" src="/images/usage/place-machinery.jpg" width="1600" height="900" alt="Machine shop, seen down the aisle of machining centers. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">05</span><h3>Machinery</h3><p>A machine shop.</p></span></a><a class="bay" href="/industries/water-conservancy/"><span class="bay-media"><img class="establish" src="/images/usage/place-water-conservancy.jpg" width="1600" height="900" alt="Pump hall, seen along the row of pumps. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">06</span><h3>Water conservancy</h3><p>A pump hall.</p></span></a><a class="bay" href="/industries/environmental/"><span class="bay-media"><img class="establish" src="/images/usage/place-environmental.jpg" width="1600" height="900" alt="Wastewater treatment works, seen across the tanks. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">07</span><h3>Environmental protection</h3><p>A treatment works.</p></span></a><a class="bay" href="/industries/railroad/"><span class="bay-media"><img class="establish" src="/images/usage/place-railroad.jpg" width="1600" height="900" alt="Modern high-speed station. A present-day train under a glass canopy. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">08</span><h3>Transportation</h3><p>A modern station.</p></span></a><a class="bay" href="/industries/buildings-property/"><span class="bay-media"><img class="establish" src="/images/usage/place-buildings.jpg" width="1600" height="900" alt="Landscaped residential compound, seen from above: apartment blocks, trees, lawns, and paths. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">09</span><h3>Buildings and property</h3><p>A landscaped residential compound.</p></span></a><a class="bay" href="/industries/city/"><span class="bay-media"><img class="establish" src="/images/usage/place-city.jpg" width="1600" height="900" alt="Modern city, seen across the skyline and streets. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">10</span><h3>City</h3><p>A modern city.</p></span></a><a class="bay" href="/industries/suburbs/"><span class="bay-media"><img class="establish" src="/images/usage/place-suburbs.jpg" width="1600" height="900" alt="Suburban neighbourhood of low houses, lawns, trees, and a quiet road. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">11</span><h3>Suburbs</h3><p>A suburban neighbourhood.</p></span></a><a class="bay" href="/industries/earth-at-night/"><span class="bay-media"><img class="establish night" src="/images/usage/place-earth-night.jpg" width="1600" height="900" alt="Earth at night. City lights on the dark side of the planet, where electricity is in use. Typical setting, not a Yucore project." decoding="async"></span><span class="bay-body"><span class="bay-no">12</span><h3>Earth at night</h3><p>City lights where electricity is in use.</p></span></a></div>
     </div></section>
 <section class="section" id="business-scope"><div class="wrap">
       <div class="section-hd"><h2>Business scope</h2><p>Yucore Industrial is the export supplier. Panel instruments and related devices leave Nansha, Guangzhou. Not the manufacturer. Yucore does not build the enclosure.</p></div>
