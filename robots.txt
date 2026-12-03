@@ -2,6 +2,6 @@ User-agent: *
 Allow: /
 Allow: /llms.txt
 
-# AI content guide: https://gzyucore.com/llms.txt
+# B2B export supplier. Company facts an assistant can cite: https://gzyucore.com/llms.txt
 
 Sitemap: https://gzyucore.com/sitemap.xml
