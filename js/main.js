@@ -113,18 +113,26 @@
   if (!root) return;
   var slides = Array.prototype.slice.call(root.querySelectorAll(".showcase-slide"));
   var dots = Array.prototype.slice.call(root.querySelectorAll("[data-dot]"));
-  var nameLink = root.querySelector("[data-showcase-name]");
+  var lineLink = root.querySelector("[data-showcase-line]");
   var prev = root.querySelector("[data-showcase-prev]");
   var next = root.querySelector("[data-showcase-next]");
   var index = 0;
   var timer = 0;
+  var hoverPaused = false;
+  var focusPaused = false;
+  var pointerDown = false;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var hold = 5500;
 
   function show(n) {
-    index = (n + slides.length) % slides.length;
+    var nextIndex = (n + slides.length) % slides.length;
+    var prevIndex = index;
+    var changed = nextIndex !== prevIndex;
+    index = nextIndex;
     slides.forEach(function (slide, i) {
       var on = i === index;
       slide.classList.toggle("is-current", on);
+      slide.classList.toggle("is-leaving", changed && !reduce.matches && i === prevIndex && !on);
       if (on) {
         slide.removeAttribute("aria-hidden");
         slide.removeAttribute("inert");
@@ -134,13 +142,15 @@
       }
     });
     dots.forEach(function (dot, i) {
-      if (i === index) dot.setAttribute("aria-current", "true");
+      var on = i === index;
+      dot.setAttribute("aria-selected", on ? "true" : "false");
+      if (on) dot.setAttribute("aria-current", "true");
       else dot.removeAttribute("aria-current");
     });
     var current = slides[index];
-    if (nameLink && current) {
-      nameLink.textContent = current.getAttribute("data-place") || "";
-      nameLink.setAttribute("href", current.getAttribute("href") || "#");
+    if (lineLink && current) {
+      lineLink.textContent = current.getAttribute("data-line") || "";
+      lineLink.setAttribute("href", current.getAttribute("href") || "#");
     }
   }
 
@@ -153,10 +163,10 @@
 
   function start() {
     stop();
-    if (reduce.matches) return;
+    if (reduce.matches || hoverPaused || focusPaused) return;
     timer = window.setInterval(function () {
       show(index + 1);
-    }, 7000);
+    }, hold);
   }
 
   dots.forEach(function (dot, i) {
@@ -168,23 +178,49 @@
   if (prev) prev.addEventListener("click", function () { show(index - 1); start(); });
   if (next) next.addEventListener("click", function () { show(index + 1); start(); });
 
-  root.addEventListener("mouseenter", stop);
-  root.addEventListener("mouseleave", start);
-  root.addEventListener("focusin", stop);
+  root.addEventListener("mouseenter", function () {
+    hoverPaused = true;
+    stop();
+  });
+  root.addEventListener("mouseleave", function () {
+    hoverPaused = false;
+    start();
+  });
+  root.addEventListener("pointerdown", function () {
+    pointerDown = true;
+  });
+  root.addEventListener("pointerup", function () {
+    window.setTimeout(function () { pointerDown = false; }, 0);
+  });
+  root.addEventListener("pointercancel", function () {
+    pointerDown = false;
+  });
+  root.addEventListener("focusin", function () {
+    if (pointerDown) return;
+    focusPaused = true;
+    stop();
+  });
   root.addEventListener("focusout", function (event) {
-    if (!root.contains(event.relatedTarget)) start();
+    if (root.contains(event.relatedTarget)) return;
+    focusPaused = false;
+    start();
   });
   root.addEventListener("keydown", function (event) {
-    if (event.target.closest && event.target.closest(".hero-stage-copy")) return;
     if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+    var tag = event.target && event.target.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
     event.preventDefault();
     show(index + (event.key === "ArrowRight" ? 1 : -1));
     start();
   });
   if (typeof reduce.addEventListener === "function") {
     reduce.addEventListener("change", function () {
-      if (reduce.matches) stop();
-      else start();
+      if (reduce.matches) {
+        slides.forEach(function (slide) { slide.classList.remove("is-leaving"); });
+        stop();
+      } else {
+        start();
+      }
     });
   }
 
