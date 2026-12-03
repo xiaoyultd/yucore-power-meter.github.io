@@ -114,6 +114,7 @@
   var slides = Array.prototype.slice.call(root.querySelectorAll(".showcase-slide"));
   var dots = Array.prototype.slice.call(root.querySelectorAll("[data-dot]"));
   var lineLink = root.querySelector("[data-showcase-line]");
+  var frame = root.querySelector(".hero-frame");
   var prev = root.querySelector("[data-showcase-prev]");
   var next = root.querySelector("[data-showcase-next]");
   var index = 0;
@@ -151,6 +152,12 @@
     if (lineLink && current) {
       lineLink.textContent = current.getAttribute("data-line") || "";
       lineLink.setAttribute("href", current.getAttribute("href") || "#");
+    }
+    if (frame && current) {
+      frame.setAttribute("data-ink", current.getAttribute("data-ink") || "paper");
+      var scrim = current.getAttribute("data-scrim");
+      if (scrim) frame.setAttribute("data-scrim", scrim);
+      else frame.removeAttribute("data-scrim");
     }
   }
 
