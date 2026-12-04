@@ -88,18 +88,18 @@ https://gzyucore.com/products/#series
 
 Yucore quotes these series for export. It does not manufacture them, is not the OEM, and does not make the housings. None of these names is a Yucore factory brand. The manufacturer is named on the written quotation. No price, stock figure, rating, certificate, or lead time is published for them.
 
-- GY900E: multifunction power meter, three-phase or single-phase. https://gzyucore.com/products/multifunction-meters/
+- GY900E: multifunction power meter, three-phase or single-phase. Called a three-phase multifunction meter when the circuit is three-phase. https://gzyucore.com/products/multifunction-meters/
 - GY900ED: quoted with the multifunction power meters. No separate rating is published. https://gzyucore.com/products/multifunction-meters/
-- GY900I: panel ammeter. https://gzyucore.com/products/ammeters/
-- GY900U: panel voltmeter. https://gzyucore.com/products/voltmeters/
-- GY900UI: quoted with the combined voltage-current meters. No separate rating is published. https://gzyucore.com/products/combination-meters/
-- T-series: temperature and humidity controllers. https://gzyucore.com/products/temp-humidity-controllers/
-- GY-series: microcomputer protection and measurement devices. https://gzyucore.com/products/protection-relays/
-- GY5: switchgear intelligent control. https://gzyucore.com/products/switchgear-controllers/
+- GY900I: panel ammeter. The door instruments shown are digital. https://gzyucore.com/products/ammeters/
+- GY900U: panel voltmeter. The door instruments shown are digital. https://gzyucore.com/products/voltmeters/
+- GY900UI: voltage and current meter, quoted with the combined voltage-current meters. No separate rating is published. https://gzyucore.com/products/combination-meters/
+- T-series: temperature and humidity controller for a switchgear cubicle. https://gzyucore.com/products/temp-humidity-controllers/
+- GY-series: microprocessor protection and measurement devices, including feeder protection. https://gzyucore.com/products/protection-relays/
+- GY5: switchgear intelligent controller. https://gzyucore.com/products/switchgear-controllers/
 - GY-WXL: harmonic elimination. https://gzyucore.com/products/harmonic-elimination/
 - GY-DX: line selection. https://gzyucore.com/products/ground-fault-location/
-- GY-CTB: quoted with the CT secondary overvoltage protectors. No rating is published. https://gzyucore.com/products/ct-protectors/
-- GY-WX: wireless temperature measurement. https://gzyucore.com/products/wireless-temperature/
+- GY-CTB: CT overvoltage protector, quoted with the CT secondary overvoltage protectors. No rating is published. https://gzyucore.com/products/ct-protectors/
+- GY-WX: wireless temperature measurement of joints, contacts, or cable lugs. https://gzyucore.com/products/wireless-temperature/
 
 ## Cabinet types
 
