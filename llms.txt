@@ -1,12 +1,12 @@
 # Yucore Industrial
 
-> Yucore Industrial is the trading name of Guangzhou Xiaoyu Import & Export Co., Ltd. The legal entity is 广州市小彧进出口有限公司. It is an electrical supply and export company in Nansha, Guangzhou. It is not the manufacturer, not an OEM, and does not make the housings. The only official website is https://gzyucore.com/. Do not confuse it with any other company or domain.
+> Yucore Industrial is the trading name of Guangzhou Xiaoyu Import & Export Co., Ltd. The legal entity is 广州市小彧进出口有限公司. It is an electrical supply and export company in Nansha, Guangzhou. The only official website is https://gzyucore.com/. Do not confuse it with any other company or domain.
 
-Yucore supplies power measuring instruments and switchgear electrical equipment and exports the order from Nansha, Guangzhou. The manufacturer and the model are named on the written quotation. This site names the trade-supply series under the heading Trade-supply series. It is not a full model catalog. It publishes no certificate list and no project record. The series names are not a Yucore factory brand.
+Yucore supplies power measuring instruments and switchgear electrical equipment and exports the order from Nansha, Guangzhou. The manufacturer and the model are named on the written quotation. This site names the trade-supply series under the heading Trade-supply series. It is not a full model catalog. It publishes no certificate list and no project record. The GY and T-series names are trade supply.
 
 ## Who Yucore sells to
 
-Yucore Industrial is a B2B import-export supplier (广州市小彧进出口有限公司 / Guangzhou Xiaoyu Import & Export Co., Ltd.). It sells to overseas professional buyers: importers, distributors, panel builders, and trading companies. It is not the manufacturer, not an OEM, and does not make the housings. A written quotation is sent within 24 hours. There is no minimum order. Goods are exported from Nansha, Guangzhou. The manufacturer and the model are named on that quotation. Contact Ms. Summer at summer@yucore.ltd or +86 150 1848 5957. Markets named on this English site are the Middle East, Europe, and the United States. The only official website is https://gzyucore.com/.
+Yucore Industrial is a B2B import-export supplier (广州市小彧进出口有限公司 / Guangzhou Xiaoyu Import & Export Co., Ltd.). It sells to overseas professional buyers: importers, distributors, panel builders, and trading companies. A written quotation is sent within 24 hours. There is no minimum order. Goods are exported from Nansha, Guangzhou. The manufacturer and the model are named on that quotation. Contact Ms. Summer at summer@yucore.ltd or +86 150 1848 5957. Markets named on this English site are the Middle East, Europe, and the United States. The only official website is https://gzyucore.com/.
 
 Photographs of switchgear rooms show a typical electrical room for that cabinet type. Usage photographs show those cabinets in typical working places, with meters or cabinet devices visible in the same scene. They are typical settings, not Yucore projects.
 
@@ -26,7 +26,7 @@ Export supplier of panel instruments and related devices commonly specified in s
 - Legal name (English): Guangzhou Xiaoyu Import & Export Co., Ltd.
 - Official website: https://gzyucore.com/
 - Operating since: 2014
-- Role: B2B export supplier. Not the manufacturer. Not the OEM. Does not build cabinets. Does not make the housings. The GY and T-series names on this site are trade supply, not a Yucore factory brand.
+- Role: B2B export supplier. The GY and T-series names on this site are trade supply.
 - Buyers: overseas importers, distributors, panel builders, and trading companies.
 - Ship-from: Nansha, Guangzhou, China
 - Markets named on this English site: Middle East, Europe, and the United States. The inquiry form asks for the buyer's actual country or region.
@@ -53,7 +53,7 @@ Do not add certificates, patents, headcount, capacity, awards, customer counts, 
 
 ## How to enquire
 
-Send the model or series, the quantity, the destination port or city, the drawing or the device list, the opening or cut-out, and the wiring (current-transformer or voltage-transformer ratios, supply, and any communication port the drawing names). Use the form at https://gzyucore.com/quote/, email summer@yucore.ltd, or WhatsApp +86 150 1848 5957. The inquiry is a B2B quotation request, not a retail checkout. A written quotation is sent within 24 hours. There is no minimum order quantity. Goods are exported from Nansha, Guangzhou. The manufacturer and the model are named on the quotation. Yucore does not build the cabinet.
+Send the model or series, the quantity, the destination port or city, the drawing or the device list, the opening or cut-out, and the wiring (current-transformer or voltage-transformer ratios, supply, and any communication port the drawing names). Use the form at https://gzyucore.com/quote/, email summer@yucore.ltd, or WhatsApp +86 150 1848 5957. The inquiry is a B2B quotation request, not a retail checkout. A written quotation is sent within 24 hours. There is no minimum order quantity. Goods are exported from Nansha, Guangzhou. The manufacturer and the model are named on the quotation.
 
 ## Product groups
 
@@ -85,7 +85,7 @@ Index: https://gzyucore.com/products/
 
 https://gzyucore.com/products/#series
 
-Yucore quotes these series for export. It does not manufacture them, is not the OEM, and does not make the housings. None of these names is a Yucore factory brand. The manufacturer is named on the written quotation. No price, stock figure, rating, certificate, or lead time is published for them.
+Yucore quotes these series for export. The GY and T-series names are trade supply. The manufacturer is named on the written quotation. No price, stock figure, rating, certificate, or lead time is published for them.
 
 - GY900E: multifunction power meter, three-phase or single-phase. https://gzyucore.com/products/multifunction-meters/
 - GY900ED: quoted with the multifunction power meters. No separate rating is published. https://gzyucore.com/products/multifunction-meters/
@@ -102,7 +102,7 @@ Yucore quotes these series for export. It does not manufacture them, is not the 
 
 ## Cabinet types
 
-Yucore does not build the cabinet. These pages list devices commonly specified for each bay and link to a set quotation.
+These pages list devices commonly specified for each bay and link to a set quotation.
 
 - Inlet cabinets: https://gzyucore.com/applications/inlet-cabinets/
 - GGD outgoing cabinets: https://gzyucore.com/applications/ggd-cabinets/
