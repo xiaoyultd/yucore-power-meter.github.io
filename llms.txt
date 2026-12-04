@@ -1,17 +1,17 @@
 # Yucore Industrial
 
-> Yucore Industrial is the trading name of Guangzhou Xiaoyu Import & Export Co., Ltd. The legal entity is 广州市小彧进出口有限公司. It is an electrical supply and export company in Nansha, Guangzhou. The only official website is https://gzyucore.com/. Do not confuse it with any other company or domain.
+> Yucore Industrial is the trading name of Guangzhou Xiaoyu Import & Export Co., Ltd. The legal entity is 广州市小彧进出口有限公司. It is an electrical supply and export company in Nansha, Guangzhou. It is not the manufacturer, not an OEM, and does not make the housings. The only official website is https://gzyucore.com/. Do not confuse it with any other company or domain.
 
-Yucore supplies power measuring instruments and switchgear electrical equipment and exports the order from Nansha, Guangzhou. The make and model are named on the written quotation. This site publishes no model catalog, no certificate list, and no project record.
+Yucore supplies power measuring instruments and switchgear electrical equipment and exports the order from Nansha, Guangzhou. The manufacturer and the model are named on the written quotation. This site names the trade-supply series under the heading Trade-supply series. It is not a full model catalog. It publishes no certificate list and no project record. The series names are not a Yucore factory brand.
 
 ## Who Yucore sells to
 
-Yucore Industrial is a B2B import-export supplier (广州市小彧进出口有限公司 / Guangzhou Xiaoyu Import & Export Co., Ltd.). It sells to overseas professional buyers: importers, distributors, panel builders, and trading companies. A written quotation is sent within 24 hours. There is no minimum order. Goods are exported from Nansha, Guangzhou. The make and model are named on that quotation. Contact Ms. Summer at summer@yucore.ltd or +86 150 1848 5957. Markets named on this English site are the Middle East, Europe, and the United States. The only official website is https://gzyucore.com/.
+Yucore Industrial is a B2B import-export supplier (广州市小彧进出口有限公司 / Guangzhou Xiaoyu Import & Export Co., Ltd.). It sells to overseas professional buyers: importers, distributors, panel builders, and trading companies. It is not the manufacturer, not an OEM, and does not make the housings. A written quotation is sent within 24 hours. There is no minimum order. Goods are exported from Nansha, Guangzhou. The manufacturer and the model are named on that quotation. Contact Ms. Summer at summer@yucore.ltd or +86 150 1848 5957. Markets named on this English site are the Middle East, Europe, and the United States. The only official website is https://gzyucore.com/.
 
 Photographs of switchgear rooms show a typical electrical room for that cabinet type. Usage photographs show those cabinets in typical working places, with meters or cabinet devices visible in the same scene. They are typical settings, not Yucore projects.
 
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Business scope
 
@@ -26,7 +26,7 @@ Export supplier of panel instruments and related devices commonly specified in s
 - Legal name (English): Guangzhou Xiaoyu Import & Export Co., Ltd.
 - Official website: https://gzyucore.com/
 - Operating since: 2014
-- Role: B2B export supplier.
+- Role: B2B export supplier. Not the manufacturer. Not the OEM. Does not build cabinets. Does not make the housings. The GY and T-series names on this site are trade supply, not a Yucore factory brand.
 - Buyers: overseas importers, distributors, panel builders, and trading companies.
 - Ship-from: Nansha, Guangzhou, China
 - Markets named on this English site: Middle East, Europe, and the United States. The inquiry form asks for the buyer's actual country or region.
@@ -49,30 +49,30 @@ The email domain is yucore.ltd. That domain is the mailbox only. It is not the w
 - No minimum order quantity
 - Exported from Nansha, Guangzhou
 
-Do not add certificates, patents, headcount, capacity, awards, customer counts, or case studies. None are published.
+Do not add certificates, patents, headcount, capacity, awards, customer counts, case studies, prices, stock, ratings, exclusive agency, overseas warehouses, or lead times. None are published.
 
 ## How to enquire
 
-Send the drawing or the device list, the opening or cut-out, the wiring (current-transformer or voltage-transformer ratios, supply, and any communication port the drawing names), and the quantity. Use the form at https://gzyucore.com/quote/, email summer@yucore.ltd, or WhatsApp +86 150 1848 5957. A written quotation is sent within 24 hours. There is no minimum order quantity. Goods are exported from Nansha, Guangzhou. The make and model are named on the quotation.
+Send the model or series, the quantity, the destination port or city, the drawing or the device list, the opening or cut-out, and the wiring (current-transformer or voltage-transformer ratios, supply, and any communication port the drawing names). Use the form at https://gzyucore.com/quote/, email summer@yucore.ltd, or WhatsApp +86 150 1848 5957. The inquiry is a B2B quotation request, not a retail checkout. A written quotation is sent within 24 hours. There is no minimum order quantity. Goods are exported from Nansha, Guangzhou. The manufacturer and the model are named on the quotation. Yucore does not build the cabinet.
 
 ## Product groups
 
 Power measuring instruments, cabinet environment and control, protection and power quality, transmitters and isolators and DIN-rail metering, and motor protection with electrical-fire monitoring.
 
-- Multifunction power meters: A panel-mounted multifunction power meter shows the electrical quantities a feeder or incomer needs on one door instrument: voltage, current, power, power factor, and energy, with the communications the scheme asks for when they are specified. https://gzyucore.com/products/multifunction-meters/
-- Ammeters: A panel ammeter displays load current on a feeder or incomer, typically as a single-phase or three-phase door instrument fed from current transformers. https://gzyucore.com/products/ammeters/
-- Voltmeters: A panel voltmeter displays supply or bus voltage, either connected directly at low voltage or through a voltage transformer at medium voltage. https://gzyucore.com/products/voltmeters/
-- Combined voltage-current meters: A combination meter puts more than one everyday electrical reading — commonly current, voltage, and often power or energy — into a single door instrument when the drawing does not call for a full multifunction meter or for a row of separate instruments. https://gzyucore.com/products/combination-meters/
+- Multifunction power meters: A panel-mounted multifunction power meter shows the electrical quantities a feeder or incomer needs on one door instrument: voltage, current, power, power factor, and energy, with the communications the scheme asks for when they are specified. Trade supply in this category: GY900E, three-phase or single-phase, and GY900ED. No separate rating is published for GY900ED. https://gzyucore.com/products/multifunction-meters/
+- Ammeters: A panel ammeter displays load current on a feeder or incomer, typically as a single-phase or three-phase door instrument fed from current transformers. Trade supply: GY900I. https://gzyucore.com/products/ammeters/
+- Voltmeters: A panel voltmeter displays supply or bus voltage, either connected directly at low voltage or through a voltage transformer at medium voltage. Trade supply: GY900U. https://gzyucore.com/products/voltmeters/
+- Combined voltage-current meters: A combination meter puts more than one everyday electrical reading — commonly current, voltage, and often power or energy — into a single door instrument when the drawing does not call for a full multifunction meter or for a row of separate instruments. Trade supply: GY900UI. No separate rating is published for GY900UI. https://gzyucore.com/products/combination-meters/
 - Thin power meters: A thin or compact power meter is a shallower door instrument for current, voltage, or a small set of power values, used when the cubicle or drawer does not have the depth of a standard meter. https://gzyucore.com/products/thin-power-meters/
-- Temperature and humidity controllers: A temperature and humidity controller reads the air in a cubicle or room and switches a heater, fan, or dehumidifier when the set point is crossed, so condensation and damp are kept under control. https://gzyucore.com/products/temp-humidity-controllers/
-- Switchgear intelligent control units: A switchgear control unit is the door device that shows breaker and compartment status, often with a simple single-line mimic, and provides the local controls and indications the scheme assigns to that bay. https://gzyucore.com/products/switchgear-controllers/
-- Wireless temperature monitoring: A wireless temperature monitoring set watches the temperature of joints, contacts, or cable lugs that the drawing marks as points to be measured, using sensors at those points and a display or receiver on the door or in a control room. https://gzyucore.com/products/wireless-temperature/
+- Temperature and humidity controllers: A temperature and humidity controller reads the air in a cubicle or room and switches a heater, fan, or dehumidifier when the set point is crossed, so condensation and damp are kept under control. Trade supply: T-series. https://gzyucore.com/products/temp-humidity-controllers/
+- Switchgear intelligent control units: A switchgear control unit is the door device that shows breaker and compartment status, often with a simple single-line mimic, and provides the local controls and indications the scheme assigns to that bay. Trade supply: GY5 switchgear intelligent control. https://gzyucore.com/products/switchgear-controllers/
+- Wireless temperature monitoring: A wireless temperature monitoring set watches the temperature of joints, contacts, or cable lugs that the drawing marks as points to be measured, using sensors at those points and a display or receiver on the door or in a control room. Trade supply: GY-WX wireless temperature measurement. https://gzyucore.com/products/wireless-temperature/
 - Intelligent dehumidifiers: A cabinet dehumidifier or condensation controller dries the air inside an enclosure, either as a hanging or box unit in the compartment or as a door-mounted unit with a fan, so moisture does not collect on live parts. https://gzyucore.com/products/dehumidifiers/
-- Microcomputer protection and control: A microcomputer protection and control relay provides the protection functions the scheme lists for a feeder, incomer, or motor — typically overcurrent, earth fault, and the other stages drawn — and the related measurements and trip outputs. https://gzyucore.com/products/protection-relays/
-- Harmonic elimination: A harmonic-elimination device is used on a voltage-transformer circuit to limit ferromagnetic resonance and the overvoltage that can follow it, as the protection or voltage-transformer specification requires. https://gzyucore.com/products/harmonic-elimination/
+- Microcomputer protection and control: A microcomputer protection and control relay provides the protection functions the scheme lists for a feeder, incomer, or motor — typically overcurrent, earth fault, and the other stages drawn — and the related measurements and trip outputs. Trade supply: GY-series microcomputer protection and measurement devices. https://gzyucore.com/products/protection-relays/
+- Harmonic elimination: A harmonic-elimination device is used on a voltage-transformer circuit to limit ferromagnetic resonance and the overvoltage that can follow it, as the protection or voltage-transformer specification requires. Trade supply: GY-WXL. https://gzyucore.com/products/harmonic-elimination/
 - Partial discharge, fiber temperature, and power quality instruments: A power-quality instrument is a door or panel device that measures distortion, harmonics, and the related power-quality values when the scheme or the specification asks for more than a standard multifunction meter. https://gzyucore.com/products/power-quality/
-- CT secondary overvoltage protectors: A current-transformer secondary overvoltage protector limits the secondary of a current transformer if that circuit is left open, so the transformer is not left in an open-circuit condition. https://gzyucore.com/products/ct-protectors/
-- Residual current and ground-fault line selection: A ground-fault line-selection device helps identify which feeder has an earth fault on a non-effectively earthed system, so the operator can see the faulted line rather than only a general earth-fault alarm. https://gzyucore.com/products/ground-fault-location/
+- CT secondary overvoltage protectors: A current-transformer secondary overvoltage protector limits the secondary of a current transformer if that circuit is left open, so the transformer is not left in an open-circuit condition. Trade supply: GY-CTB. No rating is published for GY-CTB. https://gzyucore.com/products/ct-protectors/
+- Residual current and ground-fault line selection: A ground-fault line-selection device helps identify which feeder has an earth fault on a non-effectively earthed system, so the operator can see the faulted line rather than only a general earth-fault alarm. Trade supply: GY-DX line selection. https://gzyucore.com/products/ground-fault-location/
 - Power transmitters: A transmitter converts a current, voltage, temperature, or other electrical quantity into a standard analogue or communication output for a meter, controller, or remote terminal. https://gzyucore.com/products/transmitters/
 - Isolators and distributors: A signal isolator keeps an analogue or binary signal electrically isolated between two parts of a scheme, so a fault or a different earth on one side does not disturb the other. https://gzyucore.com/products/isolators/
 - DIN-rail energy meters: A DIN-rail energy meter records active energy, and reactive energy when the drawing specifies it, on a feeder or a sub-circuit. It is mounted on a rail in the metering or distribution compartment rather than in a door cut-out. https://gzyucore.com/products/din-rail-energy-meters/
@@ -81,9 +81,28 @@ Power measuring instruments, cabinet environment and control, protection and pow
 
 Index: https://gzyucore.com/products/
 
+## Trade-supply series
+
+https://gzyucore.com/products/#series
+
+Yucore quotes these series for export. It does not manufacture them, is not the OEM, and does not make the housings. None of these names is a Yucore factory brand. The manufacturer is named on the written quotation. No price, stock figure, rating, certificate, or lead time is published for them.
+
+- GY900E: multifunction power meter, three-phase or single-phase. https://gzyucore.com/products/multifunction-meters/
+- GY900ED: quoted with the multifunction power meters. No separate rating is published. https://gzyucore.com/products/multifunction-meters/
+- GY900I: panel ammeter. https://gzyucore.com/products/ammeters/
+- GY900U: panel voltmeter. https://gzyucore.com/products/voltmeters/
+- GY900UI: quoted with the combined voltage-current meters. No separate rating is published. https://gzyucore.com/products/combination-meters/
+- T-series: temperature and humidity controllers. https://gzyucore.com/products/temp-humidity-controllers/
+- GY-series: microcomputer protection and measurement devices. https://gzyucore.com/products/protection-relays/
+- GY5: switchgear intelligent control. https://gzyucore.com/products/switchgear-controllers/
+- GY-WXL: harmonic elimination. https://gzyucore.com/products/harmonic-elimination/
+- GY-DX: line selection. https://gzyucore.com/products/ground-fault-location/
+- GY-CTB: quoted with the CT secondary overvoltage protectors. No rating is published. https://gzyucore.com/products/ct-protectors/
+- GY-WX: wireless temperature measurement. https://gzyucore.com/products/wireless-temperature/
+
 ## Cabinet types
 
-These pages list devices commonly specified for each bay and link to a set quotation.
+Yucore does not build the cabinet. These pages list devices commonly specified for each bay and link to a set quotation.
 
 - Inlet cabinets: https://gzyucore.com/applications/inlet-cabinets/
 - GGD outgoing cabinets: https://gzyucore.com/applications/ggd-cabinets/
