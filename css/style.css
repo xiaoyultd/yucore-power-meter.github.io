@@ -1120,12 +1120,32 @@ body.home .hero-frame::after {
   align-items: start;
 }
 .home-philosophy h1 {
-  max-width: 16ch;
+  max-width: 14em;
   margin: 0 0 16px;
   font-size: clamp(1.85rem, 2.8vw, 2.4rem);
   line-height: 1.15;
   font-weight: 560;
   letter-spacing: -0.02em;
+}
+.home-points {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  max-width: 38rem;
+}
+.home-points li {
+  margin: 0;
+  padding: 12px 0 0;
+  line-height: 1.55;
+}
+.home-points strong {
+  display: block;
+  margin-bottom: 2px;
+  color: #8a7044;
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 .home-philosophy .lede {
   max-width: 38rem;
@@ -1451,7 +1471,11 @@ h3 { font-size: 1.02rem; letter-spacing: -0.015em; font-weight: 650; }
   color: var(--ink-soft);
 }
 .crumbs { padding-top: 20px; font-size: 0.84rem; }
-.page-head { padding: 8px 0 2px; }
+.page-head { padding: 16px 0 8px; }
+.page-head h1 { line-height: 1.16; }
+/* The first anchored group sits just under the page title. Give it enough
+   offset that the sticky header does not slice that title. */
+.page-head + .section[id] { scroll-margin-top: 12rem; }
 
 .section { padding: 32px 0 4px; }
 .section-hd {
