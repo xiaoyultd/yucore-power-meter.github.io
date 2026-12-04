@@ -59,6 +59,22 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
+  font-family: "Cormorant Garamond";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/cormorant-garamond-latin-ext-500-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
   font-family: "Yucore Han";
   font-style: normal;
   font-weight: 400;
@@ -1166,46 +1182,41 @@ body.home .hero-frame::after {
 .home-lead .btn-text { color: #1c1e1a !important; }
 .home-lead .btn:focus-visible { outline: 2px solid #8a7044; outline-offset: 3px; }
 
-.home-idea { padding: 80px 0 96px; }
-.home-philosophy-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.75fr);
-  gap: 32px 56px;
-  align-items: start;
+.home-idea { padding: 96px 0 96px; }
+.home-philosophy {
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
 }
-.home-philosophy .eyebrow { margin: 0 0 16px; }
+.home-philosophy .eyebrow { margin: 0 0 22px; }
 .home-philosophy h1 {
-  max-width: 15em;
-  margin: 0;
-  font-size: clamp(2.55rem, 3.15vw, 3.1rem);
-  line-height: 1.06;
-  font-weight: 560;
-  letter-spacing: -0.034em;
+  max-width: 12em;
+  margin: 0 auto;
+  font-family: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(3.6rem, 6.6vw, 6.4rem);
+  line-height: 0.96;
+  letter-spacing: -0.018em;
   text-wrap: balance;
+  color: #1c1e1a;
 }
 .home-rule {
   display: block;
   width: 48px;
   height: 1px;
-  margin: 24px 0 0;
+  margin: 28px auto 0;
   background: #8a7044;
 }
-.home-aside-note { display: grid; gap: 20px; align-content: start; }
 .home-lede {
-  margin: 0;
-  max-width: 42ch;
-  font-size: 1.0625rem;
+  margin: 22px auto 0;
+  max-width: 46ch;
+  font-family: var(--font-text);
+  font-style: normal;
   font-weight: 420;
+  font-size: 1rem;
   line-height: 1.55;
-  color: #3a3d36;
-}
-.home-aside-photo { margin: 0; }
-.home-aside-photo img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  border: 1px solid #c4b496;
+  color: #5e5a52;
 }
 .home-paths {
   display: grid;
@@ -1540,10 +1551,13 @@ body.home .site-footer { margin-top: 56px; }
   }
   .home-lead { padding-top: 32px; }
   .home-lead h1 { max-width: none; }
-  .home-idea { padding: 48px 0 64px; }
-  .home-philosophy-grid { grid-template-columns: 1fr; gap: 24px; }
-  .home-philosophy h1 { max-width: none; font-size: clamp(2rem, 8.4vw, 2.4rem); }
-  .home-lede { max-width: none; font-size: 1.02rem; }
+  .home-idea { padding: 56px 0 64px; }
+  .home-philosophy h1 {
+    max-width: 10.5em;
+    font-size: clamp(2.85rem, 12.2vw, 3.6rem);
+    line-height: 1.02;
+  }
+  .home-lede { max-width: 34ch; font-size: 0.98rem; }
   .home-paths { grid-template-columns: 1fr 1fr; margin-top: 32px; }
   .home-contact {
     grid-template-columns: 1fr;
