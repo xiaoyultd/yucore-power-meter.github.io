@@ -1113,12 +1113,7 @@ body.home .hero-frame::after {
 .home-lead .btn:focus-visible { outline: 2px solid #8a7044; outline-offset: 3px; }
 
 .home-idea { padding: 48px 0 72px; }
-.home-idea-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.75fr);
-  gap: 40px 64px;
-  align-items: start;
-}
+.home-idea-grid { display: block; }
 .home-philosophy .eyebrow { margin-bottom: 10px; }
 .home-philosophy h1 {
   max-width: 16em;
@@ -1159,18 +1154,70 @@ body.home .hero-frame::after {
 .home-paths a { color: #1c1e1a; }
 .home-paths a:hover { color: #8a7044; }
 .home-contact {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.82fr) minmax(280px, 1.18fr);
+  gap: 32px 72px;
+  align-items: start;
+  margin-top: 48px;
+  padding-top: 22px;
   border-top: 1px solid #1c1e1a;
-  padding-top: 14px;
 }
 .home-contact h2 {
-  margin: 0 0 12px;
+  margin: 0 0 14px;
   font-size: 0.72rem;
-  font-weight: 600;
+  font-weight: 650;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: #8a7044;
 }
-.home-contact p { margin: 0 0 8px; line-height: 1.45; }
+.home-contact-name {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.45;
+  font-weight: 650;
+}
+.home-contact-en {
+  margin: 4px 0 0;
+  max-width: 26rem;
+  line-height: 1.45;
+  color: #3a3d36;
+}
+.home-contact-person {
+  margin: 12px 0 0;
+  font-weight: 650;
+  line-height: 1.4;
+}
+.home-contact-service {
+  margin: 18px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #c4b496;
+  max-width: 24rem;
+  line-height: 1.45;
+}
+.home-contact-grid {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 24px;
+  row-gap: 14px;
+  margin: 0;
+  align-items: start;
+}
+.home-contact-grid dt {
+  margin: 0;
+  padding-top: 0.28em;
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8a7044;
+  white-space: nowrap;
+}
+.home-contact-grid dd {
+  margin: 0;
+  line-height: 1.45;
+}
+.home-contact-line { display: block; }
+.home-contact-line + .home-contact-line { margin-top: 4px; }
 .home-contact a { color: #1c1e1a; text-decoration: underline; text-underline-offset: 2px; }
 .home-contact a:hover { color: #8a7044; }
 .home-contact .btn {
@@ -1178,7 +1225,7 @@ body.home .hero-frame::after {
   text-decoration: none;
 }
 .home-contact .btn:hover { color: #f4f3ef; }
-.home-contact-go { margin-top: 16px; }
+.home-contact-go { margin: 18px 0 0; }
 .home-contact .btn:focus-visible,
 .home-paths a:focus-visible { outline: 2px solid #8a7044; outline-offset: 3px; }
 .showcase-dots { display: flex; flex-wrap: nowrap; align-items: center; }
@@ -1391,8 +1438,14 @@ body.home .site-footer { margin-top: 56px; }
   .home-lead { padding-top: 32px; }
   .home-lead h1 { max-width: none; }
   .home-idea { padding: 32px 0 48px; }
-  .home-idea-grid { grid-template-columns: 1fr; gap: 32px; }
+  .home-idea-grid { display: block; }
   .home-philosophy h1 { max-width: none; }
+  .home-contact {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-top: 36px;
+  }
+  .home-contact-grid { column-gap: 16px; }
 }
 @media (max-width: 640px) {
   .home-entries { grid-template-columns: 1fr 1fr; gap: 24px 14px; }
