@@ -121,6 +121,7 @@
   var slides = Array.prototype.slice.call(root.querySelectorAll(".showcase-slide"));
   var dots = Array.prototype.slice.call(root.querySelectorAll("[data-dot]"));
   var lineLink = root.querySelector("[data-showcase-line]");
+  var slogan = root.querySelector(".showcase-slogan");
   var frame = root.querySelector(".hero-frame");
   var prev = root.querySelector("[data-showcase-prev]");
   var next = root.querySelector("[data-showcase-next]");
@@ -156,9 +157,20 @@
       else dot.removeAttribute("aria-current");
     });
     var current = slides[index];
+    var sloganOn = !!(current && current.hasAttribute("data-slogan"));
+    if (frame) frame.classList.toggle("is-slogan", sloganOn);
+    if (slogan) slogan.setAttribute("aria-hidden", sloganOn ? "false" : "true");
     if (lineLink && current) {
-      lineLink.textContent = current.getAttribute("data-line") || "";
-      lineLink.setAttribute("href", current.getAttribute("href") || "#");
+      if (sloganOn) {
+        lineLink.textContent = "";
+        lineLink.setAttribute("hidden", "");
+        lineLink.setAttribute("tabindex", "-1");
+      } else {
+        lineLink.removeAttribute("hidden");
+        lineLink.removeAttribute("tabindex");
+        lineLink.textContent = current.getAttribute("data-line") || "";
+        lineLink.setAttribute("href", current.getAttribute("href") || "#");
+      }
     }
     if (frame && current) {
       frame.setAttribute("data-ink", current.getAttribute("data-ink") || "paper");
