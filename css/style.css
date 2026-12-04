@@ -132,6 +132,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .utility a { color: white; text-decoration: none; }
 .utility a:hover { text-decoration: underline; }
 .utility p { margin: 0; }
+.utility-hours::before { content: "· "; }
 
 .site-header {
   position: sticky;
@@ -921,14 +922,33 @@ details.faq summary::after { color: #1c1e1a; }
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.3fr repeat(4, 1fr);
-  gap: 22px;
+  grid-template-columns: 1.45fr repeat(4, 1fr);
+  gap: 28px 32px;
 }
 .site-footer a { color: white; text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
 .site-footer h2 { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
-.site-footer li + li { margin-top: 4px; }
+.site-footer li { line-height: 1.45; }
+.site-footer li + li { margin-top: 10px; }
+.footer-role { margin: 8px 0 0; max-width: 36ch; line-height: 1.45; color: #d9d4cb; }
+.footer-facts {
+  display: grid;
+  grid-template-columns: 4.75rem minmax(0, 1fr);
+  gap: 12px 16px;
+  margin: 18px 0 0;
+}
+.footer-facts dt {
+  margin: 0;
+  color: #c8b48a;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 550;
+  letter-spacing: 0.12em;
+  line-height: 1.45;
+  text-transform: uppercase;
+}
+.footer-facts dd { margin: 0; line-height: 1.45; }
 .footer-base {
   border-top: 1px solid rgba(196, 180, 150, 0.35);
   margin-top: 22px;
@@ -969,7 +989,11 @@ details.faq summary::after { color: #1c1e1a; }
 @media (max-width: 700px) {
   .drawing { overflow-x: auto; }
   .drawing svg, .drawing-hd, .drawing-ft { min-width: 640px; }
-  .utility-hours { display: none; }
+  .utility-hours {
+    display: block;
+    white-space: nowrap;
+  }
+  .utility-hours::before { content: none; }
 }
 @media (max-width: 640px) {
   .bay-grid, .card-grid, .fact-list, .steps { grid-template-columns: 1fr; }
@@ -1143,12 +1167,18 @@ body.home .hero-frame::after {
 .home-lead .btn:focus-visible { outline: 2px solid #8a7044; outline-offset: 3px; }
 
 .home-idea { padding: 80px 0 96px; }
+.home-philosophy-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.75fr);
+  gap: 32px 56px;
+  align-items: start;
+}
 .home-philosophy .eyebrow { margin: 0 0 16px; }
 .home-philosophy h1 {
-  max-width: 16em;
+  max-width: 15em;
   margin: 0;
-  font-size: clamp(2.35rem, 3.6vw, 3.25rem);
-  line-height: 1.08;
+  font-size: clamp(2.55rem, 3.15vw, 3.1rem);
+  line-height: 1.06;
   font-weight: 560;
   letter-spacing: -0.034em;
   text-wrap: balance;
@@ -1160,13 +1190,22 @@ body.home .hero-frame::after {
   margin: 24px 0 0;
   background: #8a7044;
 }
+.home-aside-note { display: grid; gap: 20px; align-content: start; }
 .home-lede {
-  margin: 24px 0 0;
-  max-width: 62ch;
-  font-size: 1.125rem;
+  margin: 0;
+  max-width: 42ch;
+  font-size: 1.0625rem;
   font-weight: 420;
   line-height: 1.55;
   color: #3a3d36;
+}
+.home-aside-photo { margin: 0; }
+.home-aside-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid #c4b496;
 }
 .home-paths {
   display: grid;
@@ -1204,18 +1243,19 @@ body.home .hero-frame::after {
 .home-contact {
   display: grid;
   grid-template-columns: minmax(240px, 0.86fr) minmax(320px, 1.14fr);
-  gap: 48px 64px;
+  gap: 28px 56px;
   align-items: start;
-  margin-top: 80px;
-  padding: 40px 40px 48px;
+  margin-top: 64px;
+  padding: 28px 32px 32px;
   background: #ebe7df;
   border-top: 2px solid #8a7044;
 }
 .home-contact h2 {
-  margin: 0 0 16px;
+  margin: 0 0 14px;
   font-size: 0.75rem;
-  font-weight: 650;
-  letter-spacing: 0.16em;
+  font-weight: 550;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
   text-transform: uppercase;
   color: #8a7044;
 }
@@ -1257,17 +1297,17 @@ body.home .hero-frame::after {
 .home-contact-grid dt,
 .home-contact-grid dd {
   margin: 0;
-  padding: 16px 0;
+  padding: 12px 0;
   border-bottom: 1px solid #d4cfc4;
 }
 .home-contact-grid dt:first-of-type,
 .home-contact-grid dd:first-of-type {
-  border-top: 1px solid #1c1e1a;
+  padding-top: 0;
+  border-top: 0;
 }
 .home-contact-grid dt {
-  padding-top: 18px;
   font-size: 0.75rem;
-  font-weight: 650;
+  font-weight: 550;
   letter-spacing: 0.14em;
   line-height: 1.4;
   text-transform: uppercase;
@@ -1501,8 +1541,9 @@ body.home .site-footer { margin-top: 56px; }
   .home-lead { padding-top: 32px; }
   .home-lead h1 { max-width: none; }
   .home-idea { padding: 48px 0 64px; }
-  .home-philosophy h1 { max-width: 12em; font-size: clamp(2rem, 8.4vw, 2.4rem); }
-  .home-lede { font-size: 1.02rem; }
+  .home-philosophy-grid { grid-template-columns: 1fr; gap: 24px; }
+  .home-philosophy h1 { max-width: none; font-size: clamp(2rem, 8.4vw, 2.4rem); }
+  .home-lede { max-width: none; font-size: 1.02rem; }
   .home-paths { grid-template-columns: 1fr 1fr; margin-top: 32px; }
   .home-contact {
     grid-template-columns: 1fr;
@@ -1694,12 +1735,15 @@ body.home .home-lead h1 { font-size: clamp(1.85rem, 2.8vw, 2.4rem); }
   border-bottom: 0;
 }
 .group.media-card > img.shot {
-  height: 260px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
   padding: 0;
+  margin: 0;
   object-fit: contain;
   object-position: center;
-  background: #f7f6f2;
-  border: 1px solid #c4b496;
+  background: #ffffff;
+  border: 0;
   mix-blend-mode: normal;
   box-shadow: none;
   filter: none;
@@ -1725,10 +1769,13 @@ body.home .home-lead h1 { font-size: clamp(1.85rem, 2.8vw, 2.4rem); }
   max-width: none;
   max-height: none;
   height: auto;
+  aspect-ratio: 1 / 1;
   padding: 0;
+  margin: 0;
   object-fit: contain;
-  background: #f7f6f2;
-  border: 1px solid #c4b496;
+  object-position: center;
+  background: #ffffff;
+  border: 0;
   mix-blend-mode: normal;
   box-shadow: none;
   filter: none;
@@ -1830,7 +1877,7 @@ details.faq summary:hover { color: var(--brass); }
   .group.media-card > img,
   .group.media-card > img.unit,
   .group.media-card > img.studio { height: 240px; }
-  .group.media-card > img.shot { height: 220px; }
+  .group.media-card > img.shot { height: auto; aspect-ratio: 1 / 1; }
   .product-hero .device-set.shot-set,
   .product-hero .device-set.shot-set.is-single {
     width: 100%;
