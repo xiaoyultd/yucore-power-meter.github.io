@@ -1119,8 +1119,9 @@ body.home .hero-frame::after {
   gap: 40px 64px;
   align-items: start;
 }
+.home-philosophy .eyebrow { margin-bottom: 10px; }
 .home-philosophy h1 {
-  max-width: 14em;
+  max-width: 16em;
   margin: 0 0 16px;
   font-size: clamp(1.85rem, 2.8vw, 2.4rem);
   line-height: 1.15;
@@ -1154,7 +1155,7 @@ body.home .hero-frame::after {
   line-height: 1.55;
 }
 .home-philosophy p { max-width: 38rem; margin: 0 0 14px; line-height: 1.55; }
-.home-paths { margin-top: 18px; }
+.home-philosophy .home-paths { margin-top: 28px; }
 .home-paths a { color: #1c1e1a; }
 .home-paths a:hover { color: #8a7044; }
 .home-contact {
