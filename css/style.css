@@ -1078,7 +1078,8 @@ body.home .hero-frame::after {
 h1.showcase-slogan {
   position: absolute;
   left: 50%;
-  bottom: 78px;
+  top: 11%;
+  bottom: auto;
   z-index: 2;
   width: max-content;
   max-width: none;
@@ -1115,7 +1116,7 @@ h1.showcase-slogan::before {
   width: 106%;
   height: 240%;
   transform: translate(-50%, -50%);
-  background: radial-gradient(ellipse at center, rgba(12, 14, 16, 0.46) 0%, rgba(12, 14, 16, 0.18) 46%, rgba(12, 14, 16, 0) 72%);
+  background: radial-gradient(ellipse at center, rgba(5, 7, 12, 0.42) 0%, rgba(5, 7, 12, 0.14) 46%, rgba(5, 7, 12, 0) 74%);
   pointer-events: none;
 }
 .hero-frame.is-slogan .showcase-line { visibility: hidden; }
@@ -1566,7 +1567,8 @@ body.home .site-footer { margin-top: 56px; }
     aspect-ratio: 3 / 4;
   }
   h1.showcase-slogan {
-    bottom: 54px;
+    top: 9%;
+    bottom: auto;
     width: max-content;
     font-size: clamp(0.86rem, 3.7vw, 1.2rem);
     line-height: 1.1;

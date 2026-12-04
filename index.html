@@ -29,7 +29,7 @@
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="/images/hero/banner-city-night.jpg">
+  <link rel="preload" as="image" href="/images/hero/banner-earth-night.jpg">
   <link rel="stylesheet" href="/css/style.css">
   <script type="application/ld+json">
 {
@@ -269,8 +269,11 @@
     <div class="home-showcase" data-showcase>
     <section class="hero-stage" aria-roledescription="carousel" aria-label="Typical places">
       <div class="hero-frame is-slogan" data-ink="paper">
-      <a class="showcase-slide is-current" href="/industries/city/" data-place="City at night" data-ink="paper" data-slogan data-line="Night load on the city feeders">
-        <img class="hero-stage-img is-night" src="/images/hero/banner-city-night.jpg" width="3200" height="1280" alt="A typical city at night, with a lit skyline across a river. Not a Yucore project, office, or customer site." fetchpriority="high" decoding="sync">
+      <a class="showcase-slide is-current" href="/industries/earth-at-night/" data-place="Earth at night" data-ink="paper" data-slogan data-line="Metered wherever the load is on">
+        <img class="hero-stage-img is-night" src="/images/hero/banner-earth-night.jpg" width="3200" height="1280" alt="Earth at night. City lights on the dark side of the planet, where electricity is in use. Typical setting, not a Yucore project." fetchpriority="high" decoding="sync">
+      </a>
+      <a class="showcase-slide" href="/industries/city/" data-place="City at night" data-ink="paper" data-line="Night load on the city feeders" aria-hidden="true" inert>
+        <img class="hero-stage-img" src="/images/hero/banner-city-night.jpg" width="3200" height="1280" alt="A typical city at night, with a lit skyline across a river. Not a Yucore project, office, or customer site." decoding="async">
       </a>
       <a class="showcase-slide" href="/industries/electric-power/" data-place="Electric power" data-ink="paper" data-line="From the plant bus to the substation" aria-hidden="true" inert>
         <img class="hero-stage-img" src="/images/hero/banner-electric-power.jpg" width="3200" height="1280" alt="Generating station and its outdoor substation, seen across open ground. Typical setting, not a Yucore project." decoding="async">
@@ -284,21 +287,18 @@
       <a class="showcase-slide" href="/industries/buildings-property/" data-place="Buildings and property" data-ink="paper" data-line="Intake metering at the main" aria-hidden="true" inert>
         <img class="hero-stage-img" src="/images/hero/banner-buildings.jpg" width="3200" height="1280" alt="Residential compound, seen from above: apartment blocks around open lawns and paths, with a little low planting. Typical setting, not a Yucore project." decoding="async">
       </a>
-      <a class="showcase-slide" href="/industries/earth-at-night/" data-place="Earth at night" data-ink="paper" data-line="Metered wherever the load is on" aria-hidden="true" inert>
-        <img class="hero-stage-img" src="/images/hero/banner-earth-night.jpg" width="3200" height="1280" alt="Earth at night. City lights on the dark side of the planet, where electricity is in use. Typical setting, not a Yucore project." decoding="async">
-      </a>
       <div class="showcase-overlay">
         <h1 class="showcase-slogan">Making electricity more convenient greener and safer</h1>
-        <p class="showcase-line"><a data-showcase-line href="/industries/city/" hidden></a></p>
+        <p class="showcase-line"><a data-showcase-line href="/industries/earth-at-night/" hidden></a></p>
         <div class="showcase-nav">
           <button type="button" class="showcase-step" data-showcase-prev aria-label="Previous place"></button>
           <div class="showcase-dots" role="tablist" aria-label="Places">
-            <button type="button" role="tab" data-dot aria-label="City at night" aria-selected="true" aria-current="true"></button>
+            <button type="button" role="tab" data-dot aria-label="Earth at night" aria-selected="true" aria-current="true"></button>
+            <button type="button" role="tab" data-dot aria-label="City at night" aria-selected="false"></button>
             <button type="button" role="tab" data-dot aria-label="Electric power" aria-selected="false"></button>
             <button type="button" role="tab" data-dot aria-label="Metallurgy" aria-selected="false"></button>
             <button type="button" role="tab" data-dot aria-label="Transportation" aria-selected="false"></button>
             <button type="button" role="tab" data-dot aria-label="Buildings and property" aria-selected="false"></button>
-            <button type="button" role="tab" data-dot aria-label="Earth at night" aria-selected="false"></button>
           </div>
           <button type="button" class="showcase-step" data-showcase-next aria-label="Next place"></button>
         </div>
