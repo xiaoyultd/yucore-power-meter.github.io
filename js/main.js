@@ -44,6 +44,11 @@
     var option = form.querySelector('option[data-slug="' + need + '"]');
     if (option) option.selected = true;
   }
+  var modelParam = params.get("model");
+  if (modelParam && /^[A-Za-z0-9][A-Za-z0-9 ._-]{0,79}$/.test(modelParam)) {
+    var modelInput = form.querySelector('[name="model"]');
+    if (modelInput && !modelInput.value) modelInput.value = modelParam;
+  }
 
   var errorBox = document.getElementById("form-error");
   function showError(message) {
@@ -67,7 +72,9 @@
     var subject = form.querySelector('[name="_subject"]');
     var needField = form.querySelector('[name="need"]');
     if (subject && needField && needField.value) {
-      subject.value = "Yucore quote inquiry: " + needField.value;
+      var modelNow = form.querySelector('[name="model"]');
+      var modelBit = modelNow && modelNow.value ? " / " + modelNow.value.trim() : "";
+      subject.value = "Yucore quote inquiry: " + needField.value + modelBit;
     }
     var source = form.querySelector('[name="source_page"]');
     if (source) source.value = document.referrer || location.href;
