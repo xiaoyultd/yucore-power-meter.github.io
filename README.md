@@ -2,7 +2,7 @@
 
 Static site for [gzyucore.com](https://gzyucore.com/), the English site of Guangzhou Xiaoyu Import & Export Co., Ltd. (广州市小彧进出口有限公司), trading as Yucore Industrial.
 
-Yucore is an electrical supply and export company in Nansha, Guangzhou. It is not the manufacturer of the equipment it quotes. The lead range is power instruments and switchgear electrical equipment.
+Yucore is an electrical supply and export company in Nansha, Guangzhou. The lead range is power instruments and switchgear electrical equipment.
 
 GitHub Pages serves this repository as static files. There is no build step. `CNAME` stays `gzyucore.com`.
 
