@@ -1085,7 +1085,7 @@ h1.showcase-slogan {
   max-width: none;
   margin: 0;
   transform: translateX(-50%);
-  color: #f4f3ef;
+  color: rgba(244, 243, 239, 0.78);
   font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
   font-style: italic;
   font-weight: 640;
