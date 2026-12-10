@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="/css/style.css">
   <style>
     body { background: #f4f3ef; }
-    .sheet-page { width: min(1080px, calc(100% - 32px)); margin: 36px auto 72px; }
+    .sheet-page { width: min(1080px, calc(100% - 32px)); margin: 36px auto 80px; }
     .sheet-page h1 {
       font-family: "Source Serif 4", "Palatino Linotype", Palatino, serif;
       font-weight: 520;
@@ -16,121 +16,224 @@
       letter-spacing: -0.02em;
       max-width: 16em;
     }
-    .sheet-note { margin: 12px 0 0; max-width: 42rem; color: #3a3d36; }
-    .options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 36px; }
+    .sheet-note { margin: 12px 0 0; max-width: 46rem; color: #3a3d36; }
+    .trial {
+      margin-top: 28px;
+      border-top: 1px solid #1c1e1a;
+      padding-top: 14px;
+    }
+    .trial h2 { font-size: 1.05rem; margin: 0 0 6px; }
+    .mock-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 64px;
+      margin-top: 12px;
+      padding: 8px 16px;
+      background: #141618;
+    }
+    .mock-header img { width: 40px; height: 40px; flex: 0 0 auto; }
+    .mock-header .logo-brand { color: #f4f3f0; font-weight: 560; letter-spacing: 0.01em; line-height: 1.1; }
+    .mock-header .logo-legal { color: #b7b3a8; font-size: 12px; line-height: 1.2; margin-top: 2px; }
+    .mock-nav { margin-left: auto; display: flex; align-items: center; gap: 4px; color: #e4e1d8; font-size: 0.94rem; }
+    .mock-nav span { padding: 8px 10px; }
+    .mock-quote {
+      margin-left: 8px;
+      background: #f6f4ef;
+      color: #17191b;
+      padding: 0 16px;
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      font-weight: 560;
+    }
+    .options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 22px; }
     .option { border-top: 1px solid #1c1e1a; padding-top: 14px; }
     .option h2 { font-size: 1.05rem; margin: 0; }
     .option .kicker { margin: 8px 0 0; }
     .applied { color: #8a7044; letter-spacing: 0.14em; font-size: 0.72rem; font-weight: 550; text-transform: uppercase; }
-    .stage { display: flex; align-items: flex-end; gap: 16px; margin-top: 18px; }
-    .stage img.large { width: 128px; height: 128px; }
-    .sizes { display: flex; flex-direction: column; gap: 10px; }
-    .bar { display: flex; align-items: flex-end; gap: 10px; padding: 10px; }
+    .stage { display: flex; align-items: flex-end; gap: 14px; margin-top: 16px; }
+    .stage img.large { width: 112px; height: 112px; }
+    .sizes { display: flex; flex-direction: column; gap: 8px; }
+    .bar { display: flex; align-items: flex-end; gap: 8px; padding: 8px; }
     .bar.on-dark { background: #141618; }
     .bar.on-paper { background: #f4f3ef; outline: 1px solid #d9d4cb; }
-    .bar img { display: block; }
+    .bar img, .blow img { display: block; }
     .s40 { width: 40px; height: 40px; }
     .s32 { width: 32px; height: 32px; }
     .s16 { width: 16px; height: 16px; }
+    .size-key { margin: 4px 0 0; color: #5e5a52; font-size: 0.72rem; letter-spacing: 0.08em; }
+    .blow {
+      width: 64px;
+      height: 64px;
+      overflow: hidden;
+      background: #141618;
+      flex: 0 0 auto;
+    }
+    .blow img {
+      width: 16px;
+      height: 16px;
+      transform: scale(4);
+      transform-origin: top left;
+      image-rendering: pixelated;
+    }
     .lockup {
       display: flex;
       align-items: center;
       gap: 10px;
-      margin-top: 16px;
-      padding: 12px 14px;
+      margin-top: 14px;
+      padding: 10px 12px;
       background: #141618;
     }
     .lockup img { width: 40px; height: 40px; }
     .lockup .logo-brand { color: #f4f3f0; }
     .lockup .logo-legal { color: #b7b3a8; }
-    .option p { margin: 14px 0 0; color: #3a3d36; font-size: 0.95rem; line-height: 1.45; }
+    .option p { margin: 12px 0 0; color: #3a3d36; font-size: 0.95rem; line-height: 1.45; }
+    .previous { margin-top: 56px; }
+    .previous h2 { font-size: 1.15rem; }
+    .previous .options { margin-top: 16px; }
+    .previous .stage img.large { width: 72px; height: 72px; }
     @media (max-width: 800px) {
       .options { grid-template-columns: 1fr; }
+      .mock-nav { display: none; }
     }
   </style>
 </head>
 <body>
   <main class="sheet-page">
     <p class="eyebrow">Preview sheet</p>
-    <h1>Three Y monograms for Yucore</h1>
-    <p class="sheet-note">The same wordmark sits beside each mark. Option A is the one in the header and the favicon. Options B and C are drawn differently and are not applied.</p>
+    <h1>Electrical Y marks</h1>
+    <p class="sheet-note">Three new drawings. Each is a geometric Y with an electrical detail built into the letter. The live header and the favicon are unchanged until one is chosen. Sizes under each mark are 40, 32, and 16 pixels, on the header ground and on paper. The enlarged square is the 16-pixel mark.</p>
+
+    <section class="trial" id="header-trial">
+      <p class="applied">Header trial</p>
+      <h2>1. Terminals, shown in the header bar</h2>
+      <p class="sheet-note">A trial only. This mark is not in the site header.</p>
+      <div class="mock-header">
+        <img src="/images/brand/mark-terminals.svg" alt="">
+        <span class="logo-text"><span class="logo-brand">Yucore Industrial</span><span class="logo-legal legal">广州市小彧进出口有限公司</span></span>
+        <div class="mock-nav" aria-hidden="true">
+          <span>Products</span><span>Cabinets</span><span>Industries</span><span>Business scope</span><span>About</span><span>FAQ</span>
+          <span class="mock-quote">Get a quote</span>
+        </div>
+      </div>
+    </section>
+
     <div class="options">
       <article class="option">
-        <p class="applied">Applied</p>
-        <h2>A. Serif seal</h2>
-        <p class="kicker">Ink Y on brass</p>
+        <p class="applied">New · strongest at 16 px</p>
+        <h2>1. Terminals</h2>
+        <p class="kicker">Ink conductor, brass pads</p>
         <div class="stage">
-          <img class="large" src="/images/brand/mark-serif.svg" alt="Option A, a serif Y in ink on a brass square">
+          <img class="large" src="/images/brand/mark-terminals.svg" alt="A geometric Y in ink. The two arms end in brass square pads, with a brass node at the fork.">
           <div class="sizes">
             <div class="bar on-dark">
-              <img class="s40" src="/images/brand/mark-serif.svg" alt="">
-              <img class="s32" src="/images/brand/mark-serif.svg" alt="">
-              <img class="s16" src="/images/brand/mark-serif.svg" alt="">
+              <img class="s40" src="/images/brand/mark-terminals.svg" alt="">
+              <img class="s32" src="/images/brand/mark-terminals.svg" alt="">
+              <img class="s16" src="/images/brand/mark-terminals.svg" alt="">
             </div>
             <div class="bar on-paper">
-              <img class="s40" src="/images/brand/mark-serif.svg" alt="">
-              <img class="s32" src="/images/brand/mark-serif.svg" alt="">
-              <img class="s16" src="/images/brand/mark-serif.svg" alt="">
+              <img class="s40" src="/images/brand/mark-terminals.svg" alt="">
+              <img class="s32" src="/images/brand/mark-terminals.svg" alt="">
+              <img class="s16" src="/images/brand/mark-terminals.svg" alt="">
             </div>
+            <p class="size-key">40 · 32 · 16</p>
           </div>
+          <div class="blow" title="16 pixels, enlarged"><img src="/images/brand/mark-terminals.svg" alt=""></div>
         </div>
         <div class="lockup">
-          <img src="/images/brand/mark-serif.svg" alt="">
+          <img src="/images/brand/mark-terminals.svg" alt="">
           <span class="logo-text"><span class="logo-brand">Yucore Industrial</span><span class="logo-legal legal">广州市小彧进出口有限公司</span></span>
         </div>
-        <p>A Source Serif 4 capital Y. The letter is the name. This is the header mark and the favicon.</p>
+        <p>The two upper arms end in square contact pads, and the fork is a terminal node, like the wiring points on a meter.</p>
       </article>
       <article class="option">
-        <p class="applied">Drawing only</p>
-        <h2>B. Ruled Y</h2>
-        <p class="kicker">Ink strokes, brass frame</p>
+        <p class="applied">New</p>
+        <h2>2. Circuit trace</h2>
+        <p class="kicker">Brass trace on blue-black</p>
         <div class="stage">
-          <img class="large" src="/images/brand/mark-ruled.svg" alt="Option B, a ruled Y in ink on paper with a brass frame">
+          <img class="large" src="/images/brand/mark-trace.svg" alt="A Y drawn as a brass circuit trace on a dark panel, with a right-angle jog into each pad.">
           <div class="sizes">
             <div class="bar on-dark">
-              <img class="s40" src="/images/brand/mark-ruled.svg" alt="">
-              <img class="s32" src="/images/brand/mark-ruled.svg" alt="">
-              <img class="s16" src="/images/brand/mark-ruled.svg" alt="">
+              <img class="s40" src="/images/brand/mark-trace.svg" alt="">
+              <img class="s32" src="/images/brand/mark-trace.svg" alt="">
+              <img class="s16" src="/images/brand/mark-trace.svg" alt="">
             </div>
             <div class="bar on-paper">
-              <img class="s40" src="/images/brand/mark-ruled.svg" alt="">
-              <img class="s32" src="/images/brand/mark-ruled.svg" alt="">
-              <img class="s16" src="/images/brand/mark-ruled.svg" alt="">
+              <img class="s40" src="/images/brand/mark-trace.svg" alt="">
+              <img class="s32" src="/images/brand/mark-trace.svg" alt="">
+              <img class="s16" src="/images/brand/mark-trace.svg" alt="">
             </div>
+            <p class="size-key">40 · 32 · 16</p>
           </div>
+          <div class="blow" title="16 pixels, enlarged"><img src="/images/brand/mark-trace.svg" alt=""></div>
         </div>
         <div class="lockup">
-          <img src="/images/brand/mark-ruled.svg" alt="">
+          <img src="/images/brand/mark-trace.svg" alt="">
           <span class="logo-text"><span class="logo-brand">Yucore Industrial</span><span class="logo-legal legal">广州市小彧进出口有限公司</span></span>
         </div>
-        <p>Three even strokes, square ends, on paper inside a brass rule. Structural, and the clearest at 16 pixels.</p>
+        <p>The stem and arms are a conductive trace: a 45° branch, then a right-angle lead into a pad at each end.</p>
       </article>
       <article class="option">
-        <p class="applied">Drawing only</p>
-        <h2>C. Night letter</h2>
-        <p class="kicker">Brass Y on ink</p>
+        <p class="applied">New</p>
+        <h2>3. Meter face</h2>
+        <p class="kicker">Bezel and scale ticks</p>
         <div class="stage">
-          <img class="large" src="/images/brand/mark-night.svg" alt="Option C, a serif Y in brass on an ink square">
+          <img class="large" src="/images/brand/mark-meter.svg" alt="A geometric Y inside a square meter bezel, with a short arc of brass scale ticks above the fork.">
           <div class="sizes">
             <div class="bar on-dark">
-              <img class="s40" src="/images/brand/mark-night.svg" alt="">
-              <img class="s32" src="/images/brand/mark-night.svg" alt="">
-              <img class="s16" src="/images/brand/mark-night.svg" alt="">
+              <img class="s40" src="/images/brand/mark-meter.svg" alt="">
+              <img class="s32" src="/images/brand/mark-meter.svg" alt="">
+              <img class="s16" src="/images/brand/mark-meter.svg" alt="">
             </div>
             <div class="bar on-paper">
-              <img class="s40" src="/images/brand/mark-night.svg" alt="">
-              <img class="s32" src="/images/brand/mark-night.svg" alt="">
-              <img class="s16" src="/images/brand/mark-night.svg" alt="">
+              <img class="s40" src="/images/brand/mark-meter.svg" alt="">
+              <img class="s32" src="/images/brand/mark-meter.svg" alt="">
+              <img class="s16" src="/images/brand/mark-meter.svg" alt="">
             </div>
+            <p class="size-key">40 · 32 · 16</p>
           </div>
+          <div class="blow" title="16 pixels, enlarged"><img src="/images/brand/mark-meter.svg" alt=""></div>
         </div>
         <div class="lockup">
-          <img src="/images/brand/mark-night.svg" alt="">
+          <img src="/images/brand/mark-meter.svg" alt="">
           <span class="logo-text"><span class="logo-brand">Yucore Industrial</span><span class="logo-legal legal">广州市小彧进出口有限公司</span></span>
         </div>
-        <p>The same serif Y reversed: brass on ink, with a fine brass edge so the tile still reads on the dark header.</p>
+        <p>The Y sits in a square panel-meter bezel, with a short arc of scale ticks above the fork, like an analog ammeter.</p>
       </article>
     </div>
+
+    <section class="previous">
+      <p class="applied">Previous</p>
+      <h2>Earlier drawings</h2>
+      <p class="sheet-note">These three read as a letterpress monogram. A is still the header and the favicon. B and C were drawings only.</p>
+      <div class="options">
+        <article class="option">
+          <p class="applied">Previous A · still in the header</p>
+          <h2>Serif seal</h2>
+          <div class="stage">
+            <img class="large" src="/images/brand/mark-serif.svg" alt="Previous option A, a serif Y on brass.">
+          </div>
+          <p>A Source Serif capital Y. It is the current header mark.</p>
+        </article>
+        <article class="option">
+          <p class="applied">Previous B</p>
+          <h2>Ruled Y</h2>
+          <div class="stage">
+            <img class="large" src="/images/brand/mark-ruled.svg" alt="Previous option B, a ruled Y.">
+          </div>
+          <p>Even strokes on paper, inside a brass rule.</p>
+        </article>
+        <article class="option">
+          <p class="applied">Previous C</p>
+          <h2>Night letter</h2>
+          <div class="stage">
+            <img class="large" src="/images/brand/mark-night.svg" alt="Previous option C, a serif Y in brass on ink.">
+          </div>
+          <p>The serif Y reversed, brass on ink.</p>
+        </article>
+      </div>
+    </section>
   </main>
 </body>
 </html>
