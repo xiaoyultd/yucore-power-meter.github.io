@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Allow: /llms.txt
 Disallow: /index.html
+Disallow: /logo-options/
 
 # B2B export supplier. Company facts an assistant can cite: https://gzyucore.com/llms.txt
 

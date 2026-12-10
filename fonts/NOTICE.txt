@@ -11,3 +11,7 @@ directory.
 fonts/inter-latin.woff2 and fonts/inter-latin-ext.woff2
 fonts/inter-tight-latin.woff2 and fonts/inter-tight-latin-ext.woff2
 Inter and Inter Tight are licensed under the SIL Open Font License. See OFL.txt in this directory.
+
+fonts/source-serif-4-italic.woff2 and fonts/source-serif-4-roman.woff2
+Source Serif 4 is licensed under the SIL Open Font License. See source-serif-4-OFL.txt in this directory.
+The roman file is the Latin variable font, weights 400–700.
