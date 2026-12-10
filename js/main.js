@@ -21,7 +21,8 @@
     ["/applications/", "/applications/"],
     ["/industries/", "/industries/"],
     ["/about/", "/about/"],
-    ["/faq/", "/faq/"]
+    ["/faq/", "/faq/"],
+    ["/business-scope/", "/business-scope/"]
   ];
   marks.forEach(function (pair) {
     if (path.indexOf(pair[0]) === 0) {
