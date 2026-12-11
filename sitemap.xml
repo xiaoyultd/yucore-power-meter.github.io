@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://gzyucore.com/products/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -109,8 +109,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://gzyucore.com/products/protection-controller/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://gzyucore.com/products/harmonic-elimination/</loc>
     <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gzyucore.com/products/arc-suppression/</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -147,6 +159,12 @@
   <url>
     <loc>https://gzyucore.com/products/din-rail-energy-meters/</loc>
     <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://gzyucore.com/products/prepaid-din-energy/</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
