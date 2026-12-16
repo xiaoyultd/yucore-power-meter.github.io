@@ -1965,3 +1965,30 @@ details.faq summary:hover { color: var(--brass); }
 @media (max-width: 640px) {
   .prose .data-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
+
+.prose .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin: 12px 0 4px;
+}
+.prose .gallery figure {
+  margin: 0;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  padding: 8px;
+}
+.prose .gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: #ffffff;
+  mix-blend-mode: normal;
+  filter: none;
+}
+.prose .gallery figcaption {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  margin-top: 6px;
+}
