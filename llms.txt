@@ -11,7 +11,7 @@ Yucore Industrial is a B2B import-export supplier (广州市小彧进出口有�
 Photographs of switchgear rooms show a typical electrical room for that cabinet type. Usage photographs show those cabinets in typical working places, with meters or cabinet devices visible in the same scene. They are typical settings, not Yucore projects.
 
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Business scope
 
@@ -77,6 +77,8 @@ Power measuring instruments, cabinet environment and control, protection and pow
 - Touch control panels: A touch control panel gives the room or corridor a local UI for time control, relays, dimming, and scenes that talk to the DIN-rail modules. https://gzyucore.com/products/touch-control-panels/
 - Ceiling sensors: A ceiling sensor watches the space and feeds occupancy or related signals into the lighting or building control chain. https://gzyucore.com/products/ceiling-sensors/
 - Intermediate relays: Plug-in intermediate relay JQX-13F on a DIN-rail socket. The series also includes JQX-30F. https://gzyucore.com/products/intermediate-relays/
+- DH48S digital time relay: 48 × 48 mm panel time relay with an LCD display and front-panel keys for setting the time value and operating mode. Two time groups are shown and set separately. Plug-in on an 8-pin or 11-pin socket, depending on the model. https://gzyucore.com/products/dh48s-digital-time-relay/
+- Twin-cycle time relay ATDV-Y: Panel-mount twin timer with separate ON and OFF knobs for reciprocating cycle delay. Supplied with a socket. https://gzyucore.com/products/twin-cycle-time-relay/
 - Microcomputer protection and control: A microcomputer protection and control relay provides the protection functions the scheme lists for a feeder, incomer, or motor — typically overcurrent, earth fault, and the other stages drawn — and the related measurements and trip outputs. Trade supply: GY-series microcomputer protection and measurement devices. https://gzyucore.com/products/protection-relays/
 - Horizontal protection controller: A horizontal protection controller is a wide panel instrument with lamps for running, breaker closed, breaker open, protection, and alarm, plus a display and keys. The vertical microcomputer protection relay is listed on its own page. https://gzyucore.com/products/protection-controller/
 - Harmonic elimination: A harmonic-elimination device is used on a voltage-transformer circuit to limit ferromagnetic resonance and the overvoltage that can follow it, as the protection or voltage-transformer specification requires. Trade supply: GY-WXL. https://gzyucore.com/products/harmonic-elimination/
