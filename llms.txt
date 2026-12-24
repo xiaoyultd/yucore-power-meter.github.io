@@ -195,6 +195,7 @@ Index: https://gzyucore.com/industries/
 
 - PLCs: https://gzyucore.com/plc-supplier-china.html
 - VFDs: https://gzyucore.com/vfd-supplier-china.html
+- Rotary encoders: https://gzyucore.com/products/encoders/
 - Sensors and encoders: https://gzyucore.com/industrial-sensors-supplier-china.html
 - Servo motors: https://gzyucore.com/servo-motor-supplier-china.html
 - Circuit breakers: https://gzyucore.com/circuit-breaker-supplier-china.html
