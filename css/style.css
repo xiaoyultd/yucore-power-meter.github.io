@@ -1963,6 +1963,10 @@ details.faq summary:hover { color: var(--brass); }
 }
 .prose .data-table tbody tr:last-child td { border-bottom: 1px solid var(--line); }
 .prose .data-table td:first-child { color: var(--ink-soft); font-weight: 550; min-width: 9rem; }
+.prose .data-table.load-table th:nth-child(3),
+.prose .data-table.load-table td:nth-child(3) {
+  white-space: nowrap;
+}
 @media (max-width: 640px) {
   .prose .data-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
