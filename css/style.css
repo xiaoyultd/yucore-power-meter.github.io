@@ -419,6 +419,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   align-items: start;
   padding-bottom: 48px;
 }
+.sheet-main { min-width: 0; }
 .spec-list { list-style: none; padding: 0; margin: 12px 0 0; }
 .spec-list li {
   display: grid;
