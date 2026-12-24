@@ -11,7 +11,7 @@ Yucore Industrial is a B2B import-export supplier (广州市小彧进出口有�
 Photographs of switchgear rooms show a typical electrical room for that cabinet type. Usage photographs show those cabinets in typical working places, with meters or cabinet devices visible in the same scene. They are typical settings, not Yucore projects.
 
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 ## Business scope
 
@@ -109,6 +109,7 @@ Power measuring instruments, cabinet environment and control, protection and pow
 - Prepaid DIN-rail energy meter: A single-phase prepaid DIN-rail energy meter records active energy in kilowatt-hours on one circuit and mounts on a rail. Credit is applied the way the drawing already states. https://gzyucore.com/products/prepaid-din-energy/
 - Wall-mounted prepaid energy meters: A wall-mounted IC card prepaid energy meter. Single-phase DDSY5886 and three-phase four-wire DTSY5886. The housing has a rear mounting bracket and a side card slot. Accuracy is Class 1. The DIN-rail prepaid meter is listed on its own page. https://gzyucore.com/products/wall-mounted-prepaid-energy-meters/
 - Split-core current transformers: A split-core current transformer clamps around a live conductor so the secondary can feed a meter, relay, or monitoring input without opening the primary circuit. https://gzyucore.com/products/split-core-cts/
+- LMK6-0.66 open-type current transformer: A plastic-shell open-type current transformer for current and electric-energy measurement or relay protection on AC circuits of indoor devices, rated voltage 0.66 kV. The busbar can pass through the window without being removed. Primary current 150/5 A to 5000/5 A, secondary 5 A, accuracy class 1, 0.5 or 0.5S. https://gzyucore.com/products/lmk6-0-66-open-current-transformer/
 - WiFi DIN-rail energy meters: A WiFi DIN-rail energy meter records active energy on a single-phase feeder and can schedule or switch the load over 2.4 GHz WiFi when the drawing calls for it. https://gzyucore.com/products/wifi-din-meters/
 - DIN-rail earth terminals: Yellow-green DIN-rail earth terminals for grounding conductors. Rail-mounted USLKG terminals, with conductor sizes from 2.5 mm² up to 50 mm² depending on the model. https://gzyucore.com/products/din-rail-earth-terminals/
 - Terminal marker holders: DIN-rail marker holders for labeling terminal blocks. UK-B1 and UK-B2 sizes. https://gzyucore.com/products/terminal-marker-holders/
