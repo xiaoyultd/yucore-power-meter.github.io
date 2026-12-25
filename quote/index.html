@@ -29,6 +29,23 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css">
+  <style>
+    #quote-form .rfq-section { border: 1px solid var(--brass-2); background: var(--white); padding: 18px; min-width: 0; margin: 0; display: grid; gap: 12px; }
+    #quote-form .rfq-section h2 { font-size: 1.2rem; margin: 0; }
+    #quote-form .rfq-section p { margin: 0; }
+    #quote-form .rfq-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+    #quote-form .rfq-row { display: grid; gap: 12px; padding: 12px; border: 1px solid var(--brass-2); }
+    #quote-form .rfq-row-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 650; }
+    #quote-form .rfq-muted { color: var(--ink-soft); font-size: .89rem; }
+    #quote-form .rfq-action { font: inherit; font-weight: 650; border: 1px solid var(--ink); color: var(--ink); background: transparent; padding: 10px 14px; cursor: pointer; width: fit-content; }
+    #quote-form .rfq-action:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+    #quote-form .rfq-warning { color: #785015; background: #fff3d8; border: 1px solid #debd7d; padding: 10px; }
+    #quote-form .rfq-upload { background: #f7f5f0; border: 1px dashed var(--brass); padding: 14px; display: grid; gap: 10px; overflow: hidden; }
+    #quote-form .rfq-upload input { font-size: .86rem; padding: 8px; max-width: 100%; }
+    #quote-form .rfq-review pre { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: .93rem; margin: 0; }
+    #quote-form [hidden] { display: none !important; }
+    @media(max-width: 600px) { #quote-form .rfq-grid { grid-template-columns: 1fr; } #quote-form .rfq-section { padding: 12px; } }
+  </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,7 +267,7 @@
     <header class="page-head wrap">
       <p class="eyebrow">Quotation</p>
       <h1>Request a quote</h1>
-      <p class="lede">Send the model, quantity, and destination port or city. B2B inquiry, not a retail checkout. Yucore is the export supplier. The form goes to Ms. Summer at summer@yucore.ltd. Written quotation within 24 hours. No minimum order. Exported from Nansha, Guangzhou.</p>
+      <p class="lede">Send your part numbers and quantities, or attach your purchasing list, drawings or nameplate photos. B2B inquiry, not a retail checkout. Yucore is the export supplier. The form goes to Ms. Summer at summer@yucore.ltd. Written quotation within 24 hours. No minimum order. Exported from Nansha, Guangzhou.</p>
     </header>
     <div class="wrap form-layout">
       <!--
@@ -261,7 +278,7 @@
         email FormSubmit sends to summer@yucore.ltd and confirm it.
         Until that confirmation, do not assume mail is arriving.
       -->
-      <form id="quote-form" class="quote" action="https://formsubmit.co/summer@yucore.ltd" method="post" accept-charset="UTF-8">
+      <form id="quote-form" class="quote" action="https://formsubmit.co/summer@yucore.ltd" method="post" enctype="multipart/form-data" accept-charset="UTF-8">
         <input type="hidden" name="_subject" value="Yucore quote inquiry">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
@@ -269,28 +286,66 @@
         <input type="hidden" name="_replyto" value="">
         <input type="hidden" name="source_page" value="https://gzyucore.com/quote/">
         <p class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
-        <label class="field"><span>Company name</span><input name="company" autocomplete="organization" required></label>
-        <label class="field"><span>Country or region</span><input name="country" autocomplete="country-name" required></label>
-        <label class="field"><span>Contact name</span><input name="contact_name" autocomplete="name" required></label>
-        <label class="field"><span>Email or WhatsApp</span><input name="email_or_whatsapp" required></label>
+        <input type="hidden" name="item_list" value="">
+        <input type="hidden" name="inquiry_reference" value="">
+        <section class="rfq-section" aria-labelledby="rfq-parts">
+          <h2 id="rfq-parts">1. Parts &amp; attachments</h2>
+          <p class="rfq-muted">Enter one or more items, or attach a purchasing list. If you do not know a part number or quantity, explain in Notes.</p>
         <label class="field"><span>Need</span>
           <select name="need" required>
-            <option value="" selected>Select a category or cabinet type</option>
+            <option value="Mixed parts / other" selected>Mixed parts / other</option>
             <optgroup label="Power measuring instruments"><option value="Multifunction power meters" data-slug="multifunction-meters">Multifunction power meters</option><option value="Ammeters" data-slug="ammeters">Ammeters</option><option value="Voltmeters" data-slug="voltmeters">Voltmeters</option><option value="Combined voltage-current meters" data-slug="combination-meters">Combined voltage-current meters</option><option value="Thin power meters" data-slug="thin-power-meters">Thin power meters</option><option value="Multi-channel inspection meters" data-slug="multi-channel-inspection-meters">Multi-channel inspection meters</option></optgroup><optgroup label="Cabinet environment and control"><option value="Temperature and humidity controllers" data-slug="temp-humidity-controllers">Temperature and humidity controllers</option><option value="TX6TH temperature and humidity controller" data-slug="tx6th-temperature-humidity-controller">TX6TH temperature and humidity controller</option><option value="THF-2000 temperature and time controller" data-slug="thf-2000-temperature-time-controller">THF-2000 temperature and time controller</option><option value="TED-2001 pointer temperature controller" data-slug="ted-2001-temperature-controller">TED-2001 pointer temperature controller</option><option value="Switchgear intelligent control units" data-slug="switchgear-controllers">Switchgear intelligent control units</option><option value="Wireless temperature monitoring" data-slug="wireless-temperature">Wireless temperature monitoring</option><option value="Intelligent dehumidifiers" data-slug="dehumidifiers">Intelligent dehumidifiers</option><option value="Intelligent lighting control modules" data-slug="lighting-control-modules">Intelligent lighting control modules</option><option value="Intelligent lighting time control modules" data-slug="lighting-time-controllers">Intelligent lighting time control modules</option><option value="Thyristor dimming control modules" data-slug="thyristor-dimming-modules">Thyristor dimming control modules</option><option value="Lighting system gateways" data-slug="lighting-gateways">Lighting system gateways</option><option value="Lighting power modules" data-slug="power-modules">Lighting power modules</option><option value="Touch control panels" data-slug="touch-control-panels">Touch control panels</option><option value="Ceiling sensors" data-slug="ceiling-sensors">Ceiling sensors</option><option value="Intermediate relays" data-slug="intermediate-relays">Intermediate relays</option><option value="JQX-38F power relay" data-slug="jqx-38f-power-relay">JQX-38F power relay</option><option value="DH48S digital time relay" data-slug="dh48s-digital-time-relay">DH48S digital time relay</option><option value="Twin-cycle time relay ATDV-Y" data-slug="twin-cycle-time-relay">Twin-cycle time relay ATDV-Y</option><option value="H3CR-A pointer time relay" data-slug="h3cr-a-pointer-time-relay">H3CR-A pointer time relay</option><option value="H3CR-A8 pointer time relay" data-slug="h3cr-a8-pointer-time-relay">H3CR-A8 pointer time relay</option><option value="AH3D-DM digital time relay" data-slug="ah3d-dm-digital-time-relay">AH3D-DM digital time relay</option><option value="ASY-3D digital timer" data-slug="asy-3d-digital-timer">ASY-3D digital timer</option><option value="H3Y-2 digital time relay" data-slug="h3y-2-digital-time-relay">H3Y-2 digital time relay</option><option value="AH2-Y pointer time relay" data-slug="ah2-y-pointer-time-relay">AH2-Y pointer time relay</option><option value="LED-1081J warning light" data-slug="led-1081j-warning-light">LED-1081J warning light</option><option value="Emergency stop button box" data-slug="emergency-stop-button-box">Emergency stop button box</option><option value="Three-color signal tower" data-slug="three-color-signal-tower">Three-color signal tower</option><option value="LTD-5088J warning light" data-slug="ltd-5088j-warning-light">LTD-5088J warning light</option><option value="LTE-6102J rotating warning light" data-slug="lte-6102j-rotating-warning-light">LTE-6102J rotating warning light</option><option value="H3BA-N8H pointer time relay" data-slug="h3ba-n8h-pointer-time-relay">H3BA-N8H pointer time relay</option><option value="THC15A digital time switch" data-slug="thc15a-digital-time-switch">THC15A digital time switch</option><option value="JDM11-6H digital counter" data-slug="jdm11-6h-digital-counter">JDM11-6H digital counter</option></optgroup><optgroup label="Protection and power quality"><option value="Microcomputer protection and control" data-slug="protection-relays">Microcomputer protection and control</option><option value="APR-3 phase sequence relay" data-slug="apr-3-phase-sequence-relay">APR-3 phase sequence relay</option><option value="Horizontal protection controller" data-slug="protection-controller">Horizontal protection controller</option><option value="Ferroresonance suppression" data-slug="harmonic-elimination">Ferroresonance suppression</option><option value="Microcomputer arc-suppression device" data-slug="arc-suppression">Microcomputer arc-suppression device</option><option value="Partial discharge, fiber temperature, and power quality instruments" data-slug="power-quality">Partial discharge, fiber temperature, and power quality instruments</option><option value="CT secondary overvoltage protectors" data-slug="ct-protectors">CT secondary overvoltage protectors</option><option value="Residual current and ground-fault line selection" data-slug="ground-fault-location">Residual current and ground-fault line selection</option><option value="Cable earth fault indicators" data-slug="cable-earth-fault-indicators">Cable earth fault indicators</option><option value="Residual current circuit breakers" data-slug="residual-current-breakers">Residual current circuit breakers</option><option value="Miniature circuit breakers" data-slug="miniature-circuit-breakers">Miniature circuit breakers</option><option value="Molded-case circuit breakers" data-slug="molded-case-breakers">Molded-case circuit breakers</option><option value="WiFi reclosing protectors" data-slug="wifi-reclosing-protectors">WiFi reclosing protectors</option><option value="Matrix fiber optic sensors" data-slug="matrix-fiber-sensors">Matrix fiber optic sensors</option><option value="Waterproof safety light curtains" data-slug="waterproof-safety-light-curtains">Waterproof safety light curtains</option><option value="Safety light curtains" data-slug="safety-light-curtains">Safety light curtains</option><option value="PN2 voltage protector" data-slug="pn2-voltage-protector">PN2 voltage protector</option></optgroup><optgroup label="Transmitters, isolators, metering"><option value="Power transmitters" data-slug="transmitters">Power transmitters</option><option value="TE2000 differential pressure gauge" data-slug="te2000-differential-pressure-gauge">TE2000 differential pressure gauge</option><option value="Isolators and distributors" data-slug="isolators">Isolators and distributors</option><option value="DIN-rail energy meters" data-slug="din-rail-energy-meters">DIN-rail energy meters</option><option value="Prepaid DIN-rail energy meter" data-slug="prepaid-din-energy">Prepaid DIN-rail energy meter</option><option value="Wall-mounted prepaid energy meters" data-slug="wall-mounted-prepaid-energy-meters">Wall-mounted prepaid energy meters</option><option value="Three-phase four-wire multi-tariff energy meter" data-slug="three-phase-four-wire-multi-tariff-energy-meter">Three-phase four-wire multi-tariff energy meter</option><option value="Split-core current transformers" data-slug="split-core-cts">Split-core current transformers</option><option value="LMK6-0.66 open-type current transformer" data-slug="lmk6-0-66-open-current-transformer">LMK6-0.66 open-type current transformer</option><option value="LMK6N-0.66 open-type current transformer" data-slug="lmk6n-0-66-open-current-transformer">LMK6N-0.66 open-type current transformer</option><option value="WiFi DIN-rail energy meters" data-slug="wifi-din-meters">WiFi DIN-rail energy meters</option><option value="DIN-rail earth terminals" data-slug="din-rail-earth-terminals">DIN-rail earth terminals</option><option value="Terminal marker holders" data-slug="terminal-marker-holders">Terminal marker holders</option><option value="DIN-rail end clamps" data-slug="din-rail-end-clamps">DIN-rail end clamps</option></optgroup><optgroup label="Motors and electrical fire"><option value="Motor protectors" data-slug="motor-protectors">Motor protectors</option><option value="Automatic water pump controller" data-slug="automatic-water-pump-controller">Automatic water pump controller</option><option value="Stainless steel automatic float valve" data-slug="stainless-steel-float-valve">Stainless steel automatic float valve</option><option value="CJ20-63 AC contactor" data-slug="cj20-63-ac-contactor">CJ20-63 AC contactor</option><option value="Electrical fire and fire power-supply monitoring" data-slug="electrical-fire-monitoring">Electrical fire and fire power-supply monitoring</option><option value="DIN-rail residual current electrical fire detector" data-slug="din-rail-electrical-fire-detectors">DIN-rail residual current electrical fire detector</option><option value="Residual current detector" data-slug="residual-current-detectors">Residual current detector</option><option value="Residual current transformers" data-slug="residual-current-transformers">Residual current transformers</option><option value="Residual current sensor module" data-slug="residual-current-sensor-modules">Residual current sensor module</option></optgroup><optgroup label="Cabinet sets"><option value="Inlet cabinets — quote a set" data-slug="inlet-cabinets">Inlet cabinets — quote a set</option><option value="GGD outgoing cabinets — quote a set" data-slug="ggd-cabinets">GGD outgoing cabinets — quote a set</option><option value="GCK / MNS drawer cabinets — quote a set" data-slug="gck-mns-drawers">GCK / MNS drawer cabinets — quote a set</option><option value="Metering cabinets — quote a set" data-slug="metering-cabinets">Metering cabinets — quote a set</option><option value="Reactive power compensation cabinets — quote a set" data-slug="reactive-compensation">Reactive power compensation cabinets — quote a set</option><option value="Bus-tie cabinets — quote a set" data-slug="bus-tie-cabinets">Bus-tie cabinets — quote a set</option></optgroup><optgroup label="Industry — describe the equipment in notes"><option value="Electric power — equipment on the drawing" data-slug="electric-power">Electric power</option><option value="Metallurgy — equipment on the drawing" data-slug="metallurgy">Metallurgy</option><option value="Oil, gas and chemical — equipment on the drawing" data-slug="oil-gas-chemical">Oil, gas and chemical</option><option value="Textile — equipment on the drawing" data-slug="textile">Textile</option><option value="Machinery — equipment on the drawing" data-slug="machinery">Machinery</option><option value="Water conservancy — equipment on the drawing" data-slug="water-conservancy">Water conservancy</option><option value="Environmental protection — equipment on the drawing" data-slug="environmental">Environmental protection</option><option value="Transportation — equipment on the drawing" data-slug="railroad">Transportation</option><option value="Buildings and property — equipment on the drawing" data-slug="buildings-property">Buildings and property</option><option value="City — equipment on the drawing" data-slug="city">City</option><option value="Suburbs — equipment on the drawing" data-slug="suburbs">Suburbs</option><option value="Earth at night — equipment on the drawing" data-slug="earth-at-night">Earth at night</option></optgroup><optgroup label="Also supplied"><option value="PLCs" data-slug="plc">PLCs</option><option value="VFDs" data-slug="vfd">VFDs</option><option value="Sensors and encoders" data-slug="sensors-encoders">Sensors and encoders</option><option value="Servo motors" data-slug="servo">Servo motors</option><option value="Circuit breakers" data-slug="circuit-breakers">Circuit breakers</option><option value="Automation parts, mixed" data-slug="automation-parts">Automation parts, mixed</option><option value="Control cabinet devices, described in notes" data-slug="cabinet-components">Control cabinet devices, described in notes</option><option value="Electrical components, described in notes" data-slug="electrical-components">Electrical components, described in notes</option></optgroup><optgroup label="Same-order mechanical"><option value="Hydraulics" data-slug="hydraulics">Hydraulics</option><option value="Mechanical parts on the same order" data-slug="mro">Mechanical parts on the same order</option></optgroup><optgroup label="Other"><option value="Other — described in notes" data-slug="other">Other — described in notes</option></optgroup>
           </select>
         </label>
-        <label class="field"><span>Model</span><input name="model" required maxlength="80" placeholder="Series or model, for example GY900E. If the drawing has no code, write see notes."></label>
-        <label class="field"><span>Quantity</span><input name="quantity" required placeholder="Number of devices, or number of cabinets for a set"></label>
-        <label class="field"><span>Destination port or city</span><input name="destination_port" required maxlength="80" placeholder="Port or city the shipment should be quoted to"></label>
-        <label class="field"><span>Notes</span><textarea name="notes" placeholder="Cut-out, wiring, protocol, nameplate details, or anything else the drawing states."></textarea></label>
+          <div id="rfq-rows">
+            <div class="rfq-row" data-item>
+              <div class="rfq-row-head">Item 1</div>
+              <div class="rfq-grid">
+                <label class="field"><span>Brand / manufacturer</span><input name="brand" data-brand maxlength="100" placeholder="If known"></label>
+                <label class="field"><span>Part number / model</span><input name="model" data-model maxlength="160" placeholder="e.g. GY900E-AS4"></label>
+                <label class="field"><span>Quantity / unit</span><input name="quantity" data-qty maxlength="60" placeholder="e.g. 100 pcs"></label>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="rfq-action" id="rfq-add-item" hidden>+ Add another item</button>
+          <div id="rfq-duplicate" class="rfq-warning" role="status" hidden>Possible repeated models. Please check quantities; items will stay separate.</div>
+          <div class="rfq-upload">
+            <strong>Attach a BOM, drawing or nameplate photo</strong>
+            <p class="rfq-muted">Excel, CSV, PDF, JPG, JPEG or PNG. Up to 5 files, 9 MB total. Only share documents you are authorized to send.</p>
+            <div id="rfq-attachments">
+              <label class="field"><span>Attachment 1 (optional)</span><input type="file" name="attachment" accept=".xlsx,.xls,.csv,.pdf,.jpg,.jpeg,.png"></label>
+            </div>
+            <button type="button" class="rfq-action" id="rfq-add-file" hidden>+ Add another file</button>
+            <p id="rfq-file-status" class="rfq-muted" role="status"></p>
+            <p class="rfq-muted">For larger files, please contact us by WhatsApp or email.</p>
+          </div>
+          <label class="field"><span>Replacement preference</span><select name="alternative"><option>Exact part only</option><option>Compatible alternatives acceptable, subject to approval</option><option>Open to discussion</option></select></label>
+          <label class="field"><span>Notes &amp; specifications</span><textarea name="notes" maxlength="6000" placeholder="Voltage, cut-out, wiring, protocol, nameplate details, or other requirements."></textarea></label>
+        </section>
+        <section class="rfq-section" aria-labelledby="rfq-contact">
+          <h2 id="rfq-contact">2. Contact &amp; delivery</h2>
+          <div class="rfq-grid">
+            <label class="field"><span>Company name *</span><input name="company" autocomplete="organization" maxlength="160" required></label>
+            <label class="field"><span>Contact name *</span><input name="contact_name" autocomplete="name" maxlength="120" required></label>
+            <label class="field"><span>Country or region *</span><input name="country" autocomplete="country-name" maxlength="100" required></label>
+            <label class="field"><span>Destination port or city *</span><input name="destination_port" required maxlength="80" placeholder="Port or city"></label>
+            <label class="field"><span>Business email or WhatsApp *</span><input name="email_or_whatsapp" maxlength="160" required placeholder="Email or international phone number"></label>
+            <label class="field"><span>Required delivery date (optional)</span><input type="date" name="required_delivery_date"></label>
+          </div>
+        </section>
+        <section class="rfq-section rfq-review" id="rfq-review" aria-labelledby="rfq-review-heading" hidden>
+          <h2 id="rfq-review-heading" tabindex="-1">3. Review your inquiry</h2>
+          <p class="rfq-muted">Please check the information below. Edit any details above if needed.</p>
+          <pre id="rfq-review-summary"></pre>
+        </section>
         <button class="btn btn-primary" type="submit">Request a quote</button>
         <div id="form-error" class="form-error" role="alert"></div>
-        <p>The inquiry is sent to Ms. Summer at summer@yucore.ltd, +86 150 1848 5957, so a quotation can be prepared. If the form does not send, use WhatsApp or the email address.</p>
+        <p>Your inquiry and selected attachments are sent through FormSubmit to Ms. Summer at summer@yucore.ltd for quotation. If the submission fails, use WhatsApp or email. Attachments may require a verification step. Data is used to respond to your request.</p>
       </form>
       <div>
         <div class="side-card">
           <h2>WhatsApp</h2>
-          <p>Use WhatsApp when a nameplate photo or a door layout should travel with the request.</p>
+          <p>You can attach photos and drawings on this form, or use WhatsApp for larger files or urgent requests.</p>
           <p><a class="btn btn-wa" href="https://wa.me/8615018485957?text=Hello%20Ms.%20Summer%2C%20I%20would%20like%20a%20written%20quotation.%20I%20am%20sending%20a%20quotation%20request." rel="noopener">WhatsApp +86 150 1848 5957</a></p>
         </div>
         <div class="side-card">
@@ -375,5 +430,139 @@
     </footer>
     
   <script src="/js/main.js"></script>
+  <script>
+  (function () {
+    "use strict";
+    var form = document.getElementById("quote-form");
+    if (!form) return;
+    var rows = document.getElementById("rfq-rows");
+    var addItem = document.getElementById("rfq-add-item");
+    var attachments = document.getElementById("rfq-attachments");
+    var addFile = document.getElementById("rfq-add-file");
+    var warning = document.getElementById("rfq-duplicate");
+    var fileStatus = document.getElementById("rfq-file-status");
+    var review = document.getElementById("rfq-review");
+    var summary = document.getElementById("rfq-review-summary");
+    var button = form.querySelector('[type="submit"]');
+    var error = document.getElementById("form-error");
+    var reviewed = false, nextItem = 2;
+    var maxBytes = 9000000;
+    var allowed = /\.(xlsx|xls|csv|pdf|jpe?g|png)$/i;
+    function field(name) { return form.elements.namedItem(name); }
+    function value(name) { return field(name).value.trim(); }
+    function items() {
+      return Array.prototype.map.call(rows.querySelectorAll("[data-item]"), function (row) {
+        return {
+          brand: row.querySelector("[data-brand]").value.trim(),
+          model: row.querySelector("[data-model]").value.trim(),
+          qty: row.querySelector("[data-qty]").value.trim()
+        };
+      }).filter(function (row) { return row.brand || row.model || row.qty; });
+    }
+    function fileInputs() { return Array.from(attachments.querySelectorAll('input[type="file"]')); }
+    function files() {
+      return fileInputs().reduce(function (list, input) { return list.concat(Array.from(input.files || [])); }, []);
+    }
+    function report(message) {
+      error.textContent = message;
+      error.classList.toggle("is-on", !!message);
+    }
+    function resetReview() {
+      reviewed = false;
+      review.hidden = true;
+      button.textContent = "Review inquiry";
+      form.dataset.fallback = "0";
+      field("_captcha").disabled = false;
+    }
+    function update() {
+      var data = items();
+      var models = data.filter(function (x) { return x.model; }).map(function (x) { return x.model.toUpperCase(); });
+      warning.hidden = new Set(models).size === models.length;
+      var picked = files();
+      var total = picked.reduce(function (sum, file) { return sum + file.size; }, 0);
+      fileStatus.textContent = picked.length ? picked.length + " file(s), " + (total / 1000000).toFixed(2) + " MB selected" : "";
+      addItem.hidden = rows.children.length >= 30;
+      addFile.hidden = fileInputs().length >= 5;
+      resetReview();
+      report("");
+    }
+    addItem.addEventListener("click", function () {
+      var row = document.createElement("div");
+      row.className = "rfq-row";
+      row.setAttribute("data-item", "");
+      row.innerHTML = '<div class="rfq-row-head"><span>Additional item</span><button type="button" class="rfq-action">Remove</button></div><div class="rfq-grid"><label class="field"><span>Brand / manufacturer</span><input data-brand maxlength="100" placeholder="If known"></label><label class="field"><span>Part number / model</span><input data-model maxlength="160" placeholder="Enter model"></label><label class="field"><span>Quantity / unit</span><input data-qty maxlength="60" placeholder="e.g. 10 pcs"></label></div>';
+      row.querySelector(".rfq-row-head span").textContent = "Item " + nextItem++;
+      row.querySelector("button").addEventListener("click", function () { row.remove(); update(); addItem.focus(); });
+      rows.appendChild(row);
+      update();
+      row.querySelector("[data-brand]").focus();
+    });
+    addFile.addEventListener("click", function () {
+      var count = fileInputs().length + 1;
+      if (count > 5) return;
+      var label = document.createElement("label");
+      label.className = "field";
+      var span = document.createElement("span");
+      span.textContent = "Attachment " + count + " (optional)";
+      var input = document.createElement("input");
+      input.type = "file"; input.name = "attachment_" + count;
+      input.accept = ".xlsx,.xls,.csv,.pdf,.jpg,.jpeg,.png";
+      label.append(span, input); attachments.append(label);
+      update(); input.focus();
+    });
+    form.addEventListener("input", update);
+    attachments.addEventListener("change", update);
+    form.addEventListener("submit", function (event) {
+      var data = items(), picked = files();
+      var total = picked.reduce(function (sum, file) { return sum + file.size; }, 0);
+      var message = "";
+      if (!data.some(function (row) { return row.model; }) && !picked.length && !value("notes")) {
+        message = "Enter a model, attach your list, or describe your request in Notes.";
+      } else if (data.some(function (row) { return !row.model && (row.brand || row.qty); }) && !picked.length && !value("notes")) {
+        message = "Please add a model or explain the incomplete item in Notes.";
+      } else if (picked.some(function (file) { return !allowed.test(file.name) || !file.size; })) {
+        message = "Choose non-empty Excel, CSV, PDF, JPG or PNG files.";
+      } else if (total > maxBytes) {
+        message = "Attachments exceed 9 MB total. Reduce their size or send larger files by email or WhatsApp.";
+      }
+      if (message) {
+        event.preventDefault(); event.stopImmediatePropagation(); resetReview(); report(message);
+        error.scrollIntoView({block:"nearest"}); return;
+      }
+      var lines = data.map(function (row, i) {
+        return (i+1) + ". Brand: " + (row.brand || "Not specified") + " | Model: " + (row.model || "See notes") + " | Quantity: " + (row.qty || "To be confirmed");
+      }).join("\n");
+      field("item_list").value = lines || "See attachment or notes";
+      if (!field("inquiry_reference").value) {
+        var suffix = (window.crypto && crypto.randomUUID ? crypto.randomUUID().slice(0,8) : Math.random().toString(36).slice(2,10)).toUpperCase();
+        field("inquiry_reference").value = "RFQ-" + new Date().toISOString().slice(0,10).replace(/-/g,"") + "-" + suffix;
+      }
+      if (!reviewed) {
+        event.preventDefault(); event.stopImmediatePropagation();
+        summary.textContent = "Reference: " + value("inquiry_reference") + "\n\n" +
+          "Category: " + value("need") + "\n" + field("item_list").value + "\n\n" +
+          "Attachments: " + (picked.map(function (file) { return file.name; }).join(", ") || "None") + "\n" +
+          "Replacement: " + value("alternative") + "\nNotes: " + (value("notes") || "None") + "\n\n" +
+          "Company: " + value("company") + "\nContact: " + value("contact_name") + "\nCountry: " + value("country") +
+          "\nDestination: " + value("destination_port") + "\nEmail / WhatsApp: " + value("email_or_whatsapp") +
+          "\nDelivery: " + (value("required_delivery_date") || "To be confirmed");
+        reviewed = true; review.hidden = false; report(""); button.textContent = "Submit inquiry";
+        document.getElementById("rfq-review-heading").focus(); return;
+      }
+      // Preserve the existing Ajax path for text-only requests. Use the
+      // documented native multipart FormSubmit path for attachments.
+      if (picked.length) {
+        form.dataset.fallback = "1";
+        field("_captcha").disabled = true;
+        field("_subject").value = "Yucore quote inquiry: " + value("inquiry_reference");
+        var contact = value("email_or_whatsapp");
+        field("_replyto").value = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact) ? contact : "";
+        field("source_page").value = location.href;
+        button.textContent = "Sending…";
+      }
+    }, true);
+    update();
+  })();
+  </script>
 </body>
 </html>
