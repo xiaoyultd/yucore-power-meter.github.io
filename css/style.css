@@ -2015,9 +2015,9 @@ html { scroll-padding-bottom: 6.25rem; }
   min-height: 52px;
   min-width: 52px;
   padding: 0 16px 0 12px;
-  border: 1px solid #128c7e;
-  background: #25d366;
-  color: #fff !important;
+  border: 1px solid #d9d4cb;
+  background: #ffffff;
+  color: #25d366 !important;
   text-decoration: none !important;
   font-family: var(--font-display);
   font-size: 0.92rem;
@@ -2028,8 +2028,8 @@ html { scroll-padding-bottom: 6.25rem; }
 }
 .wa-float:hover,
 .wa-float:focus-visible {
-  background: #1ebe57;
-  color: #fff !important;
+  background: #ffffff;
+  color: #25d366 !important;
 }
 .wa-float:focus-visible {
   outline: 2px solid #141618;
