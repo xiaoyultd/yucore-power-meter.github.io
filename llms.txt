@@ -11,7 +11,7 @@ Yucore Industrial is a B2B import-export supplier (广州市小彧进出口有�
 Photographs of switchgear rooms show a typical electrical room for that cabinet type. Usage photographs show those cabinets in typical working places, with meters or cabinet devices visible in the same scene. They are typical settings, not Yucore projects.
 
 
-Last updated: 2026-12-26
+Last updated: 2026-12-29
 
 ## Business scope
 
@@ -105,7 +105,7 @@ Power measuring instruments, cabinet environment and control, protection and pow
 - Partial discharge, fiber temperature, and power quality instruments: A power-quality instrument is a door or panel device that measures distortion, harmonics, and the related power-quality values when the scheme or the specification asks for more than a standard multifunction meter. https://gzyucore.com/products/power-quality/
 - CT secondary overvoltage protectors: A current-transformer secondary overvoltage protector limits the secondary of a current transformer if that circuit is left open, so the transformer is not left in an open-circuit condition. Trade supply: GY-CTB. No rating is published for GY-CTB. https://gzyucore.com/products/ct-protectors/
 - Residual current and ground-fault line selection: A ground-fault line-selection device helps identify which feeder has an earth fault on a non-effectively earthed system, so the operator can see the faulted line rather than only a general earth-fault alarm. Trade supply: GY-DX line selection. https://gzyucore.com/products/ground-fault-location/
-- Cable earth fault indicators: A panel-type earth-fault and short-circuit indicator kit for distribution networks. The kit is a host, three short-circuit sensors, one ground sensor, and fibers. The host face is marked Type EKL4. Applicable voltage 6–35 kV. The ground-fault line-selection device is listed on its own page. https://gzyucore.com/products/cable-earth-fault-indicators/
+- Cable earth fault indicators: A panel-type earth-fault and short-circuit indicator kit for distribution networks. The kit is a host, three short-circuit sensors, one ground sensor, and fibers. The host face is marked Type EKL4. Applicable voltage 6–35 kV. The ground-fault line-selection device is listed on its own page. Buyers also search for this kit as a cable fault indicator, an earth fault indicator, or a ground fault indicator. https://gzyucore.com/products/cable-earth-fault-indicators/
 - Residual current circuit breakers: A residual current circuit breaker trips on earth leakage and provides isolation on a distribution board, in 1P+N, 2P, and 4P frames, for terminal or pin and fork busbar connection. https://gzyucore.com/products/residual-current-breakers/
 - Miniature circuit breakers: A miniature circuit breaker protects branch circuits against overload and short circuit. Single-pole and multi-pole frames mount on a 35 mm DIN rail, with clear terminal access. https://gzyucore.com/products/miniature-circuit-breakers/
 - Molded-case circuit breakers: A molded-case circuit breaker protects feeders at higher currents than a miniature breaker, in frame sizes from tens of amperes into the several-hundred-ampere range. https://gzyucore.com/products/molded-case-breakers/
