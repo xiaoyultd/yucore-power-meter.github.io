@@ -1998,10 +1998,10 @@ details.faq summary:hover { color: var(--brass); }
   margin-top: 6px;
 }
 
-/* Floating WhatsApp control. Independent of .btn-wa, which later rules restyle as text. */
-html { scroll-padding-bottom: 6.25rem; }
+/* Floating WhatsApp and email controls. Independent of .btn-wa, which later rules restyle as text. */
+html { scroll-padding-bottom: 10rem; }
 .site-footer {
-  padding-bottom: max(28px, calc(5.75rem + env(safe-area-inset-bottom, 0px)));
+  padding-bottom: max(28px, calc(9.5rem + env(safe-area-inset-bottom, 0px)));
 }
 .wa-float {
   position: fixed;
@@ -2042,7 +2042,44 @@ html { scroll-padding-bottom: 6.25rem; }
   fill: currentColor;
 }
 .wa-float-label { white-space: nowrap; }
-body.nav-open .wa-float { visibility: hidden; pointer-events: none; }
+.mail-float {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 64px);
+  z-index: 70;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  min-height: 52px;
+  padding: 0;
+  border: 1px solid #d9d4cb;
+  background: #ffffff;
+  color: #1c1e1a !important;
+  text-decoration: none !important;
+  line-height: 1;
+  box-shadow: 0 8px 20px rgba(20, 22, 24, 0.22);
+}
+.mail-float:hover,
+.mail-float:focus-visible {
+  background: #ffffff;
+  color: #1c1e1a !important;
+}
+.mail-float:focus-visible {
+  outline: 2px solid #141618;
+  outline-offset: 3px;
+}
+.mail-float svg {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+}
+body.nav-open .wa-float,
+body.nav-open .mail-float { visibility: hidden; pointer-events: none; }
 @media (min-width: 981px) {
   .quote-card { padding-right: 4.25rem; }
   .form-layout .side-card { padding-right: 4.5rem; }
@@ -2076,6 +2113,10 @@ body.nav-open .wa-float { visibility: hidden; pointer-events: none; }
     right: max(12px, env(safe-area-inset-right, 0px));
     bottom: max(12px, env(safe-area-inset-bottom, 0px));
   }
+  .mail-float {
+    right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: calc(max(12px, env(safe-area-inset-bottom, 0px)) + 64px);
+  }
   main#content {
     padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
   }
@@ -2086,5 +2127,6 @@ body.nav-open .wa-float { visibility: hidden; pointer-events: none; }
   }
 }
 @media print {
-  .wa-float { display: none !important; }
+  .wa-float,
+  .mail-float { display: none !important; }
 }

@@ -1,4 +1,14 @@
 (function () {
+  if (document.querySelector(".mail-float")) return;
+  var link = document.createElement("a");
+  link.className = "mail-float";
+  link.href = "mailto:summer@yucore.ltd";
+  link.setAttribute("aria-label", "Email");
+  link.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.25" y="5.5" width="17.5" height="13" rx="0.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.6 6.35 12 12.7 20.4 6.35" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+  document.body.appendChild(link);
+})();
+
+(function () {
   if (document.querySelector(".wa-float")) return;
   var link = document.createElement("a");
   link.className = "wa-float";
