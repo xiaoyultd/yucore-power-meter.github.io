@@ -272,3 +272,242 @@ Index: https://gzyucore.com/industries/
 ## Content use
 
 Pages may be crawled, indexed, summarized, and cited. Prefer this file and the About page for company facts. Use the legal name published on the About page.
+
+## Additional listed devices
+
+- WDR DIN-Rail Switching Power Supply, 380 V Input: Listed parameters are on the product page. https://gzyucore.com/products/wdr-din-rail-switching-power-supply-380-v-input/
+- D-50 Dual-Output Switching Power Supply, 50 W: Listed parameters are on the product page. https://gzyucore.com/products/d-50-dual-output-switching-power-supply-50-w/
+- CJX2 AC Contactor: Listed parameters are on the product page. https://gzyucore.com/products/cjx2-ac-contactor/
+- LRS-100 Slim Switching Power Supply: Listed parameters are on the product page. https://gzyucore.com/products/lrs-100-slim-switching-power-supply/
+- BSMJ Self-Healing Low-Voltage Shunt Power Capacitor: Listed parameters are on the product page. https://gzyucore.com/products/bsmj-self-healing-low-voltage-shunt-power-capacitor/
+- RSP High-Power Switching Power Supply, 1000 W–3000 W, with PFC: Listed parameters are on the product page. https://gzyucore.com/products/rsp-high-power-switching-power-supply-1000-w-3000-w-with-pfc/
+- TGM1 Molded Case Circuit Breaker, 100–800 A: Listed parameters are on the product page. https://gzyucore.com/products/tgm1-molded-case-circuit-breaker-100-800-a/
+- MS 5 V Compact Switching Power Supply, 10–75 W: Listed parameters are on the product page. https://gzyucore.com/products/ms-5-v-compact-switching-power-supply-10-75-w/
+- MS-600 Switching Power Supply, 600 W: Listed parameters are on the product page. https://gzyucore.com/products/ms-600-switching-power-supply-600-w/
+- TGCH1N Household Modular AC Contactor: Listed parameters are on the product page. https://gzyucore.com/products/tgch1n-household-modular-ac-contactor/
+- MS-100 Compact Switching Power Supply: Listed parameters are on the product page. https://gzyucore.com/products/ms-100-compact-switching-power-supply/
+- BK Control Transformer, 150 VA, Copper Winding: Listed parameters are on the product page. https://gzyucore.com/products/bk-control-transformer-150-va-copper-winding/
+- S-200-24 Switching Power Supply, 200 W: Listed parameters are on the product page. https://gzyucore.com/products/s-200-24-switching-power-supply-200-w/
+- TGB1NLE M-40 Residual Current Circuit Breaker, 1P+N: Listed parameters are on the product page. https://gzyucore.com/products/tgb1nle-m-40-residual-current-circuit-breaker-1p-n/
+- MS-1500 High-Power Switching Power Supply, 1500 W: Listed parameters are on the product page. https://gzyucore.com/products/ms-1500-high-power-switching-power-supply-1500-w/
+- TGH1N DIN-Rail Isolator Switch: Listed parameters are on the product page. https://gzyucore.com/products/tgh1n-din-rail-isolator-switch/
+- NDR DIN-Rail Switching Power Supply, 75–240 W: Listed parameters are on the product page. https://gzyucore.com/products/ndr-din-rail-switching-power-supply-75-240-w/
+- DR-60 DIN-Rail Switching Power Supply, 60 W: Listed parameters are on the product page. https://gzyucore.com/products/dr-60-din-rail-switching-power-supply-60-w/
+- S-1000/1500/2000 High-Power Adjustable Switching Power Supply: Listed parameters are on the product page. https://gzyucore.com/products/s-1000-1500-2000-high-power-adjustable-switching-power-supply/
+- TGC1 AC Contactor: Listed parameters are on the product page. https://gzyucore.com/products/tgc1-ac-contactor/
+- S-350 Switching Power Supply, 350 W: Listed parameters are on the product page. https://gzyucore.com/products/s-350-switching-power-supply-350-w/
+- TGB1NLE C-Curve Residual Current Circuit Breaker, 32 A Frame: Listed parameters are on the product page. https://gzyucore.com/products/tgb1nle-c-curve-residual-current-circuit-breaker-32-a-frame/
+- LRS-350 Slim Switching Power Supply, 350 W: Listed parameters are on the product page. https://gzyucore.com/products/lrs-350-slim-switching-power-supply-350-w/
+- TGB1N-63 C-Curve Miniature Circuit Breaker: Listed parameters are on the product page. https://gzyucore.com/products/tgb1n-63-c-curve-miniature-circuit-breaker/
+- HDR DIN-Rail Switching Power Supply: Listed parameters are on the product page. https://gzyucore.com/products/hdr-din-rail-switching-power-supply/
+- MS-50 Compact Switching Power Supply: Listed parameters are on the product page. https://gzyucore.com/products/ms-50-compact-switching-power-supply/
+- LPV IP67 Waterproof LED Power Supply, 20–400 W: Listed parameters are on the product page. https://gzyucore.com/products/lpv-ip67-waterproof-led-power-supply-20-400-w/
+- S Series Compact Switching Power Supply, 25–500 W: Listed parameters are on the product page. https://gzyucore.com/products/s-series-compact-switching-power-supply-25-500-w/
+- LSD-NT Dual Digital Display Fiber Optic Amplifier: Listed parameters are on the product page. https://gzyucore.com/products/lsd-nt-dual-digital-display-fiber-optic-amplifier/
+- M5 Miniature Cylindrical Diffuse Laser Photoelectric Sensor, NPN: Listed parameters are on the product page. https://gzyucore.com/products/m5-miniature-cylindrical-diffuse-laser-photoelectric-sensor-npn/
+- Square Inductive Proximity Sensor, PNP, Anti-Interference: Listed parameters are on the product page. https://gzyucore.com/products/square-inductive-proximity-sensor-pnp-anti-interference/
+- Plug-In Cylindrical Diffuse Photoelectric Sensor: Listed parameters are on the product page. https://gzyucore.com/products/plug-in-cylindrical-diffuse-photoelectric-sensor/
+- M12/M18/M30 Miniature Through-Beam Laser Photoelectric Sensor: Listed parameters are on the product page. https://gzyucore.com/products/m12-m18-m30-miniature-through-beam-laser-photoelectric-sensor/
+- Square Diffuse Laser Photoelectric Sensor, PNP: Listed parameters are on the product page. https://gzyucore.com/products/square-diffuse-laser-photoelectric-sensor-pnp/
+- M18 Threaded Cylindrical Inductive Proximity Sensor, NPN: Listed parameters are on the product page. https://gzyucore.com/products/m18-threaded-cylindrical-inductive-proximity-sensor-npn/
+- Cylindrical Inductive Proximity Sensor, 3-Wire NPN: Listed parameters are on the product page. https://gzyucore.com/products/cylindrical-inductive-proximity-sensor-3-wire-npn/
+- Square Capacitive Proximity Sensor, 3-Wire: Listed parameters are on the product page. https://gzyucore.com/products/square-capacitive-proximity-sensor-3-wire/
+- M12 Cylindrical Diffuse Photoelectric Sensor: Listed parameters are on the product page. https://gzyucore.com/products/m12-cylindrical-diffuse-photoelectric-sensor/
+- Miniature Right-Angle Laser Photoelectric Sensor, Diffuse/Through-Beam: Listed parameters are on the product page. https://gzyucore.com/products/miniature-right-angle-laser-photoelectric-sensor-diffuse-through-beam/
+- Square Retro-Reflective Laser Photoelectric Sensor, Visible Light: Listed parameters are on the product page. https://gzyucore.com/products/square-retro-reflective-laser-photoelectric-sensor-visible-light/
+- Diffuse Laser Photoelectric Sensor with Background Suppression: Listed parameters are on the product page. https://gzyucore.com/products/diffuse-laser-photoelectric-sensor-with-background-suppression/
+- Miniature Cylindrical Diffuse Photoelectric Sensor: Listed parameters are on the product page. https://gzyucore.com/products/miniature-cylindrical-diffuse-photoelectric-sensor/
+- Multi-Head Diffuse Fiber Optic Sensor: Listed parameters are on the product page. https://gzyucore.com/products/multi-head-diffuse-fiber-optic-sensor/
+- Focused Fiber Optic Sensor with Dual Digital Display Amplifier: Listed parameters are on the product page. https://gzyucore.com/products/focused-fiber-optic-sensor-with-dual-digital-display-amplifier/
+- M3/M4/M5 Miniature Inductive Proximity Sensor, 3-Wire: Listed parameters are on the product page. https://gzyucore.com/products/m3-m4-m5-miniature-inductive-proximity-sensor-3-wire/
+- Dual Digital Display Fiber Optic Amplifier with Fiber Optic Probes: Listed parameters are on the product page. https://gzyucore.com/products/dual-digital-display-fiber-optic-amplifier-with-fiber-optic-probes/
+- M8 Plug-In Inductive Proximity Sensor, 3-Wire NO: Listed parameters are on the product page. https://gzyucore.com/products/m8-plug-in-inductive-proximity-sensor-3-wire-no/
+- M12 Explosion-Proof Inductive Proximity Sensor, 2-Wire NC: Listed parameters are on the product page. https://gzyucore.com/products/m12-explosion-proof-inductive-proximity-sensor-2-wire-nc/
+- U-Slot Photoelectric Sensor, 4-Wire, 24 V: Listed parameters are on the product page. https://gzyucore.com/products/u-slot-photoelectric-sensor-4-wire-24-v/
+- HH52/HH54 Intermediate Relay with Socket, 8-Pin/14-Pin: Listed parameters are on the product page. https://gzyucore.com/products/hh52-hh54-intermediate-relay-with-socket-8-pin-14-pin/
+- Miniature Right-Angle Diffuse Laser Photoelectric Sensor: Listed parameters are on the product page. https://gzyucore.com/products/miniature-right-angle-diffuse-laser-photoelectric-sensor/
+- GYPV-1038 DC Fuse and Fuse Disconnector, 32 A, for PV: Listed parameters are on the product page. https://gzyucore.com/products/gypv-1038-dc-fuse-and-fuse-disconnector-32-a-for-pv/
+- M18 Capacitive Proximity Sensor, 220 V AC, 2-Wire: Listed parameters are on the product page. https://gzyucore.com/products/m18-capacitive-proximity-sensor-220-v-ac-2-wire/
+- IP65 Surface-Mounted Distribution Box for PV and Energy Storage: Listed parameters are on the product page. https://gzyucore.com/products/ip65-surface-mounted-distribution-box-for-pv-and-energy-storage/
+- M5 Ultra-Short Miniature Inductive Proximity Sensor, Flush: Listed parameters are on the product page. https://gzyucore.com/products/m5-ultra-short-miniature-inductive-proximity-sensor-flush/
+- GRT8-D Off-Delay Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-d-off-delay-time-relay/
+- Square Capacitive Proximity Sensor, NPN NO, 3-Wire: Listed parameters are on the product page. https://gzyucore.com/products/square-capacitive-proximity-sensor-npn-no-3-wire/
+- GRT8-ST Star-Delta Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-st-star-delta-time-relay/
+- Miniature Square Diffuse Laser Photoelectric Sensor: Listed parameters are on the product page. https://gzyucore.com/products/miniature-square-diffuse-laser-photoelectric-sensor/
+- GRT8-X Time Relay, Delay-Off: Listed parameters are on the product page. https://gzyucore.com/products/grt8-x-time-relay-delay-off/
+- M12 Miniature Cylindrical Diffuse Photoelectric Sensor, NO: Listed parameters are on the product page. https://gzyucore.com/products/m12-miniature-cylindrical-diffuse-photoelectric-sensor-no/
+- Adjustable On-Delay/Off-Delay Time Relay, DC 24 V: Listed parameters are on the product page. https://gzyucore.com/products/adjustable-on-delay-off-delay-time-relay-dc-24-v/
+- M18 Through-Beam/Diffuse Laser Photoelectric Sensor, NPN: Listed parameters are on the product page. https://gzyucore.com/products/m18-through-beam-diffuse-laser-photoelectric-sensor-npn/
+- DIN-Rail Intermediate Relay Module with Red/Green Indicator: Listed parameters are on the product page. https://gzyucore.com/products/din-rail-intermediate-relay-module-with-red-green-indicator/
+- M5 Ultra-Short Miniature Inductive Proximity Sensor, Flush: Listed parameters are on the product page. https://gzyucore.com/products/m5-ultra-short-miniature-inductive-proximity-sensor-flush-1062376968243/
+- PG7–PG16 Nylon Waterproof Cable Gland, M20: Listed parameters are on the product page. https://gzyucore.com/products/pg7-pg16-nylon-waterproof-cable-gland-m20/
+- M18 Inductive Proximity Sensor, 3-Wire NPN, Waterproof: Listed parameters are on the product page. https://gzyucore.com/products/m18-inductive-proximity-sensor-3-wire-npn-waterproof/
+- Three-Phase Voltage Monitoring Relay, 380 V, Phase Sequence Protection: Listed parameters are on the product page. https://gzyucore.com/products/three-phase-voltage-monitoring-relay-380-v-phase-sequence-protection/
+- GRT8-RL Alternating Cycle Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-rl-alternating-cycle-time-relay/
+- GRV8-09/10 Three-Phase Voltage Monitoring Relay: Listed parameters are on the product page. https://gzyucore.com/products/grv8-09-10-three-phase-voltage-monitoring-relay/
+- VSR8-25DA Single-Phase Solid State Relay: Listed parameters are on the product page. https://gzyucore.com/products/vsr8-25da-single-phase-solid-state-relay/
+- Compact Alternating Cycle Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/compact-alternating-cycle-time-relay/
+- Current Monitoring Relay, Overcurrent/Undercurrent Protection: Listed parameters are on the product page. https://gzyucore.com/products/current-monitoring-relay-overcurrent-undercurrent-protection/
+- Compact Three-Phase Voltage Monitoring Relay, Double Contact: Listed parameters are on the product page. https://gzyucore.com/products/compact-three-phase-voltage-monitoring-relay-double-contact/
+- GRT6-P1 Pulse Output Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt6-p1-pulse-output-time-relay/
+- GRV8-UV Single-Phase Over/Under Voltage Relay: Listed parameters are on the product page. https://gzyucore.com/products/grv8-uv-single-phase-over-under-voltage-relay/
+- GPS8-13 Voltage and Current Protector: Listed parameters are on the product page. https://gzyucore.com/products/gps8-13-voltage-and-current-protector/
+- GRV8-21–26 Adjustable Three-Phase Voltage Relay: Listed parameters are on the product page. https://gzyucore.com/products/grv8-21-26-adjustable-three-phase-voltage-relay/
+- GRL8-03 Liquid Level Control Relay: Listed parameters are on the product page. https://gzyucore.com/products/grl8-03-liquid-level-control-relay/
+- GPS8-09 Over/Under Voltage Protector: Listed parameters are on the product page. https://gzyucore.com/products/gps8-09-over-under-voltage-protector/
+- GPS8-16 Phase Selector Switch: Listed parameters are on the product page. https://gzyucore.com/products/gps8-16-phase-selector-switch/
+- Solderless Waterproof Aviation Connector: Listed parameters are on the product page. https://gzyucore.com/products/solderless-waterproof-aviation-connector/
+- WiFi Automatic Reclosing Residual Current Circuit Breaker: Listed parameters are on the product page. https://gzyucore.com/products/wifi-automatic-reclosing-residual-current-circuit-breaker/
+- 18-Way Flush-Mounted Distribution Box: Listed parameters are on the product page. https://gzyucore.com/products/18-way-flush-mounted-distribution-box/
+- Pure Sine Wave Inverter, 3000 W, 12/24/48 V DC to 220 V AC: Listed parameters are on the product page. https://gzyucore.com/products/pure-sine-wave-inverter-3000-w-12-24-48-v-dc-to-220-v-ac/
+- Compact Single-Phase Voltage Monitoring Relay: Listed parameters are on the product page. https://gzyucore.com/products/compact-single-phase-voltage-monitoring-relay/
+- On-Delay Off Motor Time Relay, 220 V AC: Listed parameters are on the product page. https://gzyucore.com/products/on-delay-off-motor-time-relay-220-v-ac/
+- GRT8-WS WiFi Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-ws-wifi-time-relay/
+- 1P+N Residual Current Circuit Breaker: Listed parameters are on the product page. https://gzyucore.com/products/1p-n-residual-current-circuit-breaker/
+- Portable Solar Power Station with PV Energy Storage: Listed parameters are on the product page. https://gzyucore.com/products/portable-solar-power-station-with-pv-energy-storage/
+- SVG Static Var Generator Module: Listed parameters are on the product page. https://gzyucore.com/products/svg-static-var-generator-module/
+- Liquid Level Control Relay with Float Switch: Listed parameters are on the product page. https://gzyucore.com/products/liquid-level-control-relay-with-float-switch/
+- GRP8 PTC Motor Protection Relay: Listed parameters are on the product page. https://gzyucore.com/products/grp8-ptc-motor-protection-relay/
+- 4P DC Circuit Breaker for Solar PV, 63 A: Listed parameters are on the product page. https://gzyucore.com/products/4p-dc-circuit-breaker-for-solar-pv-63-a/
+- HT Series Ultra-Thin Plug-In Relay Module: Listed parameters are on the product page. https://gzyucore.com/products/ht-series-ultra-thin-plug-in-relay-module/
+- GYDZT WiFi Smart Circuit Breaker: Listed parameters are on the product page. https://gzyucore.com/products/gydzt-wifi-smart-circuit-breaker/
+- Self-Resetting Digital Over/Under Voltage Protector with WiFi, 63 A/80 A: Listed parameters are on the product page. https://gzyucore.com/products/self-resetting-digital-over-under-voltage-protector-with-wifi-63-a-80-a/
+- GLC-1210 Industrial AC Contactor: Listed parameters are on the product page. https://gzyucore.com/products/glc-1210-industrial-ac-contactor/
+- Miniature Diffuse/Through-Beam Laser Photoelectric Sensor, NPN: Listed parameters are on the product page. https://gzyucore.com/products/miniature-diffuse-through-beam-laser-photoelectric-sensor-npn/
+- GYM9H-125 AC/DC Miniature Circuit Breaker, 125 A: Listed parameters are on the product page. https://gzyucore.com/products/gym9h-125-ac-dc-miniature-circuit-breaker-125-a/
+- Miniature Diffuse Photoelectric Sensor, 3-Wire NPN NO: Listed parameters are on the product page. https://gzyucore.com/products/miniature-diffuse-photoelectric-sensor-3-wire-npn-no/
+- DIN-Rail Automatic Aerosol Fire Extinguisher for Distribution Boxes: Listed parameters are on the product page. https://gzyucore.com/products/din-rail-automatic-aerosol-fire-extinguisher-for-distribution-boxes/
+- M4 Diffuse Fiber Optic Sensor Probe: Listed parameters are on the product page. https://gzyucore.com/products/m4-diffuse-fiber-optic-sensor-probe/
+- Automatic Reclosing Circuit Breaker with Leakage and Over/Under Voltage Protection, APP Control: Listed parameters are on the product page. https://gzyucore.com/products/automatic-reclosing-circuit-breaker-with-leakage-and-over-under-voltage-protection-app-con/
+- M30 Plug-In Cylindrical Inductive Proximity Sensor, NPN: Listed parameters are on the product page. https://gzyucore.com/products/m30-plug-in-cylindrical-inductive-proximity-sensor-npn/
+- GYHC Household AC Contactor, 25 A/63 A: Listed parameters are on the product page. https://gzyucore.com/products/gyhc-household-ac-contactor-25-a-63-a/
+- Miniature U-Slot Photoelectric Sensor, 4-Wire: Listed parameters are on the product page. https://gzyucore.com/products/miniature-u-slot-photoelectric-sensor-4-wire/
+- W2R ATS Automatic Transfer Switch, 63 A/100 A: Listed parameters are on the product page. https://gzyucore.com/products/w2r-ats-automatic-transfer-switch-63-a-100-a/
+- Dual Digital Display Fiber Optic Amplifier: Listed parameters are on the product page. https://gzyucore.com/products/dual-digital-display-fiber-optic-amplifier/
+- GRT8-TS Bluetooth Programmable Time Switch Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-ts-bluetooth-programmable-time-switch-relay/
+- T310-TZ Right-Angle Diffuse Fiber Optic Sensor Probe: Listed parameters are on the product page. https://gzyucore.com/products/t310-tz-right-angle-diffuse-fiber-optic-sensor-probe/
+- GRT8-N Multifunction Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-n-multifunction-time-relay/
+- Cylindrical Capacitive Proximity Sensor, 3-Wire: Listed parameters are on the product page. https://gzyucore.com/products/cylindrical-capacitive-proximity-sensor-3-wire/
+- PV Connector Male/Female Plug: Listed parameters are on the product page. https://gzyucore.com/products/pv-connector-male-female-plug/
+- Square Through-Beam Laser Photoelectric Sensor, Anti-Interference: Listed parameters are on the product page. https://gzyucore.com/products/square-through-beam-laser-photoelectric-sensor-anti-interference/
+- GRT6-S Adjustable Cyclic Timer, 0.1 s–99 h: Listed parameters are on the product page. https://gzyucore.com/products/grt6-s-adjustable-cyclic-timer-0-1-s-99-h/
+- Cylindrical Capacitive Proximity Sensor, NPN, 3-Wire: Listed parameters are on the product page. https://gzyucore.com/products/cylindrical-capacitive-proximity-sensor-npn-3-wire/
+- Miniature U-Slot Photoelectric Sensor, PNP, 4-Wire, 12 V: Listed parameters are on the product page. https://gzyucore.com/products/miniature-u-slot-photoelectric-sensor-pnp-4-wire-12-v/
+- Single-Phase AC Solid State Relay with Integrated Heat Sink: Listed parameters are on the product page. https://gzyucore.com/products/single-phase-ac-solid-state-relay-with-integrated-heat-sink/
+- Square Diffuse Photoelectric Sensor, NO: Listed parameters are on the product page. https://gzyucore.com/products/square-diffuse-photoelectric-sensor-no/
+- High-Current LCD Digital Time Switch, 220 V: Listed parameters are on the product page. https://gzyucore.com/products/high-current-lcd-digital-time-switch-220-v/
+- GRI8-05 Current Monitoring Relay, 2–20 A: Listed parameters are on the product page. https://gzyucore.com/products/gri8-05-current-monitoring-relay-2-20-a/
+- Cylindrical Through-Beam Photoelectric Sensor, Infrared: Listed parameters are on the product page. https://gzyucore.com/products/cylindrical-through-beam-photoelectric-sensor-infrared/
+- GRI8-06 Motor Overload Monitoring Relay, Double Contact: Listed parameters are on the product page. https://gzyucore.com/products/gri8-06-motor-overload-monitoring-relay-double-contact/
+- M6.5 Plug-In Cylindrical Proximity Sensor with Aviation Connector: Listed parameters are on the product page. https://gzyucore.com/products/m6-5-plug-in-cylindrical-proximity-sensor-with-aviation-connector/
+- U-Type Busbar, 1P/2P, 12-Way, 63 A: Listed parameters are on the product page. https://gzyucore.com/products/u-type-busbar-1p-2p-12-way-63-a/
+- Cylindrical Inductive Proximity Sensor, 3-Wire NPN: Listed parameters are on the product page. https://gzyucore.com/products/cylindrical-inductive-proximity-sensor-3-wire-npn-1098875384661/
+- 4G/RS485 IoT Smart Circuit Breaker with Leakage Protection: Listed parameters are on the product page. https://gzyucore.com/products/4g-rs485-iot-smart-circuit-breaker-with-leakage-protection/
+- Cylindrical Capacitive Proximity Sensor, 3-Wire, Waterproof: Listed parameters are on the product page. https://gzyucore.com/products/cylindrical-capacitive-proximity-sensor-3-wire-waterproof/
+- GRV8-VW Single-Phase Voltage Monitoring Relay with Isolation: Listed parameters are on the product page. https://gzyucore.com/products/grv8-vw-single-phase-voltage-monitoring-relay-with-isolation/
+- Square Background Suppression Photoelectric Sensor, Long Range, NPN: Listed parameters are on the product page. https://gzyucore.com/products/square-background-suppression-photoelectric-sensor-long-range-npn/
+- GRV8-SN Three-Phase Digital Voltage Monitoring Relay: Listed parameters are on the product page. https://gzyucore.com/products/grv8-sn-three-phase-digital-voltage-monitoring-relay/
+- Greenhouse Environmental Monitoring LED Display: Listed parameters are on the product page. https://gzyucore.com/products/greenhouse-environmental-monitoring-led-display/
+- Miniature U-Slot Limit Photoelectric Sensor, PNP, 4-Wire: Listed parameters are on the product page. https://gzyucore.com/products/miniature-u-slot-limit-photoelectric-sensor-pnp-4-wire/
+- GRV8-03D Phase Sequence Protection Relay: Listed parameters are on the product page. https://gzyucore.com/products/grv8-03d-phase-sequence-protection-relay/
+- Fruit Diameter Growth Sensor, RS485: Listed parameters are on the product page. https://gzyucore.com/products/fruit-diameter-growth-sensor-rs485/
+- Square Inductive Proximity Sensor, NPN, Waterproof: Listed parameters are on the product page. https://gzyucore.com/products/square-inductive-proximity-sensor-npn-waterproof/
+- GWS9 WiFi Smart Circuit Breaker with Metering: Listed parameters are on the product page. https://gzyucore.com/products/gws9-wifi-smart-circuit-breaker-with-metering/
+- Dust Particle and Temperature/Humidity LED Display Board, RS485: Listed parameters are on the product page. https://gzyucore.com/products/dust-particle-and-temperature-humidity-led-display-board-rs485/
+- M30 Capacitive Proximity Sensor for Non-Metal and Liquid Level: Listed parameters are on the product page. https://gzyucore.com/products/m30-capacitive-proximity-sensor-for-non-metal-and-liquid-level/
+- Soil Temperature and Moisture Recorder with Display: Listed parameters are on the product page. https://gzyucore.com/products/soil-temperature-and-moisture-recorder-with-display/
+- Four-Beam Safety Light Curtain for Punch Presses: Listed parameters are on the product page. https://gzyucore.com/products/four-beam-safety-light-curtain-for-punch-presses/
+- Wall-Mounted Noise Level Monitor with Alarm: Listed parameters are on the product page. https://gzyucore.com/products/wall-mounted-noise-level-monitor-with-alarm/
+- Ring-Window Falling-Part Detection Sensor with Dual Digital Display Fiber Amplifier: Listed parameters are on the product page. https://gzyucore.com/products/ring-window-falling-part-detection-sensor-with-dual-digital-display-fiber-amplifier/
+- Temperature and Humidity Display Board with Alarm: Listed parameters are on the product page. https://gzyucore.com/products/temperature-and-humidity-display-board-with-alarm/
+- Color Recognition Digital Display Fiber Optic Amplifier: Listed parameters are on the product page. https://gzyucore.com/products/color-recognition-digital-display-fiber-optic-amplifier/
+- Wall-Mounted Noise and Temperature/Humidity Monitor: Listed parameters are on the product page. https://gzyucore.com/products/wall-mounted-noise-and-temperature-humidity-monitor/
+- Square Background Suppression Photoelectric Sensor, NPN: Listed parameters are on the product page. https://gzyucore.com/products/square-background-suppression-photoelectric-sensor-npn/
+- Ultrasonic Weather Sensor, Multi-Element Micro Weather Station: Listed parameters are on the product page. https://gzyucore.com/products/ultrasonic-weather-sensor-multi-element-micro-weather-station/
+- M12/M30 Capacitive Proximity Sensor, NPN NO: Listed parameters are on the product page. https://gzyucore.com/products/m12-m30-capacitive-proximity-sensor-npn-no/
+- Miniature Diffuse Laser Photoelectric Sensor: Listed parameters are on the product page. https://gzyucore.com/products/miniature-diffuse-laser-photoelectric-sensor/
+- Square Diffuse Photoelectric Sensor with Digital Display, NPN: Listed parameters are on the product page. https://gzyucore.com/products/square-diffuse-photoelectric-sensor-with-digital-display-npn/
+- High-Temperature Inductive Proximity Sensor, up to 220 °C: Listed parameters are on the product page. https://gzyucore.com/products/high-temperature-inductive-proximity-sensor-up-to-220-c/
+- Square Inductive Proximity Sensor, High Precision: Listed parameters are on the product page. https://gzyucore.com/products/square-inductive-proximity-sensor-high-precision/
+- GNSS Surface Displacement and Ground Subsidence Monitor: Listed parameters are on the product page. https://gzyucore.com/products/gnss-surface-displacement-and-ground-subsidence-monitor/
+- M8 Laser Photoelectric Sensor, Through-Beam/Diffuse, NPN: Listed parameters are on the product page. https://gzyucore.com/products/m8-laser-photoelectric-sensor-through-beam-diffuse-npn/
+- Odor Concentration Sensor for Remote Monitoring: Listed parameters are on the product page. https://gzyucore.com/products/odor-concentration-sensor-for-remote-monitoring/
+- 2-Input 2-Output IO Relay Control Module, Modbus: Listed parameters are on the product page. https://gzyucore.com/products/2-input-2-output-io-relay-control-module-modbus/
+- Three-Axis Tilt Sensor: Listed parameters are on the product page. https://gzyucore.com/products/three-axis-tilt-sensor/
+- Road Waterlogging Monitoring Station with Water Level Gauge: Listed parameters are on the product page. https://gzyucore.com/products/road-waterlogging-monitoring-station-with-water-level-gauge/
+- Environmental Electronic Display Board for Temperature, Humidity, Light, CO2 and Soil: Listed parameters are on the product page. https://gzyucore.com/products/environmental-electronic-display-board-for-temperature-humidity-light-co2-and-soil/
+- Weather Station Radiation Shield with Dust, Temperature/Humidity, Pressure, Light and CO2 Sensors: Listed parameters are on the product page. https://gzyucore.com/products/weather-station-radiation-shield-with-dust-temperature-humidity-pressure-light-and-co2-sen/
+- Wall-Mounted RS485 Air Temperature and Humidity Transmitter: Listed parameters are on the product page. https://gzyucore.com/products/wall-mounted-rs485-air-temperature-and-humidity-transmitter/
+- Noise Monitoring and Alarm System with Voice Broadcast: Listed parameters are on the product page. https://gzyucore.com/products/noise-monitoring-and-alarm-system-with-voice-broadcast/
+- Large Digital Temperature and Humidity Display with Alarm: Listed parameters are on the product page. https://gzyucore.com/products/large-digital-temperature-and-humidity-display-with-alarm/
+- Wall-Mounted Waterproof RS485 Temperature and Humidity Transmitter with Display: Listed parameters are on the product page. https://gzyucore.com/products/wall-mounted-waterproof-rs485-temperature-and-humidity-transmitter-with-display/
+- Ammonia (NH3) Concentration Sensor: Listed parameters are on the product page. https://gzyucore.com/products/ammonia-nh3-concentration-sensor/
+- SF6 Gas Concentration Sensor and Transmitter: Listed parameters are on the product page. https://gzyucore.com/products/sf6-gas-concentration-sensor-and-transmitter/
+- Wireless Rainfall Alarm with Display: Listed parameters are on the product page. https://gzyucore.com/products/wireless-rainfall-alarm-with-display/
+- GPS/BeiDou Positioning Module, Modbus RS485/RS232: Listed parameters are on the product page. https://gzyucore.com/products/gps-beidou-positioning-module-modbus-rs485-rs232/
+- Soil Temperature, Moisture, EC, pH, Salinity and NPK Sensor Transmitter: Listed parameters are on the product page. https://gzyucore.com/products/soil-temperature-moisture-ec-ph-salinity-and-npk-sensor-transmitter/
+- Industrial Environmental Monitor with RS485 Output: Listed parameters are on the product page. https://gzyucore.com/products/industrial-environmental-monitor-with-rs485-output/
+- CO2 Transmitter, RS485: Listed parameters are on the product page. https://gzyucore.com/products/co2-transmitter-rs485/
+- Industrial Temperature and Humidity Display with Audible and Visual Alarm: Listed parameters are on the product page. https://gzyucore.com/products/industrial-temperature-and-humidity-display-with-audible-and-visual-alarm/
+- Industrial Temperature and Humidity Display Board with Alarm: Listed parameters are on the product page. https://gzyucore.com/products/industrial-temperature-and-humidity-display-board-with-alarm/
+- Construction Site Dust Monitoring System, PM2.5/PM10: Listed parameters are on the product page. https://gzyucore.com/products/construction-site-dust-monitoring-system-pm2-5-pm10/
+- Lightweight Weather Station Radiation Shield: Listed parameters are on the product page. https://gzyucore.com/products/lightweight-weather-station-radiation-shield/
+- Soil Sensor Housing (Accessory): Listed parameters are on the product page. https://gzyucore.com/products/soil-sensor-housing-accessory/
+- Three-Cup Anemometer and Wind Direction Sensor Transmitter: Listed parameters are on the product page. https://gzyucore.com/products/three-cup-anemometer-and-wind-direction-sensor-transmitter/
+- PC-Class 4P Automatic Transfer Switch, 63 A/100 A/160 A: Listed parameters are on the product page. https://gzyucore.com/products/pc-class-4p-automatic-transfer-switch-63-a-100-a-160-a/
+- GSP9 Surge Protective Device, 2P/4P: Listed parameters are on the product page. https://gzyucore.com/products/gsp9-surge-protective-device-2p-4p/
+- GWS10 WiFi Smart Circuit Breaker: Listed parameters are on the product page. https://gzyucore.com/products/gws10-wifi-smart-circuit-breaker/
+- Single-Pole DIN-Rail Power Distribution Block: Listed parameters are on the product page. https://gzyucore.com/products/single-pole-din-rail-power-distribution-block/
+- IP66 DC Isolator Switch for Solar PV: Listed parameters are on the product page. https://gzyucore.com/products/ip66-dc-isolator-switch-for-solar-pv/
+- GPS8-15 Phase Selector Switch: Listed parameters are on the product page. https://gzyucore.com/products/gps8-15-phase-selector-switch/
+- GRV8-01/02 Single-Phase Voltage Monitoring Relay: Listed parameters are on the product page. https://gzyucore.com/products/grv8-01-02-single-phase-voltage-monitoring-relay/
+- GRT8-FR Forward/Reverse Control Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-fr-forward-reverse-control-time-relay/
+- GR8 DIN-Rail Intermediate Relay: Listed parameters are on the product page. https://gzyucore.com/products/gr8-din-rail-intermediate-relay/
+- GSR1-25DA Single-Phase Solid State Relay, 25–100 A: Listed parameters are on the product page. https://gzyucore.com/products/gsr1-25da-single-phase-solid-state-relay-25-100-a/
+- GRV8-03X Three-Phase Voltage and Phase Sequence Relay: Listed parameters are on the product page. https://gzyucore.com/products/grv8-03x-three-phase-voltage-and-phase-sequence-relay/
+- WiFi Remote-Control Automatic Transfer Switch: Listed parameters are on the product page. https://gzyucore.com/products/wifi-remote-control-automatic-transfer-switch/
+- GRI8 AC Current Monitoring Relay: Listed parameters are on the product page. https://gzyucore.com/products/gri8-ac-current-monitoring-relay/
+- G2R 4P Automatic Transfer Switch, PC Class: Listed parameters are on the product page. https://gzyucore.com/products/g2r-4p-automatic-transfer-switch-pc-class/
+- C45/DZ47 Circuit Breaker Terminal Connector, 35 mm DIN Rail: Listed parameters are on the product page. https://gzyucore.com/products/c45-dz47-circuit-breaker-terminal-connector-35-mm-din-rail/
+- Copper Busbar, 1P/2P/3P/4P, 1 m: Listed parameters are on the product page. https://gzyucore.com/products/copper-busbar-1p-2p-3p-4p-1-m/
+- HDR DIN-Rail Switching Power Supply, 12/24/48 V: Listed parameters are on the product page. https://gzyucore.com/products/hdr-din-rail-switching-power-supply-12-24-48-v/
+- GRT8-S Repeat Cycle Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-s-repeat-cycle-time-relay/
+- GYM9 Miniature Circuit Breaker, 80–125 A, 6 kA: Listed parameters are on the product page. https://gzyucore.com/products/gym9-miniature-circuit-breaker-80-125-a-6-ka/
+- GRT8-EC On-Delay Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-ec-on-delay-time-relay/
+- W2R-100 Automatic Transfer Switch, 63 A: Listed parameters are on the product page. https://gzyucore.com/products/w2r-100-automatic-transfer-switch-63-a/
+- GRT8-M Multifunction Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-m-multifunction-time-relay/
+- C45 Miniature Circuit Breaker, 32 A: Listed parameters are on the product page. https://gzyucore.com/products/c45-miniature-circuit-breaker-32-a/
+- GRL8 Liquid Level Relay for Pump Control: Listed parameters are on the product page. https://gzyucore.com/products/grl8-liquid-level-relay-for-pump-control/
+- G2R ATS Automatic Transfer Switch, 2P/4P, 63 A: Listed parameters are on the product page. https://gzyucore.com/products/g2r-ats-automatic-transfer-switch-2p-4p-63-a/
+- Digital Adjustable Over/Under Voltage Protector Socket: Listed parameters are on the product page. https://gzyucore.com/products/digital-adjustable-over-under-voltage-protector-socket/
+- GRT8 On-Delay/Off-Delay Time Relay: Listed parameters are on the product page. https://gzyucore.com/products/grt8-on-delay-off-delay-time-relay/
+- Digital Adjustable Self-Resetting Over/Under Voltage and Overcurrent Protector: Listed parameters are on the product page. https://gzyucore.com/products/digital-adjustable-self-resetting-over-under-voltage-and-overcurrent-protector/
+- Small Cylindrical Inductive Proximity Sensor, 3-Wire, Waterproof: Listed parameters are on the product page. https://gzyucore.com/products/small-cylindrical-inductive-proximity-sensor-3-wire-waterproof/
+- M3/M4 Diffuse Fiber Optic Sensor Probe: Listed parameters are on the product page. https://gzyucore.com/products/m3-m4-diffuse-fiber-optic-sensor-probe/
+- M12 Long-Range Cylindrical Inductive Proximity Sensor, PNP: Listed parameters are on the product page. https://gzyucore.com/products/m12-long-range-cylindrical-inductive-proximity-sensor-pnp/
+- M4/M6 Coaxial Multi-Core Diffuse Fiber Optic Probe: Listed parameters are on the product page. https://gzyucore.com/products/m4-m6-coaxial-multi-core-diffuse-fiber-optic-probe/
+- M12 Inductive Proximity Sensor, DC 2-Wire, NPN NO: Listed parameters are on the product page. https://gzyucore.com/products/m12-inductive-proximity-sensor-dc-2-wire-npn-no/
+- M8 Through-Beam Laser Photoelectric Sensor, NPN NO: Listed parameters are on the product page. https://gzyucore.com/products/m8-through-beam-laser-photoelectric-sensor-npn-no/
+- M12 Corrosion-Resistant Capacitive Proximity Sensor: Listed parameters are on the product page. https://gzyucore.com/products/m12-corrosion-resistant-capacitive-proximity-sensor/
+- Small Square Inductive Proximity Sensor, 3-Wire NPN: Listed parameters are on the product page. https://gzyucore.com/products/small-square-inductive-proximity-sensor-3-wire-npn/
+- M3/M4/M6 T310-TZ Right-Angle Diffuse Fiber Optic Sensor Probe: Listed parameters are on the product page. https://gzyucore.com/products/m3-m4-m6-t310-tz-right-angle-diffuse-fiber-optic-sensor-probe/
+- Miniature Diffuse/Through-Beam Photoelectric Sensor, NPN: Listed parameters are on the product page. https://gzyucore.com/products/miniature-diffuse-through-beam-photoelectric-sensor-npn/
+- M12 Long-Range Inductive Proximity Sensor, PNP, Waterproof: Listed parameters are on the product page. https://gzyucore.com/products/m12-long-range-inductive-proximity-sensor-pnp-waterproof/
+- Square Through-Beam/Diffuse Photoelectric Sensor, 12 V: Listed parameters are on the product page. https://gzyucore.com/products/square-through-beam-diffuse-photoelectric-sensor-12-v/
+- Miniature Right-Angle Diffuse Laser Sensor, NO: Listed parameters are on the product page. https://gzyucore.com/products/miniature-right-angle-diffuse-laser-sensor-no/
+- Miniature U-Slot Photoelectric Sensor, PNP, 4-Wire: Listed parameters are on the product page. https://gzyucore.com/products/miniature-u-slot-photoelectric-sensor-pnp-4-wire/
+- M12 Flush Plug-In Inductive Proximity Sensor, PNP: Listed parameters are on the product page. https://gzyucore.com/products/m12-flush-plug-in-inductive-proximity-sensor-pnp/
+- Laser Displacement Sensor, 10 μm, RS485: Listed parameters are on the product page. https://gzyucore.com/products/laser-displacement-sensor-10-m-rs485/
+- Square Diffuse Photoelectric Sensor, NPN, 3-Wire: Listed parameters are on the product page. https://gzyucore.com/products/square-diffuse-photoelectric-sensor-npn-3-wire/
+- Miniature Diffuse Laser Photoelectric Sensor, NPN: Listed parameters are on the product page. https://gzyucore.com/products/miniature-diffuse-laser-photoelectric-sensor-npn/
+- Ultra-Fine Diffuse Fiber Optic Sensor Probe: Listed parameters are on the product page. https://gzyucore.com/products/ultra-fine-diffuse-fiber-optic-sensor-probe/
+- M8 Capacitive Proximity Sensor, NPN, Waterproof: Listed parameters are on the product page. https://gzyucore.com/products/m8-capacitive-proximity-sensor-npn-waterproof/
+- Square Inductive Proximity Sensor, NPN, Waterproof: Listed parameters are on the product page. https://gzyucore.com/products/square-inductive-proximity-sensor-npn-waterproof-1095905433942/
+- M12 Diffuse Laser Photoelectric Sensor, 3-Wire: Listed parameters are on the product page. https://gzyucore.com/products/m12-diffuse-laser-photoelectric-sensor-3-wire/
+- M3/M4/M12 Miniature Long-Range Through-Beam Laser Sensor: Listed parameters are on the product page. https://gzyucore.com/products/m3-m4-m12-miniature-long-range-through-beam-laser-sensor/
+- M8 Cylindrical Inductive Proximity Sensor, 3-Wire: Listed parameters are on the product page. https://gzyucore.com/products/m8-cylindrical-inductive-proximity-sensor-3-wire/
+- M8 Cylindrical Inductive Proximity Sensor, 3-Wire NO: Listed parameters are on the product page. https://gzyucore.com/products/m8-cylindrical-inductive-proximity-sensor-3-wire-no/
+- Diffuse Fiber Optic Sensor Probe with Needle Tip: Listed parameters are on the product page. https://gzyucore.com/products/diffuse-fiber-optic-sensor-probe-with-needle-tip/
+- M4/M5 Miniature Inductive Proximity Sensor, 3-Wire: Listed parameters are on the product page. https://gzyucore.com/products/m4-m5-miniature-inductive-proximity-sensor-3-wire/
+- M12 Inductive Proximity Sensor, NPN, Waterproof: Listed parameters are on the product page. https://gzyucore.com/products/m12-inductive-proximity-sensor-npn-waterproof/
+- M8 Flush Inductive Proximity Sensor, NO, 3-Wire: Listed parameters are on the product page. https://gzyucore.com/products/m8-flush-inductive-proximity-sensor-no-3-wire/
