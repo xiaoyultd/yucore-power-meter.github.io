@@ -1,11 +1,133 @@
 (function () {
   if (document.querySelector(".mail-float")) return;
-  var link = document.createElement("a");
-  link.className = "mail-float";
-  link.href = "mailto:summer@yucore.ltd";
-  link.setAttribute("aria-label", "Email");
-  link.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.25" y="5.5" width="17.5" height="13" rx="0.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.6 6.35 12 12.7 20.4 6.35" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>';
-  document.body.appendChild(link);
+  var address = "summer@yucore.ltd";
+  var wrap = document.createElement("div");
+  wrap.className = "mail-float-wrap";
+
+  var panel = document.createElement("div");
+  panel.className = "mail-float-panel";
+  panel.id = "mail-float-panel";
+  panel.hidden = true;
+  panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-label", "Email address");
+
+  var addressEl = document.createElement("span");
+  addressEl.className = "mail-float-address";
+  addressEl.textContent = address;
+
+  var copyBtn = document.createElement("button");
+  copyBtn.type = "button";
+  copyBtn.className = "mail-float-copy";
+  copyBtn.textContent = "Copy";
+
+  var status = document.createElement("span");
+  status.className = "mail-float-status";
+  status.setAttribute("aria-live", "polite");
+
+  panel.appendChild(addressEl);
+  panel.appendChild(copyBtn);
+  panel.appendChild(status);
+
+  var button = document.createElement("button");
+  button.type = "button";
+  button.className = "mail-float";
+  button.setAttribute("aria-label", "Email");
+  button.setAttribute("aria-expanded", "false");
+  button.setAttribute("aria-controls", "mail-float-panel");
+  button.setAttribute("aria-haspopup", "dialog");
+  button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.25" y="5.5" width="17.5" height="13" rx="0.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.6 6.35 12 12.7 20.4 6.35" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+
+  wrap.appendChild(panel);
+  wrap.appendChild(button);
+  document.body.appendChild(wrap);
+
+  var copyTimer = 0;
+
+  function isOpen() {
+    return !panel.hidden;
+  }
+
+  function setOpen(open) {
+    panel.hidden = !open;
+    button.setAttribute("aria-expanded", open ? "true" : "false");
+    if (!open) {
+      copyBtn.textContent = "Copy";
+      status.textContent = "";
+      if (copyTimer) {
+        window.clearTimeout(copyTimer);
+        copyTimer = 0;
+      }
+    }
+  }
+
+  function showCopied() {
+    copyBtn.textContent = "Copied";
+    status.textContent = "Copied";
+    if (copyTimer) window.clearTimeout(copyTimer);
+    copyTimer = window.setTimeout(function () {
+      copyBtn.textContent = "Copy";
+      status.textContent = "";
+      copyTimer = 0;
+    }, 2000);
+  }
+
+  function fallbackCopy() {
+    var field = document.createElement("textarea");
+    field.value = address;
+    field.setAttribute("readonly", "");
+    field.style.position = "fixed";
+    field.style.left = "-9999px";
+    document.body.appendChild(field);
+    field.select();
+    try {
+      if (document.execCommand("copy")) showCopied();
+    } catch (e) {}
+    document.body.removeChild(field);
+  }
+
+  function copyAddress() {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(address).then(showCopied).catch(fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  }
+
+  button.addEventListener("click", function (event) {
+    event.preventDefault();
+    event.stopPropagation();
+    setOpen(!isOpen());
+  });
+
+  copyBtn.addEventListener("click", function (event) {
+    event.preventDefault();
+    event.stopPropagation();
+    copyAddress();
+  });
+
+  panel.addEventListener("click", function (event) {
+    event.stopPropagation();
+  });
+
+  document.addEventListener("click", function (event) {
+    if (!isOpen()) return;
+    if (wrap.contains(event.target)) return;
+    setOpen(false);
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && isOpen()) {
+      setOpen(false);
+      button.focus();
+    }
+  });
+
+  var navToggle = document.querySelector(".nav-toggle");
+  if (navToggle) {
+    navToggle.addEventListener("click", function () {
+      setOpen(false);
+    });
+  }
 })();
 
 (function () {
@@ -15,7 +137,7 @@
   link.href = "https://wa.me/8615018485957";
   link.rel = "noopener";
   link.setAttribute("aria-label", "Chat on WhatsApp, +86 150 1848 5957");
-  link.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2C6.5 2 2.01 6.48 2.01 12c0 1.77.46 3.45 1.28 4.91L2 22l5.23-1.37A9.96 9.96 0 0 0 12.04 22C17.56 22 22 17.52 22 12S17.56 2 12.04 2zm0 18.15c-1.64 0-3.18-.44-4.51-1.21l-.32-.19-3.1.81.83-3.02-.21-.33A8.12 8.12 0 0 1 3.9 12c0-4.49 3.66-8.14 8.14-8.14 4.49 0 8.14 3.65 8.14 8.14 0 4.48-3.65 8.15-8.14 8.15z"/><path d="M17.47 14.38c-.28-.14-1.64-.81-1.9-.9-.25-.1-.44-.14-.62.14-.18.27-.71.9-.87 1.08-.16.18-.32.2-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.73-1.38-1.64-1.54-1.92-.16-.27-.02-.42.12-.56.13-.12.28-.32.42-.48.14-.16.18-.27.28-.45.09-.18.05-.34-.02-.48-.07-.14-.62-1.49-.85-2.04-.22-.53-.45-.46-.62-.47h-.53c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.3s.98 2.67 1.12 2.85c.14.18 1.93 2.95 4.68 4.14.65.28 1.16.45 1.56.58.65.21 1.25.18 1.72.11.52-.08 1.64-.67 1.87-1.32.23-.65.23-1.2.16-1.32-.07-.11-.25-.18-.53-.32z"/></svg><span class="wa-float-label">WhatsApp</span>';
+  link.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2C6.5 2 2.01 6.48 2.01 12c0 1.77.46 3.45 1.28 4.91L2 22l5.23-1.37A9.96 9.96 0 0 0 12.04 22C17.56 22 22 17.52 22 12S17.56 2 12.04 2zm0 18.15c-1.64 0-3.18-.44-4.51-1.21l-.32-.19-3.1.81.83-3.02-.21-.33A8.12 8.12 0 0 1 3.9 12c0-4.49 3.66-8.14 8.14-8.14 4.49 0 8.14 3.65 8.14 8.14 0 4.48-3.65 8.15-8.14 8.15z"/><path d="M17.47 14.38c-.28-.14-1.64-.81-1.9-.9-.25-.1-.44-.14-.62.14-.18.27-.71.9-.87 1.08-.16.18-.32.2-.6.07-.28-.14-1.17-.43-2.23-1.37-.82-.73-1.38-1.64-1.54-1.92-.16-.27-.02-.42.12-.56.13-.12.28-.32.42-.48.14-.16.18-.27.28-.45.09-.18.05-.34-.02-.48-.07-.14-.62-1.49-.85-2.04-.22-.53-.45-.46-.62-.47h-.53c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.3s.98 2.67 1.12 2.85c.14.18 1.93 2.95 4.68 4.14.65.28 1.16.45 1.56.58.65.21 1.25.18 1.72.11.52-.08 1.64-.67 1.87-1.32.23-.65.23-1.2.16-1.32-.07-.11-.25-.18-.53-.32z"/></svg>';
   document.body.appendChild(link);
 })();
 

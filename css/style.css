@@ -2006,46 +2006,7 @@ html { scroll-padding-bottom: 10rem; }
 .wa-float {
   position: fixed;
   right: max(16px, env(safe-area-inset-right, 0px));
-  bottom: max(16px, env(safe-area-inset-bottom, 0px));
-  z-index: 70;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 52px;
-  min-width: 52px;
-  padding: 0 16px 0 12px;
-  border: 1px solid #d9d4cb;
-  background: #ffffff;
-  color: #25d366 !important;
-  text-decoration: none !important;
-  font-family: var(--font-display);
-  font-size: 0.92rem;
-  font-weight: 650;
-  letter-spacing: 0.01em;
-  line-height: 1;
-  box-shadow: 0 8px 20px rgba(20, 22, 24, 0.22);
-}
-.wa-float:hover,
-.wa-float:focus-visible {
-  background: #ffffff;
-  color: #25d366 !important;
-}
-.wa-float:focus-visible {
-  outline: 2px solid #141618;
-  outline-offset: 3px;
-}
-.wa-float svg {
-  width: 26px;
-  height: 26px;
-  flex: 0 0 auto;
-  fill: currentColor;
-}
-.wa-float-label { white-space: nowrap; }
-.mail-float {
-  position: fixed;
-  right: max(16px, env(safe-area-inset-right, 0px));
-  bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 64px);
+  bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 28px);
   z-index: 70;
   display: inline-flex;
   align-items: center;
@@ -2055,16 +2016,59 @@ html { scroll-padding-bottom: 10rem; }
   min-width: 52px;
   min-height: 52px;
   padding: 0;
-  border: 1px solid #d9d4cb;
-  background: #ffffff;
+  border: 0;
+  background: transparent;
+  color: #25d366 !important;
+  text-decoration: none !important;
+  line-height: 1;
+  box-shadow: none;
+  cursor: pointer;
+}
+.wa-float:hover,
+.wa-float:focus-visible {
+  background: transparent;
+  color: #25d366 !important;
+}
+.wa-float:focus-visible {
+  outline: 2px solid #141618;
+  outline-offset: 3px;
+}
+.wa-float svg {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  fill: currentColor;
+}
+.mail-float-wrap {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 92px);
+  z-index: 70;
+  display: flex;
+  align-items: center;
+}
+.mail-float {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  min-height: 52px;
+  padding: 0;
+  border: 0;
+  background: transparent;
   color: #1c1e1a !important;
   text-decoration: none !important;
   line-height: 1;
-  box-shadow: 0 8px 20px rgba(20, 22, 24, 0.22);
+  box-shadow: none;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
 }
 .mail-float:hover,
 .mail-float:focus-visible {
-  background: #ffffff;
+  background: transparent;
   color: #1c1e1a !important;
 }
 .mail-float:focus-visible {
@@ -2072,14 +2076,68 @@ html { scroll-padding-bottom: 10rem; }
   outline-offset: 3px;
 }
 .mail-float svg {
-  width: 24px;
-  height: 24px;
+  width: 28px;
+  height: 28px;
   flex: 0 0 auto;
   fill: none;
   stroke: currentColor;
 }
+.mail-float-panel {
+  position: absolute;
+  right: calc(100% + 4px);
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100vw - 84px);
+  padding: 8px 8px 8px 14px;
+  border: 1px solid #eceae4;
+  background: #ffffff;
+  box-shadow: 0 8px 22px rgba(20, 22, 24, 0.16);
+  white-space: nowrap;
+}
+.mail-float-panel[hidden] { display: none; }
+.mail-float-address {
+  color: #5e5a52;
+  font-size: 0.92rem;
+  line-height: 1.2;
+}
+.mail-float-copy {
+  min-height: 32px;
+  padding: 0 12px;
+  border: 0;
+  background: #17191b;
+  color: #ffffff;
+  font-size: 0.86rem;
+  font-weight: 560;
+  line-height: 1;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+.mail-float-copy:hover,
+.mail-float-copy:focus-visible {
+  background: #2a2c2e;
+  color: #ffffff;
+}
+.mail-float-copy:focus-visible {
+  outline: 2px solid #141618;
+  outline-offset: 2px;
+}
+.mail-float-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 body.nav-open .wa-float,
-body.nav-open .mail-float { visibility: hidden; pointer-events: none; }
+body.nav-open .mail-float-wrap { visibility: hidden; pointer-events: none; }
 @media (min-width: 981px) {
   .quote-card { padding-right: 5.75rem; }
   .form-layout .side-card { padding-right: 5.75rem; }
@@ -2090,34 +2148,14 @@ body.nav-open .mail-float { visibility: hidden; pointer-events: none; }
     padding-right: 5rem;
   }
 }
-@media (max-width: 1519px) {
-  .wa-float {
-    width: 52px;
-    height: 52px;
-    min-width: 52px;
-    min-height: 52px;
-    padding: 0;
-  }
-  .wa-float-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-  }
-}
 @media (max-width: 980px) {
   .wa-float {
     right: max(12px, env(safe-area-inset-right, 0px));
-    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+    bottom: calc(max(12px, env(safe-area-inset-bottom, 0px)) + 28px);
   }
-  .mail-float {
+  .mail-float-wrap {
     right: max(12px, env(safe-area-inset-right, 0px));
-    bottom: calc(max(12px, env(safe-area-inset-bottom, 0px)) + 64px);
+    bottom: calc(max(12px, env(safe-area-inset-bottom, 0px)) + 92px);
   }
   main#content {
     padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
@@ -2130,5 +2168,5 @@ body.nav-open .mail-float { visibility: hidden; pointer-events: none; }
 }
 @media print {
   .wa-float,
-  .mail-float { display: none !important; }
+  .mail-float-wrap { display: none !important; }
 }
