@@ -419,6 +419,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   align-items: start;
   padding-bottom: 48px;
 }
+.sheet-main { min-width: 0; }
 .spec-list { list-style: none; padding: 0; margin: 12px 0 0; }
 .spec-list li {
   display: grid;
@@ -1962,6 +1963,10 @@ details.faq summary:hover { color: var(--brass); }
 }
 .prose .data-table tbody tr:last-child td { border-bottom: 1px solid var(--line); }
 .prose .data-table td:first-child { color: var(--ink-soft); font-weight: 550; min-width: 9rem; }
+.prose .data-table.load-table th:nth-child(3),
+.prose .data-table.load-table td:nth-child(3) {
+  white-space: nowrap;
+}
 @media (max-width: 640px) {
   .prose .data-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
@@ -1991,4 +1996,139 @@ details.faq summary:hover { color: var(--brass); }
   font-size: 0.82rem;
   color: var(--ink-soft);
   margin-top: 6px;
+}
+
+/* Floating WhatsApp and email controls. Independent of .btn-wa, which later rules restyle as text. */
+html { scroll-padding-bottom: 10rem; }
+.site-footer {
+  padding-bottom: max(28px, calc(9.5rem + env(safe-area-inset-bottom, 0px)));
+}
+.wa-float {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: max(16px, env(safe-area-inset-bottom, 0px));
+  z-index: 70;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  min-width: 52px;
+  padding: 0 16px 0 12px;
+  border: 1px solid #d9d4cb;
+  background: #ffffff;
+  color: #25d366 !important;
+  text-decoration: none !important;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  box-shadow: 0 8px 20px rgba(20, 22, 24, 0.22);
+}
+.wa-float:hover,
+.wa-float:focus-visible {
+  background: #ffffff;
+  color: #25d366 !important;
+}
+.wa-float:focus-visible {
+  outline: 2px solid #141618;
+  outline-offset: 3px;
+}
+.wa-float svg {
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  fill: currentColor;
+}
+.wa-float-label { white-space: nowrap; }
+.mail-float {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 64px);
+  z-index: 70;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  min-height: 52px;
+  padding: 0;
+  border: 1px solid #d9d4cb;
+  background: #ffffff;
+  color: #1c1e1a !important;
+  text-decoration: none !important;
+  line-height: 1;
+  box-shadow: 0 8px 20px rgba(20, 22, 24, 0.22);
+}
+.mail-float:hover,
+.mail-float:focus-visible {
+  background: #ffffff;
+  color: #1c1e1a !important;
+}
+.mail-float:focus-visible {
+  outline: 2px solid #141618;
+  outline-offset: 3px;
+}
+.mail-float svg {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+}
+body.nav-open .wa-float,
+body.nav-open .mail-float { visibility: hidden; pointer-events: none; }
+@media (min-width: 981px) {
+  .quote-card { padding-right: 5.75rem; }
+  .form-layout .side-card { padding-right: 5.75rem; }
+}
+@media (min-width: 981px) and (max-width: 1439px) {
+  main .wrap,
+  .site-footer .wrap {
+    padding-right: 5rem;
+  }
+}
+@media (max-width: 1519px) {
+  .wa-float {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    min-height: 52px;
+    padding: 0;
+  }
+  .wa-float-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+}
+@media (max-width: 980px) {
+  .wa-float {
+    right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+  }
+  .mail-float {
+    right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: calc(max(12px, env(safe-area-inset-bottom, 0px)) + 64px);
+  }
+  main#content {
+    padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
+  }
+  main .wrap,
+  nav.crumbs.wrap,
+  .site-footer .wrap {
+    padding-right: 76px;
+  }
+}
+@media print {
+  .wa-float,
+  .mail-float { display: none !important; }
 }
