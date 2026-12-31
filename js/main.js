@@ -35,7 +35,7 @@
   button.setAttribute("aria-expanded", "false");
   button.setAttribute("aria-controls", "mail-float-panel");
   button.setAttribute("aria-haspopup", "dialog");
-  button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.25" y="5.5" width="17.5" height="13" rx="0.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.6 6.35 12 12.7 20.4 6.35" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+  button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.25" y="5.5" width="17.5" height="13" rx="0.4" fill="none" stroke="#ffffff" stroke-width="3.6"/><path d="M3.6 6.35 12 12.7 20.4 6.35" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/><rect x="3.25" y="5.5" width="17.5" height="13" rx="0.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.6 6.35 12 12.7 20.4 6.35" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>';
 
   wrap.appendChild(panel);
   wrap.appendChild(button);
